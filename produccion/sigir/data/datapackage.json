@@ -1,0 +1,2519 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "sigir",
+  "title": "Sistema de Información de Gestión Integral de Residuos Sólidos (SIGIR)",
+  "homepage": "https://sigir.produccion.gob.bo/open-data",
+  "sources": [
+    {
+      "title": "Sistema de Información de Gestión Integral de Residuos Sólidos (SIGIR)",
+      "path": "https://sigir-api.produccion.gob.bo/api/public/catalog/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "generation",
+      "type": "table",
+      "path": "catalog/generation.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Generación de residuos sólidos",
+      "description": "Generación per cápita y volumen anual de residuos declarados por cada territorio, base del indicador ODS 11.6.1.",
+      "keywords": [
+        "catalog",
+        "generation"
+      ],
+      "sources": [
+        {
+          "title": "Generación de residuos sólidos",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/generation/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "storage",
+      "type": "table",
+      "path": "catalog/storage.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Almacenamiento y contenedores",
+      "description": "Capacidad instalada de almacenamiento público, cobertura de contenedores y su mantenimiento.",
+      "keywords": [
+        "catalog",
+        "service"
+      ],
+      "sources": [
+        {
+          "title": "Almacenamiento y contenedores",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/storage/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "collection",
+      "type": "table",
+      "path": "catalog/collection.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Recolección y transporte",
+      "description": "Cobertura del servicio en área urbana y periurbana, toneladas recolectadas, recolección diferenciada y flota empleada.",
+      "keywords": [
+        "catalog",
+        "service"
+      ],
+      "sources": [
+        {
+          "title": "Recolección y transporte",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/collection/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "sweeping",
+      "type": "table",
+      "path": "catalog/sweeping.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Barrido y limpieza de vías",
+      "description": "Kilómetros barridos, costo del servicio, equipo de protección personal y limpieza de espacios públicos.",
+      "keywords": [
+        "catalog",
+        "service"
+      ],
+      "sources": [
+        {
+          "title": "Barrido y limpieza de vías",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/sweeping/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "transfer",
+      "type": "table",
+      "path": "catalog/transfer.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Estaciones de transferencia",
+      "description": "Residuos procesados en estaciones de transferencia, su capacidad y su horario de operación.",
+      "keywords": [
+        "catalog",
+        "service"
+      ],
+      "sources": [
+        {
+          "title": "Estaciones de transferencia",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/transfer/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "treatment",
+      "type": "table",
+      "path": "catalog/treatment.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Tratamiento y aprovechamiento",
+      "description": "Aprovechamiento de residuos orgánicos y reciclables: tasas de recuperación, volúmenes tratados y costo del tratamiento.",
+      "keywords": [
+        "catalog",
+        "treatment"
+      ],
+      "sources": [
+        {
+          "title": "Tratamiento y aprovechamiento",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/treatment/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "disposal",
+      "type": "table",
+      "path": "catalog/disposal.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Disposición final",
+      "description": "Sitios de disposición final, toneladas recibidas, vida útil remanente, manejo de lixiviados y biogás, y residuos hospitalarios.",
+      "keywords": [
+        "catalog",
+        "disposal"
+      ],
+      "sources": [
+        {
+          "title": "Disposición final",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/disposal/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "staff",
+      "type": "table",
+      "path": "catalog/staff.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Personal del servicio de aseo",
+      "description": "Personal ocupado en el servicio de aseo urbano, sumado a lo largo de todos los módulos que lo declaran.",
+      "keywords": [
+        "catalog",
+        "service"
+      ],
+      "sources": [
+        {
+          "title": "Personal del servicio de aseo",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/staff/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "emissions",
+      "type": "table",
+      "path": "catalog/emissions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Emisiones de gases de efecto invernadero",
+      "description": "Emisiones del sector residuos por etapa del ciclo y emisiones evitadas por tratamiento, en toneladas de CO₂ equivalente.",
+      "keywords": [
+        "catalog",
+        "emissions"
+      ],
+      "sources": [
+        {
+          "title": "Emisiones de gases de efecto invernadero",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/emissions/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "strategic",
+      "type": "table",
+      "path": "catalog/strategic.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Gestión estratégica de la GIRS",
+      "description": "Normas vigentes y alineadas a la normativa nacional de GIRS, nivel de institucionalización de la unidad de residuos y cumplimiento de las metas de planificación, en cada nivel territorial.",
+      "keywords": [
+        "catalog",
+        "governance"
+      ],
+      "sources": [
+        {
+          "title": "Gestión estratégica de la GIRS",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/strategic/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "environmental",
+      "type": "table",
+      "path": "catalog/environmental.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Control ambiental del territorio que revisa",
+      "description": "Inspecciones y auditorías ambientales realizadas respecto a las programadas en las metas de planificación de cada territorio que revisa.",
+      "keywords": [
+        "catalog",
+        "governance"
+      ],
+      "sources": [
+        {
+          "title": "Control ambiental del territorio que revisa",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/environmental/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "administrative",
+      "type": "table",
+      "path": "catalog/administrative.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Operadores de residuos peligrosos",
+      "description": "Operadores autorizados de residuos peligrosos y toneladas que gestionan al año, en cada nivel territorial.",
+      "keywords": [
+        "catalog",
+        "governance"
+      ],
+      "sources": [
+        {
+          "title": "Operadores de residuos peligrosos",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/administrative/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "capacity",
+      "type": "table",
+      "path": "catalog/capacity.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Capacitación en GIRS",
+      "description": "Eventos de capacitación en GIRS organizados en el nivel nacional y en los territorios que revisan, y personas capacitadas por sexo.",
+      "keywords": [
+        "catalog",
+        "governance"
+      ],
+      "sources": [
+        {
+          "title": "Capacitación en GIRS",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/capacity/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "Clave del indicador"
+          },
+          {
+            "name": "indicator_label",
+            "type": "string",
+            "description": "Nombre del indicador"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia SDMX de la declaración: A anual, S semestral, Q trimestral, M mensual"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período SDMX observado"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Valor declarado; vacío si no fue reportado"
+          },
+          {
+            "name": "obs_status",
+            "type": "string",
+            "description": "Motivo por el que la celda está vacía, en códigos OBS_STATUS de SDMX: M el dato no puede existir (no aplica), O falta sin motivo desglosado, E el valor es una estimación. Vacío cuando el dato fue declarado normalmente"
+          },
+          {
+            "name": "ref_population_year",
+            "type": "integer",
+            "description": "Año del reporte demográfico cuya población se usó para calcular el valor (cobertura de recolección, generación anual). Vacío en los indicadores que no dependen de la población o cuando se conservó el valor declarado"
+          },
+          {
+            "name": "ref_population_source",
+            "type": "string",
+            "description": "Fuente del reporte demográfico de ref_population_year: el detalle declarado (por ejemplo, Instituto Nacional de Estadística (INE), Censo Nacional de Población y Vivienda 2024) o, si falta, el tipo de fuente"
+          },
+          {
+            "name": "parts_declared",
+            "type": "integer",
+            "description": "En los indicadores que suman servicios (personal de todos los servicios, masa ingresada al aprovechamiento): cuántos servicios declararon la cifra que se suma. Vacío en los demás indicadores"
+          },
+          {
+            "name": "parts_expected",
+            "type": "integer",
+            "description": "Servicios que se esperaban en esa suma: los que no se declararon como no prestados ni «No aplica». Si parts_declared es menor, el valor suma solo los declarados"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unidad de medida"
+          },
+          {
+            "name": "measure_class",
+            "type": "string",
+            "description": "flow se suma entre períodos, stock toma el último valor, ratio se recalcula"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "planning-instruments",
+      "type": "table",
+      "path": "catalog/planning-instruments.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Instrumentos de planificación de GIRS",
+      "description": "Planes territoriales de gestión integral de residuos, con su aprobación, vigencia y fecha de expiración.",
+      "keywords": [
+        "catalog",
+        "governance"
+      ],
+      "sources": [
+        {
+          "title": "Instrumentos de planificación de GIRS",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/planning-instruments/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "instrument_id",
+            "type": "string",
+            "description": "Identificador del instrumento"
+          },
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel territorial del registro (su ámbito)"
+          },
+          {
+            "name": "department_name",
+            "type": "string",
+            "description": "Territorio que revisa; vacío cuando el registro es de un territorio por encima de él"
+          },
+          {
+            "name": "instrument_type",
+            "type": "string",
+            "description": "Tipo de instrumento"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Nombre del instrumento"
+          },
+          {
+            "name": "approval_instrument",
+            "type": "string",
+            "description": "Instrumento con el que fue aprobado"
+          },
+          {
+            "name": "approval_date",
+            "type": "date",
+            "description": "Fecha de aprobación"
+          },
+          {
+            "name": "validity_years",
+            "type": "integer",
+            "description": "Años de vigencia declarados"
+          },
+          {
+            "name": "expiration_date",
+            "type": "date",
+            "description": "Fecha de expiración"
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Vigencia declarada"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "institutional-organization",
+      "type": "table",
+      "path": "catalog/institutional-organization.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Organización institucional del territorio para la GIRS",
+      "description": "Unidad responsable de la gestión de residuos en cada territorio, su contacto institucional y el personal declarado.",
+      "keywords": [
+        "catalog",
+        "governance"
+      ],
+      "sources": [
+        {
+          "title": "Organización institucional del territorio para la GIRS",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/institutional-organization/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "office_id",
+            "type": "string",
+            "description": "Identificador del registro"
+          },
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel territorial del registro (su ámbito)"
+          },
+          {
+            "name": "department_name",
+            "type": "string",
+            "description": "Territorio que revisa; vacío cuando el registro es de un territorio por encima de él"
+          },
+          {
+            "name": "has_office",
+            "type": "boolean",
+            "description": "¿El territorio tiene unidad de GIRS?"
+          },
+          {
+            "name": "area_name",
+            "type": "string",
+            "description": "Nombre de la unidad responsable"
+          },
+          {
+            "name": "address",
+            "type": "string",
+            "description": "Dirección de la oficina"
+          },
+          {
+            "name": "phone",
+            "type": "string",
+            "description": "Teléfono de contacto de la unidad"
+          },
+          {
+            "name": "email",
+            "type": "string",
+            "description": "Correo de contacto de la unidad"
+          },
+          {
+            "name": "administrative_staff",
+            "type": "integer",
+            "description": "Personal administrativo declarado"
+          },
+          {
+            "name": "technical_staff",
+            "type": "integer",
+            "description": "Personal técnico declarado"
+          },
+          {
+            "name": "operative_staff",
+            "type": "integer",
+            "description": "Personal operativo declarado"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "consolidated-indicators",
+      "type": "table",
+      "path": "catalog/consolidated-indicators.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Indicadores consolidados por territorio",
+      "description": "Los mismos indicadores que publican los datasets por sección, pivoteados a una fila por territorio y período: cada indicador en su columna, para comparar territorios entre sí sin recomponer la tabla.",
+      "keywords": [
+        "catalog",
+        "reference"
+      ],
+      "sources": [
+        {
+          "title": "Indicadores consolidados por territorio",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/consolidated-indicators/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Territorio"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período de la declaración"
+          },
+          {
+            "name": "freq",
+            "type": "string",
+            "description": "Frecuencia de la declaración"
+          },
+          {
+            "name": "ppc_kg_person_day",
+            "type": "number",
+            "description": "Generación per cápita total (PPC) (kg/hab/día)"
+          },
+          {
+            "name": "tons_collected",
+            "type": "number",
+            "description": "Residuos recolectados (t)"
+          },
+          {
+            "name": "organic_recovery_rate",
+            "type": "number",
+            "description": "Tasa de residuos orgánicos compostados (%)"
+          },
+          {
+            "name": "recyclable_recovery_rate",
+            "type": "number",
+            "description": "Tasa de reciclaje (residuos inorgánicos) (%)"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "territories",
+      "type": "table",
+      "path": "catalog/territories.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Territorios",
+      "description": "Catálogo de las unidades territoriales del sistema, con su código oficial, nivel administrativo, dependencia jerárquica y población.",
+      "keywords": [
+        "catalog",
+        "reference"
+      ],
+      "sources": [
+        {
+          "title": "Territorios",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/datasets/territories/download/?output=csv"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Código oficial del territorio"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Nombre del territorio"
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "depth",
+            "type": "integer",
+            "description": "Profundidad en la jerarquía territorial"
+          },
+          {
+            "name": "parent_code",
+            "type": "string",
+            "description": "Código del territorio superior"
+          },
+          {
+            "name": "parent_name",
+            "type": "string",
+            "description": "Nombre del territorio superior"
+          },
+          {
+            "name": "classification",
+            "type": "string",
+            "description": "Clasificación normativa del territorio, si el país la define"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Año del dato de población"
+          },
+          {
+            "name": "population_total",
+            "type": "integer",
+            "description": "Población total declarada"
+          },
+          {
+            "name": "population_urban",
+            "type": "integer",
+            "description": "Población urbana declarada"
+          },
+          {
+            "name": "population_rural",
+            "type": "integer",
+            "description": "Población rural declarada"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "map_points",
+      "type": "table",
+      "path": "public/map_points.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Infraestructura georreferenciada de residuos",
+      "description": "Sitios de disposición final y plantas de tratamiento orgánico y reciclable con coordenadas, tipo y estado operativo.",
+      "keywords": [
+        "public",
+        "infrastructure"
+      ],
+      "sources": [
+        {
+          "title": "Infraestructura georreferenciada de residuos",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/map-points/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Identificador único del punto"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Categoría de infraestructura (finalDisposalSite, organicTreatment, recyclableTreatment)"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Nombre del sitio o planta"
+          },
+          {
+            "name": "site_type",
+            "type": "string",
+            "description": "Tipo de sitio de disposición final"
+          },
+          {
+            "name": "site_state",
+            "type": "string",
+            "description": "Estado operativo del sitio"
+          },
+          {
+            "name": "lat",
+            "type": "number",
+            "description": "Latitud (WGS84)"
+          },
+          {
+            "name": "lng",
+            "type": "number",
+            "description": "Longitud (WGS84)"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del municipio o territorio"
+          },
+          {
+            "name": "territory_slug",
+            "type": "string",
+            "description": "Slug del territorio"
+          },
+          {
+            "name": "parent_name",
+            "type": "string",
+            "description": "Nombre del departamento"
+          },
+          {
+            "name": "parent_slug",
+            "type": "string",
+            "description": "Slug del departamento"
+          },
+          {
+            "name": "time_period",
+            "type": "string",
+            "description": "Período reportado"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "procedures",
+      "type": "table",
+      "path": "public/procedures.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Trámites públicos GIRS por municipio",
+      "description": "Estado de habilitación de trámites públicos de gestión integral de residuos en cada municipio.",
+      "keywords": [
+        "public",
+        "governance"
+      ],
+      "sources": [
+        {
+          "title": "Trámites públicos GIRS por municipio",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/procedures/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "territory_id",
+            "type": "string",
+            "description": "Identificador del territorio"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Nombre del municipio"
+          },
+          {
+            "name": "territory_slug",
+            "type": "string",
+            "description": "Slug del municipio"
+          },
+          {
+            "name": "procedure",
+            "type": "string",
+            "description": "Código del trámite"
+          },
+          {
+            "name": "attends",
+            "type": "boolean",
+            "description": "Si el municipio atiende el trámite"
+          },
+          {
+            "name": "since",
+            "type": "string",
+            "description": "Fecha desde la que atiende el trámite"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "associations",
+      "type": "table",
+      "path": "public/associations.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Asociaciones y cooperativas de recicladores",
+      "description": "Directorio público de asociaciones de recicladores aprobadas, miembros, centros de acopio y personería jurídica.",
+      "keywords": [
+        "public",
+        "recyclers"
+      ],
+      "sources": [
+        {
+          "title": "Asociaciones y cooperativas de recicladores",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/associations/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Identificador de la asociación"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Nombre de la asociación"
+          },
+          {
+            "name": "acronym",
+            "type": "string",
+            "description": "Sigla"
+          },
+          {
+            "name": "territory_name",
+            "type": "string",
+            "description": "Territorio"
+          },
+          {
+            "name": "territory_level",
+            "type": "string",
+            "description": "Nivel administrativo"
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Estado en el registro"
+          },
+          {
+            "name": "address",
+            "type": "string",
+            "description": "Dirección"
+          },
+          {
+            "name": "member_count",
+            "type": "integer",
+            "description": "Número de miembros"
+          },
+          {
+            "name": "storage_center_count",
+            "type": "integer",
+            "description": "Número de centros de acopio"
+          },
+          {
+            "name": "legal_personality",
+            "type": "string",
+            "description": "Estado de la personería jurídica"
+          },
+          {
+            "name": "legal_personality_scope",
+            "type": "string",
+            "description": "Ámbito de la personería jurídica"
+          },
+          {
+            "name": "registry_code",
+            "type": "string",
+            "description": "Código de registro"
+          },
+          {
+            "name": "authorization",
+            "type": "string",
+            "description": "Estado de autorización"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "transparency_recyclers",
+      "type": "table",
+      "path": "public/transparency_recyclers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Evolución mensual de recicladores registrados",
+      "description": "Serie mensual acumulada de recicladores registrados con credencial por vía de aprobación o automática.",
+      "keywords": [
+        "public",
+        "transparency"
+      ],
+      "sources": [
+        {
+          "title": "Evolución mensual de recicladores registrados",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/transparency/recyclers/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string",
+            "description": "Mes (YYYY-MM)"
+          },
+          {
+            "name": "approval",
+            "type": "integer",
+            "description": "Registros acumulados por aprobación"
+          },
+          {
+            "name": "automatic",
+            "type": "integer",
+            "description": "Registros acumulados automáticos"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "transparency_attention",
+      "type": "table",
+      "path": "public/transparency_attention.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Desempeño de atención institucional por flujo",
+      "description": "Resumen nacional de solicitudes, revisiones, pendientes, vencidas y tiempos medianos de atención por flujo administrativo.",
+      "keywords": [
+        "public",
+        "transparency"
+      ],
+      "sources": [
+        {
+          "title": "Desempeño de atención institucional por flujo",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/transparency/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "flow",
+            "type": "string",
+            "description": "Flujo administrativo"
+          },
+          {
+            "name": "reviewers",
+            "type": "integer",
+            "description": "Revisores activos"
+          },
+          {
+            "name": "requests",
+            "type": "integer",
+            "description": "Solicitudes recibidas"
+          },
+          {
+            "name": "reviewed",
+            "type": "integer",
+            "description": "Solicitudes revisadas"
+          },
+          {
+            "name": "pending",
+            "type": "integer",
+            "description": "Solicitudes pendientes"
+          },
+          {
+            "name": "overdue",
+            "type": "integer",
+            "description": "Solicitudes vencidas"
+          },
+          {
+            "name": "median_hours",
+            "type": "number",
+            "description": "Mediana de horas de atención"
+          },
+          {
+            "name": "median_days",
+            "type": "number",
+            "description": "Mediana de días de atención"
+          },
+          {
+            "name": "oldest_pending_since",
+            "type": "string",
+            "description": "Fecha de la solicitud pendiente más antigua"
+          },
+          {
+            "name": "never_reviewed",
+            "type": "integer",
+            "description": "Territorios que nunca revisaron"
+          },
+          {
+            "name": "without_staff",
+            "type": "integer",
+            "description": "Territorios sin personal revisor"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "transparency_rules",
+      "type": "table",
+      "path": "public/transparency_rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Reglas y parámetros normativos vigentes",
+      "description": "Parámetros operativos y plazos vigentes del sistema SIGIR con su respaldo normativo y fecha de vigencia.",
+      "keywords": [
+        "public",
+        "transparency"
+      ],
+      "sources": [
+        {
+          "title": "Reglas y parámetros normativos vigentes",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/transparency/rules/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Código de la regla"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Tipo de regla"
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Módulo o grupo normativo"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Nombre de la regla"
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "Descripción"
+          },
+          {
+            "name": "data_type",
+            "type": "string",
+            "description": "Tipo de dato del valor"
+          },
+          {
+            "name": "value",
+            "type": "string",
+            "description": "Valor vigente (escalar o JSON)"
+          },
+          {
+            "name": "since",
+            "type": "string",
+            "description": "Vigente desde"
+          },
+          {
+            "name": "changed",
+            "type": "boolean",
+            "description": "Si cambió respecto a la versión inicial"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Fuente normativa"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "complaints_figures",
+      "type": "table",
+      "path": "public/complaints_figures.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Cifras agregadas de denuncias y sugerencias",
+      "description": "Conteo nacional de denuncias y sugerencias recibidas, pendientes, atendidas y descartadas.",
+      "keywords": [
+        "public",
+        "transparency"
+      ],
+      "sources": [
+        {
+          "title": "Cifras agregadas de denuncias y sugerencias",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/complaints/figures/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "received",
+            "type": "integer",
+            "description": "Total recibidas"
+          },
+          {
+            "name": "pending",
+            "type": "integer",
+            "description": "Pendientes"
+          },
+          {
+            "name": "answered",
+            "type": "integer",
+            "description": "Atendidas"
+          },
+          {
+            "name": "not_applicable",
+            "type": "integer",
+            "description": "No aplicables"
+          },
+          {
+            "name": "discarded",
+            "type": "integer",
+            "description": "Descartadas"
+          },
+          {
+            "name": "complaints",
+            "type": "integer",
+            "description": "Denuncias"
+          },
+          {
+            "name": "suggestions",
+            "type": "integer",
+            "description": "Sugerencias"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "recycler_categories",
+      "type": "table",
+      "path": "public/recycler_categories.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Categorías oficiales de recicladores de base",
+      "description": "Clasificación normativa de recicladores según medio de trabajo, cupo territorial y permisos.",
+      "keywords": [
+        "public",
+        "reference"
+      ],
+      "sources": [
+        {
+          "title": "Categorías oficiales de recicladores de base",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/recycler-categories/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Identificador de la categoría"
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Orden jerárquico"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Código o nombre de categoría"
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "Descripción"
+          },
+          {
+            "name": "benefits",
+            "type": "string",
+            "description": "Beneficios"
+          },
+          {
+            "name": "work_means",
+            "type": "string",
+            "description": "Medios de trabajo permitidos (JSON)"
+          },
+          {
+            "name": "territory_cap",
+            "type": "integer",
+            "description": "Tope de territorios permitidos"
+          },
+          {
+            "name": "special_waste_allowed",
+            "type": "boolean",
+            "description": "Permite residuos especiales"
+          },
+          {
+            "name": "requires_inspection",
+            "type": "boolean",
+            "description": "Requiere inspección"
+          },
+          {
+            "name": "requests_vehicles",
+            "type": "boolean",
+            "description": "Requiere registro de vehículos"
+          },
+          {
+            "name": "minimum_vehicles",
+            "type": "integer",
+            "description": "Mínimo de vehículos"
+          },
+          {
+            "name": "vehicle_types",
+            "type": "string",
+            "description": "Tipos de vehículos permitidos (JSON)"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "rep_catalogs",
+      "type": "table",
+      "path": "public/rep_catalogs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Catálogos de Responsabilidad Extendida del Productor (REP)",
+      "description": "Operaciones y códigos oficiales del módulo de Responsabilidad Extendida del Productor.",
+      "keywords": [
+        "public",
+        "reference"
+      ],
+      "sources": [
+        {
+          "title": "Catálogos de Responsabilidad Extendida del Productor (REP)",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/rep/catalogs/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Identificador"
+          },
+          {
+            "name": "catalog",
+            "type": "string",
+            "description": "Tipo de catálogo REP"
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Código"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Nombre"
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "Descripción"
+          },
+          {
+            "name": "parent_code",
+            "type": "string",
+            "description": "Código padre"
+          },
+          {
+            "name": "parent_name",
+            "type": "string",
+            "description": "Nombre padre"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Fuente"
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Estado"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "disposal_site_types",
+      "type": "table",
+      "path": "public/disposal_site_types.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Tipos de sitios de disposición final y factores de metano",
+      "description": "Catálogo técnico de tipos de sitios de disposición final con sus factores de metano IPCC 2006.",
+      "keywords": [
+        "public",
+        "reference"
+      ],
+      "sources": [
+        {
+          "title": "Tipos de sitios de disposición final y factores de metano",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/catalogs/disposal/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Identificador"
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Código del tipo de sitio"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Etiqueta"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Familia técnica"
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "Descripción"
+          },
+          {
+            "name": "applies_oxidation",
+            "type": "boolean",
+            "description": "Si aplica factor de oxidación"
+          },
+          {
+            "name": "methane_factor",
+            "type": "number",
+            "description": "Factor de corrección de metano (MCF)"
+          },
+          {
+            "name": "methane_factor_from_year",
+            "type": "integer",
+            "description": "Año de inicio del factor"
+          },
+          {
+            "name": "methane_factor_source",
+            "type": "string",
+            "description": "Referencia metodológica del factor"
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Estado"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "treatment_plant_types",
+      "type": "table",
+      "path": "public/treatment_plant_types.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Tipos de plantas de tratamiento de residuos",
+      "description": "Catálogo oficial de tipos de plantas de tratamiento de residuos sólidos.",
+      "keywords": [
+        "public",
+        "reference"
+      ],
+      "sources": [
+        {
+          "title": "Tipos de plantas de tratamiento de residuos",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/catalogs/disposal/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Identificador"
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Código"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Etiqueta"
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "Descripción"
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Estado"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "planning_instrument_types",
+      "type": "table",
+      "path": "public/planning_instrument_types.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Tipos de instrumentos de planificación GIRS",
+      "description": "Catálogo de planes territoriales y municipales reconocidos por SIGIR (PTDI, PMGIR, etc.).",
+      "keywords": [
+        "public",
+        "reference"
+      ],
+      "sources": [
+        {
+          "title": "Tipos de instrumentos de planificación GIRS",
+          "path": "https://sigir-api.produccion.gob.bo/api/public/catalogs/planning-instrument-types/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Identificador"
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Código"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Nombre completo"
+          },
+          {
+            "name": "short_label",
+            "type": "string",
+            "description": "Sigla"
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "Descripción"
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Estado"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Atribución 4.0 Internacional (CC BY 4.0)",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

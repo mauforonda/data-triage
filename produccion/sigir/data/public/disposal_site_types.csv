@@ -1,0 +1,5 @@
+id,code,label,family,description,applies_oxidation,methane_factor,methane_factor_from_year,methane_factor_source,state
+06ae6bcf-4074-71c3-8000-bd47c3bf76ff,SANITARY_LANDFILL,Relleno sanitario,SANITARY_LANDFILL,,true,1.0,2000,"IPCC 2006, Directrices para inventarios nacionales de GEI, Vol. 5, Cap. 3, Cuadro 3.1 (pág. 3.14): sitio gestionado anaeróbico",ACTIVE
+06ae6bcf-4093-7df5-8000-fd3c15a872bf,DUMP,Botadero,DUMP,,false,0.6,2000,"IPCC 2006, Directrices para inventarios nacionales de GEI, Vol. 5, Cap. 3, Cuadro 3.1 (pág. 3.14): sitio sin categorizar",ACTIVE
+06ae6bcf-40a3-7b01-8000-060a78d37b0d,CONTROLLED_DUMP,Botadero controlado,DUMP,,false,0.5,2000,"IPCC 2006, Directrices para inventarios nacionales de GEI, Vol. 5, Cap. 3, Cuadro 3.1 (pág. 3.14): sitio gestionado semiaeróbico",ACTIVE
+06ae6bcf-40b2-7abb-8000-97d2e6fc5dce,OPEN_DUMP,Botadero a cielo abierto,DUMP,,false,0.8,2000,"IPCC 2006, Directrices para inventarios nacionales de GEI, Vol. 5, Cap. 3, Cuadro 3.1 (pág. 3.14): sitio no gestionado profundo",ACTIVE

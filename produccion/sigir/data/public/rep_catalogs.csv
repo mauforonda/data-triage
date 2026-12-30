@@ -1,0 +1,12 @@
+id,catalog,code,name,description,parent_code,parent_name,source,state
+06aee211-836b-7d4a-8000-f9570b1e81a4,OPERATION,SEPARAR,Separar,,,,HU-118 (operaciones del registro),ACTIVE
+06aee211-837d-74e4-8000-b46ac7392e31,OPERATION,ALMACENAR,Almacenar,,,,HU-118 (operaciones del registro),ACTIVE
+06aee211-838d-7482-8000-eddfe2c0358e,OPERATION,RECOLECTAR,Recolectar,,,,HU-118 (operaciones del registro),ACTIVE
+06aee211-839b-73de-8000-123ba85a70bc,OPERATION,TRANSPORTAR,Transportar,,,,HU-118 (operaciones del registro),ACTIVE
+06aee211-82ea-7c8e-8000-9dbb45d25174,SECTOR,PET,Botellas PET,,,,"rep-module-requirements §7 (Ley 755, D.S. 2954, D.S. 4039)",ACTIVE
+06aee211-8301-7a3f-8000-fe51c5b550cf,SECTOR,BOLSAS,Bolsas de polietileno,,,,"rep-module-requirements §7 (Ley 755, D.S. 2954, D.S. 4039)",ACTIVE
+06aee211-8311-7cbc-8000-2360a2c93c7a,SECTOR,LLANTAS,Llantas y neumáticos,,,,"rep-module-requirements §7 (Ley 755, D.S. 2954, D.S. 4039)",ACTIVE
+06aee211-8321-7e1d-8000-c8b2f7a34226,SECTOR,PILAS,Pilas y baterías,,,,"rep-module-requirements §7 (Ley 755, D.S. 2954, D.S. 4039)",ACTIVE
+06aee211-8333-70c9-8000-20e8e7372972,SECTOR,PLAGUICIDAS,Envases vacíos de plaguicidas,,,,"rep-module-requirements §7 (Ley 755, D.S. 2954, D.S. 4039)",ACTIVE
+06aee211-8347-73fc-8000-91ef99574264,SECTOR,RAEE,Aparatos eléctricos y electrónicos (AEE/RAEE),,,,"rep-module-requirements §7 (Ley 755, D.S. 2954, D.S. 4039)",ACTIVE
+06aee211-835b-750d-8000-f21772b59d74,SECTOR,CHATARRA,Chatarras,,,,"rep-module-requirements §7 (Ley 755, D.S. 2954, D.S. 4039)",ACTIVE

@@ -1,0 +1,5 @@
+id,rank,name,description,benefits,work_means,territory_cap,special_waste_allowed,requires_inspection,requests_vehicles,minimum_vehicles,vehicle_types
+06b21481-a2b8-7117-8000-b3055c26ce68,1,A,A pie,Carnet digital con código único,"[""FOOT""]",2,false,false,false,0,[]
+06b21481-a2be-7e17-8000-421b2b655fd5,2,B,No motorizado,Carnet digital con código único,"[""HAND_CART"",""TRICYCLE"",""BICYCLE""]",3,true,false,true,1,"[""CARGO_TRICYCLE"",""WHEELBARROW"",""HAND_CART"",""LIGHT_CART"",""ANIMAL_CART"",""BICYCLE"",""OTHER""]"
+06b21481-a2c2-760d-8000-53c3a5d8af27,3,C,Motorizado,Carnet digital con código único,"[""MOTORIZED""]",7,true,false,true,1,"[""MOTOR_TRICYCLE"",""MOTORCYCLE"",""VAN"",""LIGHT_TRUCK"",""TRUCK"",""OTHER""]"
+06b21481-a2c5-7ab8-8000-beff3e09aff5,4,D,Centro de acopio,Carnet digital con código único,"[""STORAGE_CENTER""]",1,true,true,false,0,[]

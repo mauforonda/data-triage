@@ -1,0 +1,6 @@
+flow,reviewers,requests,reviewed,pending,overdue,median_hours,median_days,oldest_pending_since,never_reviewed,without_staff
+recycler-authorization,0,0,0,0,0,,,,0,0
+operator-application,0,0,0,0,,,,,0,0
+management-system-application,0,0,0,0,0,,,,0,0
+company-application,0,0,0,0,,,,,0,0
+legal-personality,0,0,0,0,,,,,0,0

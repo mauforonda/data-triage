@@ -1,0 +1,216 @@
+territory_code,territory_name,territory_level,indicator,indicator_label,freq,time_period,value,obs_status,ref_population_year,ref_population_source,parts_declared,parts_expected,unit,measure_class
+010101,Sucre,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+010101,Sucre,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+010202,Tarvita,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+010501,Monteagudo,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+010501,Monteagudo,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+010702,San Lucas,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+010702,San Lucas,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+010703,Incahuasi,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+010703,Incahuasi,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020101,Nuestra Señora de La Paz,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+020101,Nuestra Señora de La Paz,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020102,Palca,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+020102,Palca,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020103,Mecapaca,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+020103,Mecapaca,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020104,Achocalla,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+020104,Achocalla,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020105,El Alto,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+020201,Achacachi,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+020201,Achacachi,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020202,Villa Ancoraimes,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+020202,Villa Ancoraimes,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020302,Caquiaviri,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+020402,Mocomoco,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+020403,Puerto Mayor de Carabuco,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+020403,Puerto Mayor de Carabuco,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020501,Chuma,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+020601,Sorata,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+020601,Sorata,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020602,Guanay,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+020602,Guanay,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020607,Mapiri,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+020607,Mapiri,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020701,Apolo,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+020701,Apolo,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+020801,Viacha,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+020806,Jesús de Machaka,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+020902,Sapahaqui,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+021001,Inquisivi,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+021003,Cajuata,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021003,Cajuata,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021004,Colquiri,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021004,Colquiri,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021101,Chulumani,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+021102,Irupana,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021102,Irupana,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021104,Palos Blancos,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+021105,La Asunta,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021105,La Asunta,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021201,Pucarani,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021201,Pucarani,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021202,Laja,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021202,Laja,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021203,Batallas,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021203,Batallas,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021301,Sicasica,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021301,Sicasica,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021304,Calamarca,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021304,Calamarca,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021305,Patacamaya,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+021401,Coroico,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021401,Coroico,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021402,Coripata,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021402,Coripata,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021601,Charazani,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+021601,Charazani,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+021701,Copacabana,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+022001,Caranavi,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+022001,Caranavi,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+030101,Cochabamba,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+030101,Cochabamba,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+030201,Aiquile,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+030201,Aiquile,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+030301,Ayopaya,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+030301,Ayopaya,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+030303,Cocapata,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+030403,Arbieto,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+030403,Arbieto,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+030701,Capinota,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+030801,Cliza,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+030801,Cliza,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+030901,Quillacollo,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+030901,Quillacollo,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+030902,Sipesipe,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+030902,Sipesipe,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+030903,Tiquipaya,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+030903,Tiquipaya,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+030904,Vinto,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+030904,Vinto,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+030905,Colcapirhua,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+030905,Colcapirhua,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+031001,Sacaba,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+031002,Colomi,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+031002,Colomi,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+031003,Villa Tunari,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+031003,Villa Tunari,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+031101,Tapacarí,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+031101,Tapacarí,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+031204,Chimoré,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+031204,Chimoré,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+031205,Puerto Villarroel,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+031205,Puerto Villarroel,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+031206,Entre Ríos,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+031206,Entre Ríos,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+031301,Mizque,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+031301,Mizque,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+031401,Punata,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+031401,Punata,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+031601,Tiraque,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+031601,Tiraque,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+031602,Shinahota,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+040101,Oruro,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+040102,Caracollo,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+040104,Paria,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+040201,Challapata,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+040201,Challapata,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+040301,Corque,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+040301,Corque,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+040701,Huanuni,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+040901,Sabaya,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+040901,Sabaya,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+050101,Potosí,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+050102,Tinguipaya,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+050102,Tinguipaya,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+050201,Uncía,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+050202,Chayanta,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+050202,Chayanta,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+050203,Llallagua,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+050301,Betanzos,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+050401,Colquechaca,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+050402,Ravelo,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+050402,Ravelo,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+050403,Pocoata,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+050403,Pocoata,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+050405,San Pedro de Macha,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+050501,San Pedro,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+050501,San Pedro,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+050601,Cotagaita,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+050701,Sacaca,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+050801,Tupiza,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+051101,Puna,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+051101,Puna,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+051201,Uyuni,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+051201,Uyuni,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+051501,Villazón,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+060101,Tarija,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+060201,Padcaya,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+060202,Bermejo,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+060202,Bermejo,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+060301,Yacuiba,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+060302,Caraparí,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+060303,Villa Montes,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+060401,Uriondo,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+060501,San Lorenzo,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+060601,Entre Ríos,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+060601,Entre Ríos,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+070101,Santa Cruz de la Sierra,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+070102,Cotoca,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+070103,Porongo,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+070104,La Guardia,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+070104,La Guardia,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+070105,El Torno,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+070201,Warnes,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+070201,Warnes,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+070301,San Ignacio,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+070301,San Ignacio,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+070302,San Miguel,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+070302,San Miguel,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+070402,San Carlos,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+070402,San Carlos,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+070403,Yapacaní,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+070501,San José,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+070501,San José,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+070502,Pailón,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+070503,Roboré,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+070601,Portachuelo,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+070601,Portachuelo,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+070602,Santa Rosa,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+070703,Cabezas,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+070703,Cabezas,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+070706,Camiri,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+070801,Vallegrande,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071001,Montero,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071002,General Saavedra,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071003,Mineros,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071005,San Pedro,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071101,Concepción,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+071101,Concepción,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+071103,San Julián,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071106,Cuatro Cañadas,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071201,San Matías,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071301,Comarapa,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071401,Puerto Suárez,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071402,Puerto Quijarro,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071501,Ascención de Guarayos,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+071503,El Puente,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+080101,Trinidad,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+080101,Trinidad,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+080201,Riberalta,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+080202,Guayaramerín,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+080202,Guayaramerín,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+080302,San Borja,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+080304,Puerto Menor de Rurrenabaque,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+080401,Santa Ana,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+080401,Santa Ana,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+080501,San Ignacio,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+080501,San Ignacio,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+080602,San Andrés,Municipio,disposal.certified_landfill_rate,Porcentaje dispuesto en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,%,ratio
+080602,San Andrés,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,0.0,,,,,,t,flow
+090101,Cobija,Municipio,disposal.certified_landfill_tons,Residuos dispuestos en relleno sanitario con licencia vigente,A,2026,,,,,,,t,flow

@@ -1,0 +1,415 @@
+territory_code,territory_name,territory_level,indicator,indicator_label,freq,time_period,value,obs_status,ref_population_year,ref_population_source,parts_declared,parts_expected,unit,measure_class
+010101,Sucre,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1274.0,,,,,,km,flow
+010101,Sucre,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+010101,Sucre,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+010202,Tarvita,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,360.0,,,,,,km,flow
+010202,Tarvita,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+010202,Tarvita,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+010501,Monteagudo,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,744.0,,,,,,km,flow
+010501,Monteagudo,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+010501,Monteagudo,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+010702,San Lucas,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,312.0,,,,,,km,flow
+010702,San Lucas,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+010702,San Lucas,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+010703,Incahuasi,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,30.0,,,,,,km,flow
+010703,Incahuasi,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+010703,Incahuasi,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020101,Nuestra Señora de La Paz,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,162000.0,,,,,,km,flow
+020101,Nuestra Señora de La Paz,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020101,Nuestra Señora de La Paz,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020102,Palca,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,416.0,,,,,,km,flow
+020102,Palca,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020102,Palca,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020103,Mecapaca,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,364.0,,,,,,km,flow
+020103,Mecapaca,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020103,Mecapaca,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020104,Achocalla,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,108.0,,,,,,km,flow
+020104,Achocalla,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020104,Achocalla,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020105,El Alto,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,180.0,,,,,,km,flow
+020105,El Alto,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,8.0,,,,,,personas,stock
+020105,El Alto,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,2.0,,,,,,personas,stock
+020201,Achacachi,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,180.0,,,,,,km,flow
+020201,Achacachi,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020201,Achacachi,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020202,Villa Ancoraimes,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,364.0,,,,,,km,flow
+020202,Villa Ancoraimes,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020202,Villa Ancoraimes,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020302,Caquiaviri,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,156.0,,,,,,km,flow
+020302,Caquiaviri,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020302,Caquiaviri,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020402,Mocomoco,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,130.0,,,,,,km,flow
+020402,Mocomoco,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020402,Mocomoco,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020403,Puerto Mayor de Carabuco,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,312.0,,,,,,km,flow
+020403,Puerto Mayor de Carabuco,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020403,Puerto Mayor de Carabuco,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020501,Chuma,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,130.0,,,,,,km,flow
+020501,Chuma,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020501,Chuma,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020601,Sorata,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,492.0,,,,,,km,flow
+020601,Sorata,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020601,Sorata,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020602,Guanay,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1248.0,,,,,,km,flow
+020602,Guanay,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020602,Guanay,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020607,Mapiri,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,520.0,,,,,,km,flow
+020607,Mapiri,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020607,Mapiri,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020701,Apolo,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1404.0,,,,,,km,flow
+020701,Apolo,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020701,Apolo,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020801,Viacha,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,11700.0,,,,,,km,flow
+020801,Viacha,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020801,Viacha,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020806,Jesús de Machaka,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,416.0,,,,,,km,flow
+020806,Jesús de Machaka,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020806,Jesús de Machaka,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+020902,Sapahaqui,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,312.0,,,,,,km,flow
+020902,Sapahaqui,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+020902,Sapahaqui,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021001,Inquisivi,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,416.0,,,,,,km,flow
+021001,Inquisivi,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021001,Inquisivi,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021003,Cajuata,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,416.0,,,,,,km,flow
+021003,Cajuata,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021003,Cajuata,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021004,Colquiri,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1092.0,,,,,,km,flow
+021004,Colquiri,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021004,Colquiri,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021101,Chulumani,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,360.0,,,,,,km,flow
+021101,Chulumani,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021101,Chulumani,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021102,Irupana,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,936.0,,,,,,km,flow
+021102,Irupana,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021102,Irupana,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021104,Palos Blancos,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,435.6,,,,,,km,flow
+021104,Palos Blancos,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021104,Palos Blancos,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021105,La Asunta,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,624.0,,,,,,km,flow
+021105,La Asunta,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021105,La Asunta,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021201,Pucarani,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,660.0,,,,,,km,flow
+021201,Pucarani,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021201,Pucarani,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021202,Laja,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,520.0,,,,,,km,flow
+021202,Laja,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021202,Laja,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021203,Batallas,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1092.0,,,,,,km,flow
+021203,Batallas,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021203,Batallas,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021301,Sicasica,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,552.0,,,,,,km,flow
+021301,Sicasica,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021301,Sicasica,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021304,Calamarca,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,364.0,,,,,,km,flow
+021304,Calamarca,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021304,Calamarca,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021305,Patacamaya,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,960.0,,,,,,km,flow
+021305,Patacamaya,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021305,Patacamaya,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021401,Coroico,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,720.0,,,,,,km,flow
+021401,Coroico,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021401,Coroico,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021402,Coripata,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,780.0,,,,,,km,flow
+021402,Coripata,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021402,Coripata,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021601,Charazani,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,312.0,,,,,,km,flow
+021601,Charazani,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021601,Charazani,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+021701,Copacabana,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,840.0,,,,,,km,flow
+021701,Copacabana,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+021701,Copacabana,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+022001,Caranavi,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,351.0,,,,,,km,flow
+022001,Caranavi,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+022001,Caranavi,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030101,Cochabamba,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,12168.0,,,,,,km,flow
+030101,Cochabamba,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030101,Cochabamba,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030201,Aiquile,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,84.0,,,,,,km,flow
+030201,Aiquile,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030201,Aiquile,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030301,Ayopaya,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,520.0,,,,,,km,flow
+030301,Ayopaya,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030301,Ayopaya,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030303,Cocapata,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,312.0,,,,,,km,flow
+030303,Cocapata,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030303,Cocapata,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030403,Arbieto,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1404.0,,,,,,km,flow
+030403,Arbieto,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030403,Arbieto,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030701,Capinota,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,2496.0,,,,,,km,flow
+030701,Capinota,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030701,Capinota,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030801,Cliza,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,3720.0,,,,,,km,flow
+030801,Cliza,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030801,Cliza,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030901,Quillacollo,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,4804.8,,,,,,km,flow
+030901,Quillacollo,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030901,Quillacollo,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030902,Sipesipe,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,,O,,,,,km,flow
+030902,Sipesipe,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030902,Sipesipe,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030903,Tiquipaya,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,,O,,,,,km,flow
+030903,Tiquipaya,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030903,Tiquipaya,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030904,Vinto,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,,O,,,,,km,flow
+030904,Vinto,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030904,Vinto,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+030905,Colcapirhua,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,,O,,,,,km,flow
+030905,Colcapirhua,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+030905,Colcapirhua,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+031001,Sacaba,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,2667.6,,,,,,km,flow
+031001,Sacaba,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+031001,Sacaba,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+031002,Colomi,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1248.0,,,,,,km,flow
+031002,Colomi,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+031002,Colomi,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+031003,Villa Tunari,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,257.4,,,,,,km,flow
+031003,Villa Tunari,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+031003,Villa Tunari,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+031101,Tapacarí,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,260.0,,,,,,km,flow
+031101,Tapacarí,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+031101,Tapacarí,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+031204,Chimoré,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,120.0,,,,,,km,flow
+031204,Chimoré,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+031204,Chimoré,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+031205,Puerto Villarroel,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,,O,,,,,km,flow
+031205,Puerto Villarroel,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+031205,Puerto Villarroel,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+031206,Entre Ríos,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,636.0,,,,,,km,flow
+031206,Entre Ríos,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+031206,Entre Ríos,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+031301,Mizque,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1560.0,,,,,,km,flow
+031301,Mizque,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+031301,Mizque,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+031401,Punata,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,624.0,,,,,,km,flow
+031401,Punata,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+031401,Punata,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+031601,Tiraque,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,624.0,,,,,,km,flow
+031601,Tiraque,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+031601,Tiraque,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+031602,Shinahota,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,2496.0,,,,,,km,flow
+031602,Shinahota,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+031602,Shinahota,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+040101,Oruro,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1372.8,,,,,,km,flow
+040101,Oruro,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+040101,Oruro,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+040102,Caracollo,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,720.0,,,,,,km,flow
+040102,Caracollo,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+040102,Caracollo,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+040201,Challapata,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,4560.0,,,,,,km,flow
+040201,Challapata,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+040201,Challapata,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+040301,Corque,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,156.0,,,,,,km,flow
+040301,Corque,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+040301,Corque,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+040701,Huanuni,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,720.0,,,,,,km,flow
+040701,Huanuni,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+040701,Huanuni,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,416.0,,,,,,km,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+040901,Sabaya,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1372.8,,,,,,km,flow
+040901,Sabaya,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,3.0,,,,,,personas,stock
+040901,Sabaya,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,0.0,,,,,,personas,stock
+050101,Potosí,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,2704.0,,,,,,km,flow
+050101,Potosí,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+050101,Potosí,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+050102,Tinguipaya,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,17.52,,,,,,km,flow
+050102,Tinguipaya,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,1.0,,,,,,personas,stock
+050102,Tinguipaya,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,0.0,,,,,,personas,stock
+050201,Uncía,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1020.0,,,,,,km,flow
+050201,Uncía,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+050201,Uncía,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+050202,Chayanta,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,420.0,,,,,,km,flow
+050202,Chayanta,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,1.0,,,,,,personas,stock
+050202,Chayanta,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,1.0,,,,,,personas,stock
+050203,Llallagua,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,60.0,,,,,,km,flow
+050203,Llallagua,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,0.0,,,,,,personas,stock
+050203,Llallagua,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,4.0,,,,,,personas,stock
+050301,Betanzos,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,120.0,,,,,,km,flow
+050301,Betanzos,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,6.0,,,,,,personas,stock
+050301,Betanzos,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,0.0,,,,,,personas,stock
+050401,Colquechaca,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,520.0,,,,,,km,flow
+050401,Colquechaca,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+050401,Colquechaca,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+050402,Ravelo,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,364.0,,,,,,km,flow
+050402,Ravelo,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+050402,Ravelo,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+050403,Pocoata,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,416.0,,,,,,km,flow
+050403,Pocoata,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+050403,Pocoata,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+050405,San Pedro de Macha,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1260.0,,,,,,km,flow
+050405,San Pedro de Macha,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+050405,San Pedro de Macha,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,3.0,,,,,,personas,stock
+050501,San Pedro,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,2.43,,,,,,km,flow
+050501,San Pedro,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,1.0,,,,,,personas,stock
+050501,San Pedro,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,1.0,,,,,,personas,stock
+050601,Cotagaita,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,996.0,,,,,,km,flow
+050601,Cotagaita,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,3.0,,,,,,personas,stock
+050601,Cotagaita,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,2.0,,,,,,personas,stock
+050701,Sacaca,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,840.0,,,,,,km,flow
+050701,Sacaca,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+050701,Sacaca,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+050801,Tupiza,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,900.0,,,,,,km,flow
+050801,Tupiza,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+050801,Tupiza,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+051101,Puna,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,60.0,,,,,,km,flow
+051101,Puna,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,2.0,,,,,,personas,stock
+051101,Puna,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+051201,Uyuni,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1080.0,,,,,,km,flow
+051201,Uyuni,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,0.0,,,,,,personas,stock
+051201,Uyuni,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,8.0,,,,,,personas,stock
+051501,Villazón,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,51840.0,,,,,,km,flow
+051501,Villazón,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,6.0,,,,,,personas,stock
+051501,Villazón,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,12.0,,,,,,personas,stock
+060101,Tarija,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1837.2,,,,,,km,flow
+060101,Tarija,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+060101,Tarija,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,97.0,,,,,,personas,stock
+060201,Padcaya,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,60201.0,,,,,,km,flow
+060201,Padcaya,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,0.0,,,,,,personas,stock
+060201,Padcaya,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,3.0,,,,,,personas,stock
+060202,Bermejo,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,96.0,,,,,,km,flow
+060202,Bermejo,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+060202,Bermejo,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+060301,Yacuiba,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,4659.2,,,,,,km,flow
+060301,Yacuiba,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+060301,Yacuiba,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+060302,Caraparí,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,360.0,,,,,,km,flow
+060302,Caraparí,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+060302,Caraparí,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+060303,Villa Montes,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,840.0,,,,,,km,flow
+060303,Villa Montes,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+060303,Villa Montes,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+060401,Uriondo,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,360.0,,,,,,km,flow
+060401,Uriondo,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+060401,Uriondo,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+060501,San Lorenzo,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,540.0,,,,,,km,flow
+060501,San Lorenzo,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+060501,San Lorenzo,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+060601,Entre Ríos,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1716.0,,,,,,km,flow
+060601,Entre Ríos,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+060601,Entre Ríos,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070101,Santa Cruz de la Sierra,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,44845.32,,,,,,km,flow
+070101,Santa Cruz de la Sierra,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070101,Santa Cruz de la Sierra,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070102,Cotoca,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,480.0,,,,,,km,flow
+070102,Cotoca,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070102,Cotoca,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070103,Porongo,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,120.0,,,,,,km,flow
+070103,Porongo,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070103,Porongo,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070104,La Guardia,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,676.0,,,,,,km,flow
+070104,La Guardia,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070104,La Guardia,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070105,El Torno,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,132.0,,,,,,km,flow
+070105,El Torno,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070105,El Torno,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070201,Warnes,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1872.0,,,,,,km,flow
+070201,Warnes,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070201,Warnes,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070301,San Ignacio,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,30.0,,,,,,km,flow
+070301,San Ignacio,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,4.0,,,,,,personas,stock
+070301,San Ignacio,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,8.0,,,,,,personas,stock
+070302,San Miguel,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1404.0,,,,,,km,flow
+070302,San Miguel,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070302,San Miguel,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070402,San Carlos,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,17400.0,,,,,,km,flow
+070402,San Carlos,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,2.0,,,,,,personas,stock
+070402,San Carlos,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,4.0,,,,,,personas,stock
+070403,Yapacaní,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,3960.0,,,,,,km,flow
+070403,Yapacaní,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,0.0,,,,,,personas,stock
+070403,Yapacaní,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,14.0,,,,,,personas,stock
+070501,San José,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,5200.0,,,,,,km,flow
+070501,San José,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070501,San José,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070502,Pailón,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1200.0,,,,,,km,flow
+070502,Pailón,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070502,Pailón,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070503,Roboré,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,637.08,,,,,,km,flow
+070503,Roboré,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070503,Roboré,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070601,Portachuelo,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,,O,,,,,km,flow
+070601,Portachuelo,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070601,Portachuelo,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070602,Santa Rosa,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1248.0,,,,,,km,flow
+070602,Santa Rosa,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070602,Santa Rosa,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,25.0,,,,,,km,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070703,Cabezas,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1560.0,,,,,,km,flow
+070703,Cabezas,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070703,Cabezas,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,20.0,,,,,,km,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,2.0,,,,,,personas,stock
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,2.0,,,,,,personas,stock
+070706,Camiri,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,876.0,,,,,,km,flow
+070706,Camiri,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070706,Camiri,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+070801,Vallegrande,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,360.0,,,,,,km,flow
+070801,Vallegrande,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+070801,Vallegrande,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+071001,Montero,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,240.0,,,,,,km,flow
+071001,Montero,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+071001,Montero,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+071002,General Saavedra,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1092.0,,,,,,km,flow
+071002,General Saavedra,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,0.0,,,,,,personas,stock
+071002,General Saavedra,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,3.0,,,,,,personas,stock
+071003,Mineros,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1080.0,,,,,,km,flow
+071003,Mineros,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+071003,Mineros,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+071005,San Pedro,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,624.0,,,,,,km,flow
+071005,San Pedro,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+071005,San Pedro,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+071103,San Julián,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,360.0,,,,,,km,flow
+071103,San Julián,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,1.0,,,,,,personas,stock
+071103,San Julián,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,3.0,,,,,,personas,stock
+071106,Cuatro Cañadas,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,300.0,,,,,,km,flow
+071106,Cuatro Cañadas,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+071106,Cuatro Cañadas,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+071201,San Matías,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1560.0,,,,,,km,flow
+071201,San Matías,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+071201,San Matías,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+071301,Comarapa,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,648.0,,,,,,km,flow
+071301,Comarapa,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,0.0,,,,,,personas,stock
+071301,Comarapa,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,1.0,,,,,,personas,stock
+071401,Puerto Suárez,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,360.0,,,,,,km,flow
+071401,Puerto Suárez,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+071401,Puerto Suárez,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+071402,Puerto Quijarro,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,192.0,,,,,,km,flow
+071402,Puerto Quijarro,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+071402,Puerto Quijarro,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+071501,Ascención de Guarayos,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,1080.0,,,,,,km,flow
+071501,Ascención de Guarayos,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+071501,Ascención de Guarayos,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,3.0,,,,,,personas,stock
+071503,El Puente,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,520.0,,,,,,km,flow
+071503,El Puente,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+071503,El Puente,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+080101,Trinidad,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,11400.0,,,,,,km,flow
+080101,Trinidad,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,1.0,,,,,,personas,stock
+080101,Trinidad,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,22.0,,,,,,personas,stock
+080201,Riberalta,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,420.0,,,,,,km,flow
+080201,Riberalta,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,22.0,,,,,,personas,stock
+080201,Riberalta,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,30.0,,,,,,personas,stock
+080202,Guayaramerín,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,672.0,,,,,,km,flow
+080202,Guayaramerín,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+080202,Guayaramerín,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+080302,San Borja,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,14.4,,,,,,km,flow
+080302,San Borja,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,0.0,,,,,,personas,stock
+080302,San Borja,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,4.0,,,,,,personas,stock
+080304,Puerto Menor de Rurrenabaque,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,623.0,,,,,,km,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+080304,Puerto Menor de Rurrenabaque,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+080401,Santa Ana,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,180.0,,,,,,km,flow
+080401,Santa Ana,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,1.0,,,,,,personas,stock
+080401,Santa Ana,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,1.0,,,,,,personas,stock
+080501,San Ignacio,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,360.0,,,,,,km,flow
+080501,San Ignacio,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+080501,San Ignacio,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock
+080602,San Andrés,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,24.0,,,,,,km,flow
+080602,San Andrés,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,3.0,,,,,,personas,stock
+080602,San Andrés,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,1.0,,,,,,personas,stock
+090101,Cobija,Municipio,sweeping.kilometers_swept,Distancia barrida,A,2026,2028.0,,,,,,km,flow
+090101,Cobija,Municipio,sweeping.staff_men,Personal de barrido: hombres,A,2026,,,,,,,personas,stock
+090101,Cobija,Municipio,sweeping.staff_women,Personal de barrido: mujeres,A,2026,,,,,,,personas,stock

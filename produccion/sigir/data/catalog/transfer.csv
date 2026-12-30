@@ -1,0 +1,532 @@
+territory_code,territory_name,territory_level,indicator,indicator_label,freq,time_period,value,obs_status,ref_population_year,ref_population_source,parts_declared,parts_expected,unit,measure_class
+010101,Sucre,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+010101,Sucre,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+010101,Sucre,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+010101,Sucre,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+010202,Tarvita,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+010202,Tarvita,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+010202,Tarvita,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+010202,Tarvita,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+010501,Monteagudo,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+010501,Monteagudo,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+010702,San Lucas,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+010702,San Lucas,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+010702,San Lucas,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+010702,San Lucas,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+010703,Incahuasi,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+010703,Incahuasi,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+010703,Incahuasi,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+010703,Incahuasi,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+020101,Nuestra Señora de La Paz,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+020101,Nuestra Señora de La Paz,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+020102,Palca,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+020102,Palca,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+020103,Mecapaca,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+020103,Mecapaca,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+020103,Mecapaca,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+020103,Mecapaca,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+020104,Achocalla,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+020104,Achocalla,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+020105,El Alto,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+020105,El Alto,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+020105,El Alto,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+020105,El Alto,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+020201,Achacachi,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+020201,Achacachi,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+020201,Achacachi,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+020201,Achacachi,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+020202,Villa Ancoraimes,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+020202,Villa Ancoraimes,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+020202,Villa Ancoraimes,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+020202,Villa Ancoraimes,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+020302,Caquiaviri,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+020302,Caquiaviri,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+020302,Caquiaviri,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+020302,Caquiaviri,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+020402,Mocomoco,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+020402,Mocomoco,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+020403,Puerto Mayor de Carabuco,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+020403,Puerto Mayor de Carabuco,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+020403,Puerto Mayor de Carabuco,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+020403,Puerto Mayor de Carabuco,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+020501,Chuma,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+020501,Chuma,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+020501,Chuma,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+020501,Chuma,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+020601,Sorata,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+020601,Sorata,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+020601,Sorata,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+020601,Sorata,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+020602,Guanay,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+020602,Guanay,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+020602,Guanay,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+020602,Guanay,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+020607,Mapiri,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+020607,Mapiri,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+020701,Apolo,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+020701,Apolo,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+020701,Apolo,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+020701,Apolo,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+020801,Viacha,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+020801,Viacha,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+020801,Viacha,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+020801,Viacha,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+020806,Jesús de Machaka,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+020806,Jesús de Machaka,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+020806,Jesús de Machaka,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+020806,Jesús de Machaka,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+020902,Sapahaqui,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+020902,Sapahaqui,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+020902,Sapahaqui,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+020902,Sapahaqui,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+021001,Inquisivi,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+021001,Inquisivi,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+021003,Cajuata,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021003,Cajuata,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021003,Cajuata,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021003,Cajuata,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+021004,Colquiri,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021004,Colquiri,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021004,Colquiri,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021004,Colquiri,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+021101,Chulumani,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021101,Chulumani,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021101,Chulumani,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021101,Chulumani,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+021102,Irupana,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+021102,Irupana,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+021102,Irupana,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+021102,Irupana,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+021104,Palos Blancos,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021104,Palos Blancos,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021104,Palos Blancos,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021104,Palos Blancos,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+021105,La Asunta,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021105,La Asunta,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021105,La Asunta,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021105,La Asunta,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+021201,Pucarani,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021201,Pucarani,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021201,Pucarani,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021201,Pucarani,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+021202,Laja,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+021202,Laja,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+021203,Batallas,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+021203,Batallas,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+021203,Batallas,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+021203,Batallas,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+021301,Sicasica,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021301,Sicasica,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021301,Sicasica,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021301,Sicasica,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+021304,Calamarca,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+021304,Calamarca,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+021305,Patacamaya,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021305,Patacamaya,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021305,Patacamaya,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021305,Patacamaya,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+021401,Coroico,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021401,Coroico,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021401,Coroico,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021401,Coroico,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+021402,Coripata,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021402,Coripata,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021402,Coripata,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021402,Coripata,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+021601,Charazani,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021601,Charazani,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021601,Charazani,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021601,Charazani,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+021701,Copacabana,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+021701,Copacabana,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+021701,Copacabana,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+021701,Copacabana,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+022001,Caranavi,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+022001,Caranavi,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+022001,Caranavi,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+022001,Caranavi,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+030101,Cochabamba,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+030101,Cochabamba,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+030201,Aiquile,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+030201,Aiquile,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+030201,Aiquile,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+030201,Aiquile,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+030301,Ayopaya,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+030301,Ayopaya,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+030301,Ayopaya,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+030301,Ayopaya,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+030303,Cocapata,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+030303,Cocapata,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+030303,Cocapata,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+030303,Cocapata,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+030403,Arbieto,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+030403,Arbieto,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+030403,Arbieto,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+030403,Arbieto,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+030701,Capinota,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+030701,Capinota,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+030701,Capinota,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+030701,Capinota,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+030801,Cliza,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+030801,Cliza,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+030801,Cliza,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+030801,Cliza,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+030901,Quillacollo,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+030901,Quillacollo,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+030901,Quillacollo,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+030901,Quillacollo,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+030902,Sipesipe,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+030902,Sipesipe,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+030902,Sipesipe,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+030902,Sipesipe,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+030903,Tiquipaya,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+030903,Tiquipaya,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+030903,Tiquipaya,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+030903,Tiquipaya,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+030904,Vinto,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+030904,Vinto,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+030904,Vinto,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+030904,Vinto,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+030905,Colcapirhua,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+030905,Colcapirhua,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+030905,Colcapirhua,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+030905,Colcapirhua,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+031001,Sacaba,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+031001,Sacaba,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+031001,Sacaba,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+031001,Sacaba,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+031002,Colomi,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+031002,Colomi,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+031002,Colomi,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+031002,Colomi,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+031003,Villa Tunari,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+031003,Villa Tunari,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+031003,Villa Tunari,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+031003,Villa Tunari,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+031101,Tapacarí,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+031101,Tapacarí,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+031101,Tapacarí,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+031101,Tapacarí,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+031204,Chimoré,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+031204,Chimoré,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+031204,Chimoré,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+031204,Chimoré,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+031205,Puerto Villarroel,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+031205,Puerto Villarroel,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+031205,Puerto Villarroel,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+031205,Puerto Villarroel,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+031206,Entre Ríos,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+031206,Entre Ríos,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+031301,Mizque,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+031301,Mizque,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+031301,Mizque,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+031301,Mizque,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+031401,Punata,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+031401,Punata,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+031601,Tiraque,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+031601,Tiraque,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+031601,Tiraque,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+031601,Tiraque,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+031602,Shinahota,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+031602,Shinahota,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+031602,Shinahota,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+031602,Shinahota,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+040101,Oruro,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+040101,Oruro,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+040101,Oruro,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+040101,Oruro,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+040102,Caracollo,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+040102,Caracollo,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+040102,Caracollo,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+040102,Caracollo,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+040104,Paria,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+040104,Paria,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+040104,Paria,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+040104,Paria,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+040201,Challapata,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+040201,Challapata,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+040301,Corque,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+040301,Corque,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+040301,Corque,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+040301,Corque,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+040701,Huanuni,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+040701,Huanuni,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+040701,Huanuni,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+040701,Huanuni,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+040901,Sabaya,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+040901,Sabaya,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+040901,Sabaya,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+040901,Sabaya,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050101,Potosí,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+050101,Potosí,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+050101,Potosí,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+050101,Potosí,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+050102,Tinguipaya,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050102,Tinguipaya,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050102,Tinguipaya,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050102,Tinguipaya,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050201,Uncía,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050201,Uncía,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050201,Uncía,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050201,Uncía,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050202,Chayanta,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050202,Chayanta,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050202,Chayanta,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050202,Chayanta,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050203,Llallagua,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050203,Llallagua,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050203,Llallagua,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050203,Llallagua,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050301,Betanzos,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050301,Betanzos,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050301,Betanzos,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050301,Betanzos,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050401,Colquechaca,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050401,Colquechaca,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050401,Colquechaca,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050401,Colquechaca,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050402,Ravelo,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050402,Ravelo,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050402,Ravelo,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050402,Ravelo,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050403,Pocoata,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050403,Pocoata,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050403,Pocoata,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050403,Pocoata,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050405,San Pedro de Macha,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050405,San Pedro de Macha,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050405,San Pedro de Macha,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050405,San Pedro de Macha,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050501,San Pedro,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050501,San Pedro,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050501,San Pedro,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050501,San Pedro,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050601,Cotagaita,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050601,Cotagaita,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050601,Cotagaita,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050601,Cotagaita,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050701,Sacaca,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050701,Sacaca,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050701,Sacaca,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050701,Sacaca,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+050801,Tupiza,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+050801,Tupiza,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+050801,Tupiza,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+050801,Tupiza,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+051101,Puna,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+051101,Puna,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+051101,Puna,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+051101,Puna,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+051201,Uyuni,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+051201,Uyuni,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+051201,Uyuni,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+051201,Uyuni,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+051501,Villazón,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+051501,Villazón,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+051501,Villazón,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+051501,Villazón,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+060101,Tarija,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+060101,Tarija,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,348.0,,,,,,t,flow
+060101,Tarija,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.17,,,,,,razón,ratio
+060201,Padcaya,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+060201,Padcaya,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+060201,Padcaya,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+060201,Padcaya,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+060202,Bermejo,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+060202,Bermejo,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+060202,Bermejo,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+060202,Bermejo,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+060301,Yacuiba,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+060301,Yacuiba,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+060301,Yacuiba,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+060301,Yacuiba,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+060302,Caraparí,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+060302,Caraparí,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+060302,Caraparí,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+060302,Caraparí,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+060303,Villa Montes,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+060303,Villa Montes,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+060303,Villa Montes,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+060303,Villa Montes,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+060401,Uriondo,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+060401,Uriondo,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+060401,Uriondo,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+060401,Uriondo,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+060501,San Lorenzo,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+060501,San Lorenzo,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+060501,San Lorenzo,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+060501,San Lorenzo,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+060601,Entre Ríos,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+060601,Entre Ríos,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+060601,Entre Ríos,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+060601,Entre Ríos,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070101,Santa Cruz de la Sierra,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,,,,,,t,flow
+070101,Santa Cruz de la Sierra,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,,,,,,t,flow
+070102,Cotoca,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070102,Cotoca,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070102,Cotoca,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070102,Cotoca,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070103,Porongo,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070103,Porongo,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070103,Porongo,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070103,Porongo,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070104,La Guardia,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+070104,La Guardia,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+070104,La Guardia,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+070104,La Guardia,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+070105,El Torno,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070105,El Torno,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070105,El Torno,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070105,El Torno,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070201,Warnes,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+070201,Warnes,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+070201,Warnes,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+070201,Warnes,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+070301,San Ignacio,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070301,San Ignacio,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070301,San Ignacio,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070301,San Ignacio,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070302,San Miguel,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070302,San Miguel,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070302,San Miguel,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070302,San Miguel,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070402,San Carlos,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070402,San Carlos,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070402,San Carlos,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070402,San Carlos,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070403,Yapacaní,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070403,Yapacaní,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070403,Yapacaní,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070403,Yapacaní,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070501,San José,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070501,San José,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070501,San José,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070501,San José,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070502,Pailón,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070502,Pailón,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070502,Pailón,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070502,Pailón,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070503,Roboré,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070503,Roboré,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070503,Roboré,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070503,Roboré,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070601,Portachuelo,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+070601,Portachuelo,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+070601,Portachuelo,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+070601,Portachuelo,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+070602,Santa Rosa,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070602,Santa Rosa,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070602,Santa Rosa,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070602,Santa Rosa,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+070703,Cabezas,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070703,Cabezas,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070703,Cabezas,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070703,Cabezas,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070706,Camiri,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070706,Camiri,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070706,Camiri,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070706,Camiri,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+070801,Vallegrande,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+070801,Vallegrande,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+070801,Vallegrande,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+070801,Vallegrande,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071001,Montero,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071001,Montero,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071001,Montero,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071001,Montero,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071002,General Saavedra,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071002,General Saavedra,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071002,General Saavedra,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071002,General Saavedra,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071003,Mineros,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071003,Mineros,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071003,Mineros,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071003,Mineros,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071005,San Pedro,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071005,San Pedro,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071005,San Pedro,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071005,San Pedro,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071101,Concepción,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071101,Concepción,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071101,Concepción,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071101,Concepción,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071103,San Julián,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071103,San Julián,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071103,San Julián,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071103,San Julián,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071106,Cuatro Cañadas,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071106,Cuatro Cañadas,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071106,Cuatro Cañadas,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071106,Cuatro Cañadas,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071201,San Matías,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071201,San Matías,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071201,San Matías,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071201,San Matías,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071301,Comarapa,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071301,Comarapa,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071301,Comarapa,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071301,Comarapa,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071401,Puerto Suárez,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071401,Puerto Suárez,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071401,Puerto Suárez,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071401,Puerto Suárez,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071402,Puerto Quijarro,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071402,Puerto Quijarro,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071402,Puerto Quijarro,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071402,Puerto Quijarro,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071501,Ascención de Guarayos,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071501,Ascención de Guarayos,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071501,Ascención de Guarayos,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071501,Ascención de Guarayos,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+071503,El Puente,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+071503,El Puente,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+071503,El Puente,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+071503,El Puente,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+080101,Trinidad,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+080101,Trinidad,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+080101,Trinidad,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+080101,Trinidad,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+080201,Riberalta,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+080201,Riberalta,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+080201,Riberalta,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+080201,Riberalta,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+080202,Guayaramerín,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+080202,Guayaramerín,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+080202,Guayaramerín,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+080202,Guayaramerín,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+080302,San Borja,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+080302,San Borja,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+080302,San Borja,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+080302,San Borja,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+080304,Puerto Menor de Rurrenabaque,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+080304,Puerto Menor de Rurrenabaque,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+080401,Santa Ana,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+080401,Santa Ana,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+080401,Santa Ana,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+080401,Santa Ana,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+080501,San Ignacio,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+080501,San Ignacio,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+080501,San Ignacio,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+080501,San Ignacio,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio
+080602,San Andrés,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,O,,,,,%,ratio
+080602,San Andrés,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,O,,,,,t,flow
+080602,San Andrés,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,O,,,,,t,flow
+080602,San Andrés,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,,O,,,,,razón,ratio
+090101,Cobija,Municipio,transfer.processed_rate,Porcentaje de residuos gestionados vía estación de transferencia,A,2026,,M,,,,,%,ratio
+090101,Cobija,Municipio,transfer.processed_tons,Residuos procesados en transferencia,A,2026,,M,,,,,t,flow
+090101,Cobija,Municipio,transfer.tons_transferred,Residuos transferidos,A,2026,,M,,,,,t,flow
+090101,Cobija,Municipio,transfer.transferred_to_direct_ratio,Relación de residuos transferidos respecto de los dispuestos directamente,A,2026,0.0,,,,,,razón,ratio

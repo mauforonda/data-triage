@@ -1,0 +1,536 @@
+territory_code,territory_name,territory_level,indicator,indicator_label,freq,time_period,value,obs_status,ref_population_year,ref_population_source,parts_declared,parts_expected,unit,measure_class
+010101,Sucre,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+010101,Sucre,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+010101,Sucre,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+010101,Sucre,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+010202,Tarvita,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+010202,Tarvita,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+010202,Tarvita,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+010202,Tarvita,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+010501,Monteagudo,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+010501,Monteagudo,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+010501,Monteagudo,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+010501,Monteagudo,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+010702,San Lucas,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+010702,San Lucas,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+010702,San Lucas,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+010702,San Lucas,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+010703,Incahuasi,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+010703,Incahuasi,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+010703,Incahuasi,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+010703,Incahuasi,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020101,Nuestra Señora de La Paz,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020101,Nuestra Señora de La Paz,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020101,Nuestra Señora de La Paz,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020101,Nuestra Señora de La Paz,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+020102,Palca,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+020102,Palca,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020102,Palca,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020102,Palca,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020103,Mecapaca,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020103,Mecapaca,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020103,Mecapaca,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020103,Mecapaca,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020104,Achocalla,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020104,Achocalla,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020104,Achocalla,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020104,Achocalla,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020105,El Alto,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+020105,El Alto,Municipio,storage.containers_total,Contenedores instalados,A,2026,27.0,,,,,,unidades,stock
+020105,El Alto,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,4.0,,,,,,m³,stock
+020201,Achacachi,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020201,Achacachi,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020201,Achacachi,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020201,Achacachi,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020202,Villa Ancoraimes,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020202,Villa Ancoraimes,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020202,Villa Ancoraimes,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020202,Villa Ancoraimes,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020302,Caquiaviri,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020302,Caquiaviri,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020302,Caquiaviri,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020302,Caquiaviri,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020402,Mocomoco,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020402,Mocomoco,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020402,Mocomoco,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020402,Mocomoco,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020403,Puerto Mayor de Carabuco,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020403,Puerto Mayor de Carabuco,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020403,Puerto Mayor de Carabuco,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020403,Puerto Mayor de Carabuco,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020501,Chuma,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020501,Chuma,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020501,Chuma,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020501,Chuma,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020601,Sorata,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020601,Sorata,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020601,Sorata,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020601,Sorata,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020602,Guanay,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+020602,Guanay,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020602,Guanay,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020602,Guanay,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020607,Mapiri,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020607,Mapiri,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020607,Mapiri,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020607,Mapiri,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020701,Apolo,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020701,Apolo,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020701,Apolo,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020701,Apolo,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020801,Viacha,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+020801,Viacha,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020801,Viacha,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020801,Viacha,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020806,Jesús de Machaka,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+020806,Jesús de Machaka,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020806,Jesús de Machaka,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020806,Jesús de Machaka,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+020902,Sapahaqui,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+020902,Sapahaqui,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+020902,Sapahaqui,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+020902,Sapahaqui,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021001,Inquisivi,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021001,Inquisivi,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021001,Inquisivi,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021001,Inquisivi,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021003,Cajuata,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021003,Cajuata,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021003,Cajuata,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021003,Cajuata,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021004,Colquiri,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021004,Colquiri,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021004,Colquiri,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021004,Colquiri,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021101,Chulumani,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021101,Chulumani,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021101,Chulumani,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021101,Chulumani,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+021102,Irupana,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021102,Irupana,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021102,Irupana,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021102,Irupana,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021104,Palos Blancos,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021104,Palos Blancos,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021104,Palos Blancos,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021104,Palos Blancos,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+021105,La Asunta,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021105,La Asunta,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021105,La Asunta,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021105,La Asunta,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021201,Pucarani,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021201,Pucarani,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021201,Pucarani,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021201,Pucarani,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021202,Laja,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021202,Laja,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021202,Laja,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021202,Laja,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021203,Batallas,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+021203,Batallas,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021203,Batallas,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021203,Batallas,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021301,Sicasica,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021301,Sicasica,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021301,Sicasica,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021301,Sicasica,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021304,Calamarca,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021304,Calamarca,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021304,Calamarca,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021304,Calamarca,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021305,Patacamaya,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021305,Patacamaya,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021305,Patacamaya,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021305,Patacamaya,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+021401,Coroico,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021401,Coroico,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021401,Coroico,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021401,Coroico,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021402,Coripata,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021402,Coripata,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021402,Coripata,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021402,Coripata,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021601,Charazani,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021601,Charazani,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021601,Charazani,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021601,Charazani,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+021701,Copacabana,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+021701,Copacabana,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+021701,Copacabana,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+021701,Copacabana,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+022001,Caranavi,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+022001,Caranavi,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+022001,Caranavi,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+022001,Caranavi,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030101,Cochabamba,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030101,Cochabamba,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030101,Cochabamba,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030101,Cochabamba,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030201,Aiquile,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030201,Aiquile,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030201,Aiquile,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030201,Aiquile,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030301,Ayopaya,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030301,Ayopaya,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030301,Ayopaya,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030301,Ayopaya,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030303,Cocapata,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030303,Cocapata,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030303,Cocapata,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030303,Cocapata,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030403,Arbieto,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030403,Arbieto,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030403,Arbieto,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030403,Arbieto,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030701,Capinota,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030701,Capinota,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030701,Capinota,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030701,Capinota,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030801,Cliza,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030801,Cliza,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030801,Cliza,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030801,Cliza,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030901,Quillacollo,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030901,Quillacollo,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030901,Quillacollo,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030901,Quillacollo,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030902,Sipesipe,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030902,Sipesipe,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030902,Sipesipe,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030902,Sipesipe,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030903,Tiquipaya,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030903,Tiquipaya,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030903,Tiquipaya,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030903,Tiquipaya,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030904,Vinto,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030904,Vinto,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030904,Vinto,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030904,Vinto,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+030905,Colcapirhua,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+030905,Colcapirhua,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+030905,Colcapirhua,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+030905,Colcapirhua,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+031001,Sacaba,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+031001,Sacaba,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+031001,Sacaba,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+031001,Sacaba,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+031002,Colomi,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+031002,Colomi,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+031002,Colomi,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+031002,Colomi,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+031003,Villa Tunari,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+031003,Villa Tunari,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+031003,Villa Tunari,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+031003,Villa Tunari,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+031101,Tapacarí,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+031101,Tapacarí,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+031101,Tapacarí,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+031101,Tapacarí,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+031204,Chimoré,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+031204,Chimoré,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+031204,Chimoré,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+031204,Chimoré,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+031205,Puerto Villarroel,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+031205,Puerto Villarroel,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+031205,Puerto Villarroel,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+031205,Puerto Villarroel,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+031206,Entre Ríos,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+031206,Entre Ríos,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+031206,Entre Ríos,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+031206,Entre Ríos,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+031301,Mizque,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+031301,Mizque,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+031301,Mizque,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+031301,Mizque,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+031401,Punata,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+031401,Punata,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+031401,Punata,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+031401,Punata,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+031601,Tiraque,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+031601,Tiraque,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+031601,Tiraque,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+031601,Tiraque,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+031602,Shinahota,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+031602,Shinahota,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+031602,Shinahota,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+031602,Shinahota,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+040101,Oruro,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+040101,Oruro,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+040101,Oruro,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+040101,Oruro,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+040102,Caracollo,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+040102,Caracollo,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+040102,Caracollo,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+040102,Caracollo,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+040104,Paria,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,310.0,,,,,,m³,stock
+040104,Paria,Municipio,storage.containers_total,Contenedores instalados,A,2026,35.0,,,,,,unidades,stock
+040104,Paria,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,400.0,,,,,,m³,stock
+040201,Challapata,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+040201,Challapata,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+040201,Challapata,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+040201,Challapata,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+040301,Corque,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+040301,Corque,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+040301,Corque,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+040301,Corque,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+040701,Huanuni,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+040701,Huanuni,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+040701,Huanuni,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+040701,Huanuni,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+040901,Sabaya,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,1700.0,,,,,,m³,stock
+040901,Sabaya,Municipio,storage.containers_total,Contenedores instalados,A,2026,36.0,,,,,,unidades,stock
+040901,Sabaya,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,200.0,,,,,,m³,stock
+050101,Potosí,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+050101,Potosí,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+050101,Potosí,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+050101,Potosí,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+050102,Tinguipaya,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,1200.0,,,,,,m³,stock
+050102,Tinguipaya,Municipio,storage.containers_total,Contenedores instalados,A,2026,19.0,,,,,,unidades,stock
+050102,Tinguipaya,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,1080.0,,,,,,m³,stock
+050201,Uncía,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+050201,Uncía,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+050201,Uncía,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+050201,Uncía,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+050202,Chayanta,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+050202,Chayanta,Municipio,storage.containers_total,Contenedores instalados,A,2026,1.0,,,,,,unidades,stock
+050202,Chayanta,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+050203,Llallagua,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,6.0,,,,,,m³,stock
+050203,Llallagua,Municipio,storage.containers_total,Contenedores instalados,A,2026,3.0,,,,,,unidades,stock
+050203,Llallagua,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+050301,Betanzos,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+050301,Betanzos,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+050301,Betanzos,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+050301,Betanzos,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,5500.0,,,,,,m³,stock
+050401,Colquechaca,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+050401,Colquechaca,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+050401,Colquechaca,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+050401,Colquechaca,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+050402,Ravelo,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+050402,Ravelo,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+050402,Ravelo,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+050402,Ravelo,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+050403,Pocoata,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+050403,Pocoata,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+050403,Pocoata,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+050403,Pocoata,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+050405,San Pedro de Macha,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+050405,San Pedro de Macha,Municipio,storage.containers_total,Contenedores instalados,A,2026,,,,,,,unidades,stock
+050405,San Pedro de Macha,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+050501,San Pedro,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,210.0,,,,,,m³,stock
+050501,San Pedro,Municipio,storage.containers_total,Contenedores instalados,A,2026,7.0,,,,,,unidades,stock
+050501,San Pedro,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+050601,Cotagaita,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,2400.0,,,,,,m³,stock
+050601,Cotagaita,Municipio,storage.containers_total,Contenedores instalados,A,2026,3.0,,,,,,unidades,stock
+050601,Cotagaita,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+050701,Sacaca,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+050701,Sacaca,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+050701,Sacaca,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+050701,Sacaca,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+050801,Tupiza,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+050801,Tupiza,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+050801,Tupiza,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+050801,Tupiza,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+051101,Puna,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,300.0,,,,,,m³,stock
+051101,Puna,Municipio,storage.containers_total,Contenedores instalados,A,2026,12.0,,,,,,unidades,stock
+051101,Puna,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+051201,Uyuni,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,12100.0,,,,,,m³,stock
+051201,Uyuni,Municipio,storage.containers_total,Contenedores instalados,A,2026,11.0,,,,,,unidades,stock
+051201,Uyuni,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+051501,Villazón,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,1500.0,,,,,,m³,stock
+051501,Villazón,Municipio,storage.containers_total,Contenedores instalados,A,2026,3.0,,,,,,unidades,stock
+051501,Villazón,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+060101,Tarija,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,67100.0,,,,,,m³,stock
+060101,Tarija,Municipio,storage.containers_total,Contenedores instalados,A,2026,61.0,,,,,,unidades,stock
+060101,Tarija,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+060201,Padcaya,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,360.0,,,,,,m³,stock
+060201,Padcaya,Municipio,storage.containers_total,Contenedores instalados,A,2026,6.0,,,,,,unidades,stock
+060201,Padcaya,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+060202,Bermejo,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+060202,Bermejo,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+060202,Bermejo,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+060202,Bermejo,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+060301,Yacuiba,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+060301,Yacuiba,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+060301,Yacuiba,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+060301,Yacuiba,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+060302,Caraparí,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+060302,Caraparí,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+060302,Caraparí,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+060302,Caraparí,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+060303,Villa Montes,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+060303,Villa Montes,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+060303,Villa Montes,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+060303,Villa Montes,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+060401,Uriondo,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+060401,Uriondo,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+060401,Uriondo,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+060401,Uriondo,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+060501,San Lorenzo,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+060501,San Lorenzo,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+060501,San Lorenzo,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+060501,San Lorenzo,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+060601,Entre Ríos,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+060601,Entre Ríos,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+060601,Entre Ríos,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+060601,Entre Ríos,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+070101,Santa Cruz de la Sierra,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+070101,Santa Cruz de la Sierra,Municipio,storage.containers_total,Contenedores instalados,A,2026,,,,,,,unidades,stock
+070101,Santa Cruz de la Sierra,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+070102,Cotoca,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070102,Cotoca,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070102,Cotoca,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070102,Cotoca,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+070103,Porongo,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070103,Porongo,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070103,Porongo,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070103,Porongo,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+070104,La Guardia,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+070104,La Guardia,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070104,La Guardia,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070104,La Guardia,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+070105,El Torno,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070105,El Torno,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070105,El Torno,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070105,El Torno,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+070201,Warnes,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070201,Warnes,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070201,Warnes,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070201,Warnes,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+070301,San Ignacio,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,500.0,,,,,,m³,stock
+070301,San Ignacio,Municipio,storage.containers_total,Contenedores instalados,A,2026,2.0,,,,,,unidades,stock
+070301,San Ignacio,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+070302,San Miguel,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070302,San Miguel,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070302,San Miguel,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070302,San Miguel,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+070402,San Carlos,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,2750.0,,,,,,m³,stock
+070402,San Carlos,Municipio,storage.containers_total,Contenedores instalados,A,2026,65.0,,,,,,unidades,stock
+070402,San Carlos,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,2200.0,,,,,,m³,stock
+070403,Yapacaní,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+070403,Yapacaní,Municipio,storage.containers_total,Contenedores instalados,A,2026,1.0,,,,,,unidades,stock
+070403,Yapacaní,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+070501,San José,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070501,San José,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070501,San José,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070501,San José,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+070502,Pailón,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070502,Pailón,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070502,Pailón,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070502,Pailón,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+070503,Roboré,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070503,Roboré,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070503,Roboré,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070503,Roboré,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+070601,Portachuelo,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+070601,Portachuelo,Municipio,storage.containers_total,Contenedores instalados,A,2026,,,,,,,unidades,stock
+070601,Portachuelo,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+070602,Santa Rosa,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070602,Santa Rosa,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070602,Santa Rosa,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070602,Santa Rosa,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,storage.containers_total,Contenedores instalados,A,2026,,,,,,,unidades,stock
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+070703,Cabezas,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070703,Cabezas,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070703,Cabezas,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070703,Cabezas,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,1000.0,,,,,,m³,stock
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,storage.containers_total,Contenedores instalados,A,2026,5.0,,,,,,unidades,stock
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,30.0,,,,,,m³,stock
+070706,Camiri,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070706,Camiri,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070706,Camiri,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070706,Camiri,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+070801,Vallegrande,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+070801,Vallegrande,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+070801,Vallegrande,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+070801,Vallegrande,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+071001,Montero,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+071001,Montero,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+071001,Montero,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+071001,Montero,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+071002,General Saavedra,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+071002,General Saavedra,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+071002,General Saavedra,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+071002,General Saavedra,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+071003,Mineros,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+071003,Mineros,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+071003,Mineros,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+071003,Mineros,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+071005,San Pedro,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+071005,San Pedro,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+071005,San Pedro,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+071005,San Pedro,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+071101,Concepción,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+071101,Concepción,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+071101,Concepción,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+071101,Concepción,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+071103,San Julián,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+071103,San Julián,Municipio,storage.containers_total,Contenedores instalados,A,2026,,,,,,,unidades,stock
+071103,San Julián,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+071106,Cuatro Cañadas,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+071106,Cuatro Cañadas,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+071106,Cuatro Cañadas,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+071106,Cuatro Cañadas,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+071201,San Matías,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+071201,San Matías,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+071201,San Matías,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+071201,San Matías,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+071301,Comarapa,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+071301,Comarapa,Municipio,storage.containers_total,Contenedores instalados,A,2026,,,,,,,unidades,stock
+071301,Comarapa,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+071401,Puerto Suárez,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+071401,Puerto Suárez,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+071401,Puerto Suárez,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+071401,Puerto Suárez,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+071402,Puerto Quijarro,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+071402,Puerto Quijarro,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+071402,Puerto Quijarro,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+071402,Puerto Quijarro,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+071501,Ascención de Guarayos,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,,,,,,m³,stock
+071501,Ascención de Guarayos,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+071501,Ascención de Guarayos,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+071501,Ascención de Guarayos,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+071503,El Puente,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+071503,El Puente,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+071503,El Puente,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+071503,El Puente,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+080101,Trinidad,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,10000.0,,,,,,m³,stock
+080101,Trinidad,Municipio,storage.containers_total,Contenedores instalados,A,2026,10.0,,,,,,unidades,stock
+080101,Trinidad,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+080201,Riberalta,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,6000.0,,,,,,m³,stock
+080201,Riberalta,Municipio,storage.containers_total,Contenedores instalados,A,2026,300.0,,,,,,unidades,stock
+080201,Riberalta,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+080202,Guayaramerín,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+080202,Guayaramerín,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+080202,Guayaramerín,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+080202,Guayaramerín,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+080302,San Borja,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+080302,San Borja,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+080302,San Borja,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+080302,San Borja,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+080304,Puerto Menor de Rurrenabaque,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+080304,Puerto Menor de Rurrenabaque,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+080304,Puerto Menor de Rurrenabaque,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+080304,Puerto Menor de Rurrenabaque,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+080401,Santa Ana,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+080401,Santa Ana,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+080401,Santa Ana,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+080401,Santa Ana,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+080501,San Ignacio,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+080501,San Ignacio,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+080501,San Ignacio,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+080501,San Ignacio,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock
+080602,San Andrés,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+080602,San Andrés,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+080602,San Andrés,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+080602,San Andrés,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,,,,,,m³,stock
+090101,Cobija,Municipio,storage.common_volume,Volumen de almacenamiento común,A,2026,,O,,,,,m³,stock
+090101,Cobija,Municipio,storage.containers_per_thousand_urban,Contenedores por cada 1.000 habitantes urbanos,A,2026,,O,,,,,contenedores/1.000 hab.,ratio
+090101,Cobija,Municipio,storage.containers_total,Contenedores instalados,A,2026,,O,,,,,unidades,stock
+090101,Cobija,Municipio,storage.differentiated_volume,Volumen de almacenamiento diferenciado,A,2026,,O,,,,,m³,stock

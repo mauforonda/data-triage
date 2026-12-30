@@ -1,0 +1,65 @@
+territory_code,territory_name,territory_level,indicator,indicator_label,freq,time_period,value,obs_status,ref_population_year,ref_population_source,parts_declared,parts_expected,unit,measure_class
+020105,El Alto,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,33.0,,,,2,2,personas,stock
+020105,El Alto,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,24.0,,,,2,2,personas,stock
+021101,Chulumani,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,2.0,,,,1,2,personas,stock
+021101,Chulumani,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,2.0,,,,1,2,personas,stock
+040901,Sabaya,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,6.0,,,,2,2,personas,stock
+040901,Sabaya,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,0.0,,,,2,2,personas,stock
+050102,Tinguipaya,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,2.0,,,,2,2,personas,stock
+050102,Tinguipaya,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,0.0,,,,2,2,personas,stock
+050202,Chayanta,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,2.0,,,,2,2,personas,stock
+050202,Chayanta,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,1.0,,,,2,2,personas,stock
+050203,Llallagua,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,0.0,,,,2,2,personas,stock
+050203,Llallagua,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,11.0,,,,2,2,personas,stock
+050301,Betanzos,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,12.0,,,,2,2,personas,stock
+050301,Betanzos,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,1.0,,,,2,2,personas,stock
+050405,San Pedro de Macha,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,4.0,,,,2,2,personas,stock
+050501,San Pedro,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,2.0,,,,2,2,personas,stock
+050501,San Pedro,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,2.0,,,,2,2,personas,stock
+050601,Cotagaita,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,6.0,,,,2,2,personas,stock
+050601,Cotagaita,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,4.0,,,,2,2,personas,stock
+051101,Puna,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,4.0,,,,2,2,personas,stock
+051201,Uyuni,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,6.0,,,,2,2,personas,stock
+051201,Uyuni,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,8.0,,,,2,2,personas,stock
+051501,Villazón,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,6.0,,,,1,2,personas,stock
+051501,Villazón,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,12.0,,,,1,2,personas,stock
+060101,Tarija,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,2.0,,,,1,2,personas,stock
+060101,Tarija,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,97.0,,,,1,2,personas,stock
+060201,Padcaya,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,3.0,,,,2,2,personas,stock
+060201,Padcaya,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,6.0,,,,2,2,personas,stock
+060303,Villa Montes,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,3.0,,,,1,2,personas,stock
+060303,Villa Montes,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,17.0,,,,1,2,personas,stock
+070301,San Ignacio,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,9.0,,,,2,2,personas,stock
+070301,San Ignacio,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,19.0,,,,2,2,personas,stock
+070402,San Carlos,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,4.0,,,,2,2,personas,stock
+070402,San Carlos,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,8.0,,,,2,2,personas,stock
+070403,Yapacaní,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,10.0,,,,2,2,personas,stock
+070403,Yapacaní,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,14.0,,,,2,2,personas,stock
+070502,Pailón,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,2.0,,,,1,2,personas,stock
+070502,Pailón,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,13.0,,,,1,2,personas,stock
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,7.0,,,,2,2,personas,stock
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,3.0,,,,2,2,personas,stock
+070706,Camiri,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,1.0,,,,1,2,personas,stock
+070706,Camiri,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,5.0,,,,1,2,personas,stock
+071002,General Saavedra,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,5.0,,,,2,2,personas,stock
+071002,General Saavedra,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,6.0,,,,2,2,personas,stock
+071005,San Pedro,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,2.0,,,,1,2,personas,stock
+071005,San Pedro,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,3.0,,,,1,2,personas,stock
+071101,Concepción,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,7.0,,,,1,2,personas,stock
+071101,Concepción,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,1.0,,,,1,2,personas,stock
+071103,San Julián,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,8.0,,,,2,2,personas,stock
+071103,San Julián,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,6.0,,,,2,2,personas,stock
+071301,Comarapa,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,0.0,,,,1,2,personas,stock
+071301,Comarapa,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,2.0,,,,2,2,personas,stock
+071501,Ascención de Guarayos,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,3.0,,,,1,2,personas,stock
+071501,Ascención de Guarayos,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,6.0,,,,2,2,personas,stock
+080101,Trinidad,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,1.0,,,,1,2,personas,stock
+080101,Trinidad,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,44.0,,,,2,2,personas,stock
+080201,Riberalta,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,44.0,,,,2,2,personas,stock
+080201,Riberalta,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,82.0,,,,2,2,personas,stock
+080302,San Borja,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,5.0,,,,2,2,personas,stock
+080302,San Borja,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,4.0,,,,2,2,personas,stock
+080401,Santa Ana,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,7.0,,,,2,2,personas,stock
+080401,Santa Ana,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,1.0,,,,2,2,personas,stock
+080602,San Andrés,Municipio,staff.urban_cleaning_men,Personal de limpieza urbana: hombres,A,2026,6.0,,,,2,2,personas,stock
+080602,San Andrés,Municipio,staff.urban_cleaning_women,Personal de limpieza urbana: mujeres,A,2026,2.0,,,,2,2,personas,stock

@@ -1,0 +1,103 @@
+id,category,name,site_type,site_state,lat,lng,territory_name,territory_slug,parent_name,parent_slug,time_period
+06afcd46-1585-7c4e-8000-257123b702b8,finalDisposalSite,Sitio de disposición final de Mapiri,OPEN_DUMP,OPERATING,-15.306585,-68.252027,Mapiri,mapiri,La Paz,la-paz,2026
+06afcd46-4972-7364-8000-1fd1348bc279,finalDisposalSite,Botadero Municipal Palca,DUMP,,-16.579024,-67.943038,Palca,palca,La Paz,la-paz,2026
+06afcd46-5b0c-7183-8000-7680e874abd4,finalDisposalSite,BOTADERO CARABUCO,OPEN_DUMP,OPERATING,-15.748442,-69.065088,Puerto Mayor de Carabuco,puerto-mayor-de-carabuco,La Paz,la-paz,2026
+06afcd43-34ca-73a9-8000-04e04946c73a,finalDisposalSite,Botadero Municipal de Capinota,OPEN_DUMP,,-17.765822,-66.258888,Capinota,capinota,Cochabamba,cochabamba,2026
+06afcd43-5fc1-7c08-8000-07fd0e02bbeb,finalDisposalSite,BOTADETERO READECUADO CLIZA,OPEN_DUMP,,-17.58661,-65.883101,Cliza,cliza,Cochabamba,cochabamba,2026
+06afcd46-6b2e-77f6-8000-60ad937bd1f8,finalDisposalSite,Botadero Municipal Sapahaqui,,,-16.886457,-67.949998,Sapahaqui,sapahaqui,La Paz,la-paz,2026
+06afcd43-c813-7f43-8000-e073ce943b9c,finalDisposalSite,Botadero Hachi,OPEN_DUMP,OPERATING,-17.209383,-65.886953,Colomi,colomi,Cochabamba,cochabamba,2026
+06afcd46-7c85-7e2a-8000-97bf2afe74a0,finalDisposalSite,Relleno sanitario de Viacha,SANITARY_LANDFILL,OPERATING,-16.623144,-68.318076,Viacha,viacha,La Paz,la-paz,2026
+06afcd46-9ec0-73ab-8000-57efe3df0cfc,finalDisposalSite,BOTADERO SECTOR CEMENTERIO,OPEN_DUMP,OPERATING,-18.349258,-67.677774,Corque,corque,Oruro,oruro,2026
+06afcd46-b1c7-7e27-8000-e5c2e4cb02e6,finalDisposalSite,Relleno sanitario de Huajara,SANITARY_LANDFILL,OPERATING,-17.934665,-67.07458,Oruro,oruro-municipio,Oruro,oruro,2026
+06b04981-a457-7043-8000-fb9a93a82940,finalDisposalSite,Relleno Sanitario de Caraparí,SANITARY_LANDFILL,,-21.979082,-63.636261,Caraparí,carapari,Tarija,tarija,2026
+06afcd44-b53f-7a92-8000-6caa724f016b,finalDisposalSite,botadero municipal,OPEN_DUMP,OPERATING,-16.966512,-65.425494,Villa Tunari,villa-tunari,Cochabamba,cochabamba,2026
+06afcd44-cc6d-7732-8000-b90dec09a5fd,finalDisposalSite,Botadero ancoraimes,OPEN_DUMP,OPERATING,-15.898912,-68.903106,Villa Ancoraimes,villa-ancoraimes,La Paz,la-paz,2026
+06aee212-3b4b-795e-8000-6600cf4badaf,finalDisposalSite,Botadero de Vinto,DUMP,,-17.408049,-66.314912,Vinto,vinto,Cochabamba,cochabamba,2026
+06afcd47-1122-7e35-8000-907a95660ef8,finalDisposalSite,Relleno SAnitario de Karachipampa,SANITARY_LANDFILL,OPERATING,-19.555095,-65.735675,Potosí,potosi-municipio,Potosí,potosi,2026
+06afcd46-e198-7f40-8000-5589132415ae,finalDisposalSite,BOTADERO MUNICIPAL,OPEN_DUMP,ABANDONED,-18.433326,-66.427734,Chayanta,chayanta,Potosí,potosi,2026
+06afcd45-3ee5-7013-8000-6e47bc8df5fe,finalDisposalSite,botadero comunidad de ALTO LIMA,CONTROLLED_DUMP,OPERATING,-15.840587,-67.614659,Caranavi,caranavi,La Paz,la-paz,2026
+06aee211-af45-7ba2-8000-a82c14f0a2e3,finalDisposalSite,Botadero Municipal de Colcapirhua,DUMP,,-17.425263,-66.246975,Colcapirhua,colcapirhua,Cochabamba,cochabamba,2026
+06afcd47-000c-72e4-8000-7455e40a40cb,finalDisposalSite,Botadero de Pocoata,OPEN_DUMP,OPERATING,-18.693235,-66.174324,Pocoata,pocoata,Potosí,potosi,2026
+06b04963-e641-7e06-8000-56bd492e02d5,finalDisposalSite,Botadero Municipal de Trinidad,OPEN_DUMP,CLOSURE_PLAN,-14.827704,-64.828624,Trinidad,trinidad,Beni,beni,2026
+06afcd45-6d1f-70cf-8000-c81de7bdce11,finalDisposalSite,BOTADERO MUNICIPAL  COLLPACOTA,OPEN_DUMP,OPERATING,-17.385851,-67.130107,Colquiri,colquiri,La Paz,la-paz,2026
+06aee212-0731-78ba-8000-e826e93ec63d,finalDisposalSite,Botadero Municipal de Sipe Sipe,DUMP,,-17.491412,-66.36188,Sipesipe,sipesipe,Cochabamba,cochabamba,2026
+06aee211-ecf4-764a-8000-e2868eef19d9,finalDisposalSite,botadero de Ivirgarzama,DUMP,,-16.974187,-64.899016,Puerto Villarroel,puerto-villarroel,Cochabamba,cochabamba,2026
+06b00c19-4e24-75ea-8000-d72923419f14,finalDisposalSite,Botadero Municipal de Cotagaita,OPEN_DUMP,OPERATING,-20.772602,-65.662706,Cotagaita,cotagaita,Potosí,potosi,2026
+06afcd47-2104-7a0c-8000-ae9d4792e276,finalDisposalSite,BOTADERO MUNICIPAL,OPEN_DUMP,CLOSING,-18.800406,-65.49162,Ravelo,ravelo,Potosí,potosi,2026
+06afcd45-b29b-75f5-8000-9d466ddf3bbc,finalDisposalSite,Botadero inquisivi,OPEN_DUMP,OPERATING,-16.735181,-66.797562,Inquisivi,inquisivi,La Paz,la-paz,2026
+06afcd45-c458-7acc-8000-710fd226a5c5,finalDisposalSite,Tolapata,CONTROLLED_DUMP,OPERATING,-16.486062,-67.458839,Irupana,irupana,La Paz,la-paz,2026
+06b00be8-048b-7fc0-8000-3cd50e352974,finalDisposalSite,Botadero Municipal de Tinguipaya,OPEN_DUMP,OPERATING,-19.228133,-65.826045,Tinguipaya,tinguipaya,Potosí,potosi,2026
+06b00b6c-5ed3-790f-8000-519beba7be0d,finalDisposalSite,Botadero Municipal de Uriondo,SANITARY_LANDFILL,,-21.529634,-64.689968,Uriondo,uriondo,Tarija,tarija,2026
+06afcd47-3ef8-794f-8000-80f0eb271777,finalDisposalSite,BOTADERO municipal loma blanca-san rafael,OPEN_DUMP,OPERATING,-18.374735,-63.175536,Cabezas,cabezas,Santa Cruz,santa-cruz,2026
+06afcd46-373c-7837-8000-efb6cd0b7386,finalDisposalSite,botadero MARKAPATA,OPEN_DUMP,,-15.453329,-68.999677,Mocomoco,mocomoco,La Paz,la-paz,2026
+06b04996-f1ad-7d5b-8000-27e6b88b7761,finalDisposalSite,Planta de tratamiento de residuos solidos y relleno sanitario de Coroico,OPEN_DUMP,OPERATING,-16.170294,-67.705222,Coroico,coroico,La Paz,la-paz,2026
+06afcd47-8401-75a1-8000-414904d357cb,finalDisposalSite,Botadero Km 20 Carretera doble Via la Guardia,OPEN_DUMP,CLOSURE_PLAN,-17.941501,-63.321633,La Guardia,la-guardia,Santa Cruz,santa-cruz,2026
+06b00ca4-578b-764c-8000-ff41046ffc11,finalDisposalSite,Botadero municipal de Entre Rios,DUMP,,-17.212469,-64.499239,Entre Ríos,entre-rios,Cochabamba,cochabamba,2026
+06afcd47-c017-7a0f-8000-5012a2cb3a9c,finalDisposalSite,BOTADERO POTRERO SAN PABLO,OPEN_DUMP,OPERATING,-16.640674,-60.904341,San Miguel,san-miguel,Santa Cruz,santa-cruz,2026
+06afcd42-c97e-7a48-8000-367041befc70,finalDisposalSite,Botadero Municipal de Sucre,OPEN_DUMP,OPERATING,-19.103648,-65.280762,Sucre,sucre,Chuquisaca,chuquisaca,2026
+06afcd43-1c65-7a55-8000-2465fe8a7a42,finalDisposalSite,BOTADERO CONTROLADO G.A.M.ARBIETO,CONTROLLED_DUMP,OPERATING,-17.582122,-66.018235,Arbieto,arbieto,Cochabamba,cochabamba,2026
+06afcd43-8628-79e2-8000-638c50ab5812,finalDisposalSite,Sitio de disposición final de Cocapata,DUMP,OPERATING,-16.801054,-66.664677,Cocapata,cocapata,Cochabamba,cochabamba,2026
+06afcd43-b815-74bc-8000-5e5a68988f51,finalDisposalSite,Relleno Sanitario de Kara Kara,SANITARY_LANDFILL,OPERATING,-17.477261,-66.124456,Cochabamba,cochabamba-municipio,Cochabamba,cochabamba,2026
+06afcd43-f168-7ba0-8000-e7ff89c433d0,finalDisposalSite,Botadero municipal,OPEN_DUMP,OPERATING,-17.093016,-66.800582,Ayopaya,ayopaya,Cochabamba,cochabamba,2026
+06afcd44-0a42-778e-8000-cba7d137fd23,finalDisposalSite,Botadero Municipal Mizque,OPEN_DUMP,OPERATING,-17.917942,-65.27308,Mizque,mizque,Cochabamba,cochabamba,2026
+06afcd44-2594-799b-8000-49e2fc1b2b97,finalDisposalSite,BOTADERO SANITARIO QUILLACOLLO,CONTROLLED_DUMP,OPERATING,-17.423107,-66.252081,Quillacollo,quillacollo,Cochabamba,cochabamba,2026
+06afcd44-48cb-79d7-8000-6fb200839688,finalDisposalSite,Relleno COMPLEJO DE TRATAMIENTO DE RESIDUOS SACABA,SANITARY_LANDFILL,OPERATING,-17.441791,-66.000235,Sacaba,sacaba,Cochabamba,cochabamba,2026
+06afcd44-7c96-765e-8000-f700b85bb904,finalDisposalSite,botadero municipal Tapacari,OPEN_DUMP,CLOSING,-17.50952,-66.620176,Tapacarí,tapacari,Cochabamba,cochabamba,2026
+06afcd44-9ead-7b85-8000-ae8f9da676a2,finalDisposalSite,BOTADERO DE MAIKA ULALANI,OPEN_DUMP,CLOSURE_PLAN,-17.439094,-65.764533,Tiraque,tiraque,Cochabamba,cochabamba,2026
+06afcd44-eb54-74b6-8000-89d32d4aaac3,finalDisposalSite,Botadero a cielo abierto Comunidad Lluscamayu,OPEN_DUMP,OPERATING,-14.718188,-68.392577,Apolo,apolo,La Paz,la-paz,2026
+06afcd44-fcc8-7a1a-8000-b286facc91aa,finalDisposalSite,Botadero Municipal Batallas,OPEN_DUMP,OPERATING,-16.284799,-68.544302,Batallas,batallas,La Paz,la-paz,2026
+06afcd45-0a85-711d-8000-64d3a1e24a75,finalDisposalSite,BOTADERO WAÑAKAWA,OPEN_DUMP,OPERATING,-16.715422,-67.178218,Cajuata,cajuata,La Paz,la-paz,2026
+06b00bdd-0b60-706a-8000-b0a5e42f486b,finalDisposalSite,Relleno Sanitario de Agua Chica,SANITARY_LANDFILL,OPERATING,-22.067018,-65.562736,Villazón,villazon,Potosí,potosi,2026
+06b006e5-d0b2-7fb2-8000-081215112309,finalDisposalSite,relleno sanitario de Betanzos,SANITARY_LANDFILL,OPERATING,-19.558938,-65.324913,Betanzos,betanzos,Potosí,potosi,2026
+06afcd45-2d00-7057-8000-bba39b1db651,finalDisposalSite,S/N,DUMP,OPERATING,-17.021087,-68.604555,Caquiaviri,caquiaviri,La Paz,la-paz,2026
+06afcd45-a27c-724f-8000-34266e698624,finalDisposalSite,RELLENO SANITARIO COMUNIDAD DE CHAVARRIA,OPEN_DUMP,OPERATING,-15.483938,-67.890328,Guanay,guanay,La Paz,la-paz,2026
+06afcd45-4ee5-7d65-8000-2cae9e8e87c1,finalDisposalSite,BOTADERO Sukapata,OPEN_DUMP,OPERATING,-15.176488,-68.996909,Charazani,charazani,La Paz,la-paz,2026
+06afcd45-7e7f-7ba7-8000-8fc9ba2a6388,finalDisposalSite,botadero COMUNIDAD DE CHILLAMANI,OPEN_DUMP,CLOSURE_PLAN,-16.290545,-67.570349,Coripata,coripata,La Paz,la-paz,2026
+06afcd45-d27f-7541-8000-9aec1a6b4768,finalDisposalSite,Botadero Municiapal Jesus de Machaca,DUMP,,-16.745243,-68.8055,Jesús de Machaka,jesus-de-machaka,La Paz,la-paz,2026
+06afcd45-dfa1-75ec-8000-c8ae6669cda1,finalDisposalSite,BOTADERO DE LA ASUNTA,OPEN_DUMP,OPERATING,-16.109983,-67.196639,La Asunta,la-asunta,La Paz,la-paz,2026
+06afcd45-f204-75e8-8000-d6e4a91e9e4d,finalDisposalSite,Relleno Sak´a Churu,SANITARY_LANDFILL,OPERATING,-16.555355,-68.128828,Nuestra Señora de La Paz,nuestra-senora-de-la-paz,La Paz,la-paz,2026
+06afcd46-03db-72d5-8000-26ba1412beaf,finalDisposalSite,botadero municipal de Laja,OPEN_DUMP,OPERATING,-16.534473,-68.39037,Laja,laja,La Paz,la-paz,2026
+06afcd46-271e-70d6-8000-e21361a5795a,finalDisposalSite,Botadero Municiapal Mecapaca,DUMP,,-16.630478,-68.088061,Mecapaca,mecapaca,La Paz,la-paz,2026
+06b00c0c-37b5-79a1-8000-17a554b364a8,finalDisposalSite,Botadero Municipal de Puna,OPEN_DUMP,OPERATING,-19.803806,-65.502242,Puna,puna,Potosí,potosi,2026
+06afcd46-8df4-7673-8000-395db38edabd,finalDisposalSite,Botadero (Comunidad Catavicollo),CONTROLLED_DUMP,OPERATING,-18.921564,-66.76571,Challapata,challapata,Oruro,oruro,2026
+06afcd46-d3d2-7ebf-8000-562c0924731d,finalDisposalSite,RELLENO SANITARIO CIUDAD DE COBIJA (COBIJA),SANITARY_LANDFILL,OPERATING,-11.092671,-68.837081,Cobija,cobija,Pando,pando,2026
+06afcd47-a62e-7de5-8000-637fd82e862a,finalDisposalSite,BOTADERO A CIELO ABIERTO DEL MUNICIPIO DE SAN JOSE DE CHIQUITOS,OPEN_DUMP,OPERATING,-17.807288,-60.730619,San José,san-jose,Santa Cruz,santa-cruz,2026
+06afcd47-ce2a-7153-8000-bc72f8ba4b24,finalDisposalSite,BOTADERO DE SAN PEDRO LOCALIZADO EN EL DISTRITO DE SAN PEDRO,OPEN_DUMP,OPERATING,-16.808844,-63.503983,San Pedro,san-pedro-obispo-santisteban,Santa Cruz,santa-cruz,2026
+06afcd47-ddcc-7238-8000-b4dfcfa6c8dd,finalDisposalSite,Relleno COMPLEJO MUNICIPAL DE TRATATAMIENTO DE RESIDUOS SOLIDOS SANTA CRUZ  - EMACRUZ,SANITARY_LANDFILL,OPERATING,-17.944405,-63.038666,Santa Cruz de la Sierra,santa-cruz-de-la-sierra,Santa Cruz,santa-cruz,2026
+06afcd47-fd9f-72b8-8000-da6c93336580,finalDisposalSite,BOTADERO MUNICIPAL DE WARNES,OPEN_DUMP,OPERATING,-17.46673,-63.216963,Warnes,warnes,Santa Cruz,santa-cruz,2026
+06afcd48-0d6e-7adb-8000-36363664b4dc,finalDisposalSite,Botadero Municipal,OPEN_DUMP,OPERATING,-21.532592,-64.161487,Entre Ríos,entre-rios-oconnor,Tarija,tarija,2026
+06afcd48-1e79-7085-8000-823f0fb2997e,finalDisposalSite,Relleno Sanitario en Cañón Oculto-Yacuiba,SANITARY_LANDFILL,OPERATING,-21.978593,-63.636433,Yacuiba,yacuiba,Tarija,tarija,2026
+06b00ca9-6642-7087-8000-64bfca914eff,finalDisposalSite,Relleno sanitario de Punata,DUMP,,-17.540817,-65.8198,Punata,punata,Cochabamba,cochabamba,2026
+06b04967-215b-7009-8000-9356b011418d,finalDisposalSite,Botadero Municipal de Guayamerin,DUMP,,-10.790623,-65.383462,Guayaramerín,guayaramerin,Beni,beni,2026
+06b0496d-fbdc-70de-8000-49feb6098bf7,finalDisposalSite,Botadero Municipal de san andres,OPEN_DUMP,CLOSURE_PLAN,-15.254368,-63.864507,San Andrés,san-andres,Beni,beni,2026
+06b00c9b-19e3-7bd7-8000-bbff8654e015,finalDisposalSite,Botadero Municipal de Aiquile,DUMP,,-18.195511,-65.167742,Aiquile,aiquile,Cochabamba,cochabamba,2026
+06b00c9e-97eb-77af-8000-2da7a7c038f7,finalDisposalSite,Botadero Municipal de Chimoré,DUMP,,-17.00164,-65.139204,Chimoré,chimore,Cochabamba,cochabamba,2026
+06b049bb-35b3-7b2e-8000-4c143888b4c9,finalDisposalSite,Botadero Municipal de Sabaya,OPEN_DUMP,OPERATING,-18.997266,-68.104759,Sabaya,sabaya,Oruro,oruro,2026
+06b006bf-870a-7493-8000-939838c2639d,finalDisposalSite,Botadero Municipal de Achacachi,OPEN_DUMP,OPERATING,-16.042948,-68.699821,Achacachi,achacachi,La Paz,la-paz,2026
+06b049af-2709-78a3-8000-79aea7c6e0a2,finalDisposalSite,Complejo de Tratamiento de Residuos (CTR) de Tarija,SANITARY_LANDFILL,,-21.529634,-64.689968,San Lorenzo,san-lorenzo,Tarija,tarija,2026
+06b049ab-c97c-794b-8000-e319b0493c0f,finalDisposalSite,Botadero municipal de Sorata,CONTROLLED_DUMP,OPERATING,-15.775191,-68.374753,Sorata,sorata,La Paz,la-paz,2026
+06b04972-5eca-73af-8000-b9ddc6e0a3ec,finalDisposalSite,Botadero Municipal de San Ignacio de Velasco,DUMP,,-14.976714,-65.61263,San Ignacio,san-ignacio-moxos,Beni,beni,2026
+06b0497a-4ee6-7419-8000-1b7928d316ba,finalDisposalSite,Relleno Sanitario de Pampa Galana,SANITARY_LANDFILL,OPERATING,-21.498545,-64.692687,Tarija,tarija-municipio,Tarija,tarija,2026
+06b049ce-f486-73a5-8000-f1d0af37a2c4,finalDisposalSite,Botadero Municipal de San Lucas,DUMP,,-20.086374,-64.614555,San Lucas,san-lucas,Chuquisaca,chuquisaca,2026
+06b0498b-8176-731f-8000-8fdca4b0ad80,finalDisposalSite,BOTADERO DE SURUSAYA,CONTROLLED_DUMP,CLOSURE_PLAN,-16.615139,-68.112973,Achocalla,achocalla,La Paz,la-paz,2026
+06b00aba-0656-70b4-8000-88f214b32f17,finalDisposalSite,Botadero municipal de Bermejo,DUMP,,-22.735468,-64.311039,Bermejo,bermejo,Tarija,tarija,2026
+06b049ca-e770-7e0d-8000-1ccb4f35ac67,finalDisposalSite,Botadero Municipal de Monteagudo,DUMP,,-19.828618,-63.997856,Monteagudo,monteagudo,Chuquisaca,chuquisaca,2026
+06b049a8-c52f-7f13-8000-04c724be7e73,finalDisposalSite,RELLENO SANITARIO DE UCHUSUMA,OPEN_DUMP,OPERATING,-17.368068,-67.575664,Sicasica,sicasica,La Paz,la-paz,2026
+06b00ca4-5e4f-79c6-8000-478d5a9e0d63,organicTreatment,Planta de compostaje (Entre Ríos),,,-17.214765,-64.501745,Entre Ríos,entre-rios,Cochabamba,cochabamba,2026
+06aee212-3909-7ca4-8000-a4a236e06c8f,organicTreatment,Planta de compostaje (Vinto),,,-17.409456,-66.30536,Vinto,vinto,Cochabamba,cochabamba,2026
+06aee211-ad20-7d6b-8000-2dace1895bb8,organicTreatment,Planta de compostaje (Colcapirhua),,,-17.424596,-66.248411,Colcapirhua,colcapirhua,Cochabamba,cochabamba,2026
+06afcd42-c4af-7a99-8000-b23d50561c2f,recyclableTreatment,Planta de Selección y Compostaje Lechuguillas,,,-19.031967,-65.244938,Sucre,sucre,Chuquisaca,chuquisaca,2026
+06b006e5-d37c-7560-8000-ea3b8bdc0ea2,recyclableTreatment,RELLENO SANITARIO BETANZOS,,,-19.558938,-65.324913,Betanzos,betanzos,Potosí,potosi,2026
+06b00ca4-5b19-781f-8000-211f5214f7ce,recyclableTreatment,Planta de clasificación (Entre Ríos),,,-17.194426,-64.534829,Entre Ríos,entre-rios,Cochabamba,cochabamba,2026
+06b0498b-8578-7b6e-8000-326688107742,recyclableTreatment,Planta de clasificación (Achocalla),,,-16.573035,-68.172412,Achocalla,achocalla,La Paz,la-paz,2026
+06b049ab-cd86-70b5-8000-4e52594bbffe,recyclableTreatment,Planta de clasificación (Sorata),,,-15.772919,-68.650285,Sorata,sorata,La Paz,la-paz,2026
+06b04996-f56f-70f6-8000-adf0750a0933,recyclableTreatment,Planta de clasificación (Coroico),,,-16.193277,-67.692298,Coroico,coroico,La Paz,la-paz,2026
+06afcd45-f062-7625-8000-74884f680fca,recyclableTreatment,Planta de Tratamiento de Residuos Sólidos Inorgánicos,,,-16.552383,-68.128034,Nuestra Señora de La Paz,nuestra-senora-de-la-paz,La Paz,la-paz,2026
+06afcd45-a0c1-7835-8000-e666296fd8f8,recyclableTreatment,PUNTO DE ACOPIO,,,-15.484887,-67.88031,Guanay,guanay,La Paz,la-paz,2026
+06afcd45-c244-787f-8000-3b99d5d587b7,recyclableTreatment,PUNTO DE ACOPIO,,,-16.477152,-67.45742,Irupana,irupana,La Paz,la-paz,2026
+06afcd44-fa2e-7154-8000-c9578efb2fff,recyclableTreatment,PUNTO DE ACOPIO,,,-16.298171,-68.531653,Batallas,batallas,La Paz,la-paz,2026
+06afcd43-1806-7723-8000-8a898f9e99c2,recyclableTreatment,ALMACENAMIENTO DE RECICLAJE,,,-17.582682,-66.018558,Arbieto,arbieto,Cochabamba,cochabamba,2026
+06aee212-3a0d-7410-8000-5c7ec647ab3a,recyclableTreatment,Planta de clasificación (Vinto),,,-17.39793,-66.314345,Vinto,vinto,Cochabamba,cochabamba,2026
+06aee211-ae23-7390-8000-fcc3d512572f,recyclableTreatment,Planta de clasificación (Colcapirhua),,,-17.403501,-66.231525,Colcapirhua,colcapirhua,Cochabamba,cochabamba,2026
+06afcd44-4720-7500-8000-475f6f9385ed,recyclableTreatment,Planta de Separación de Residuos Recuperables.,,,-17.440642,-65.999666,Sacaba,sacaba,Cochabamba,cochabamba,2026
+06afcd47-0f0d-7dd2-8000-e1f224c6cc9a,recyclableTreatment,Planta de Selección y Clasificación Karachipampa,,,-19.555094,-65.735675,Potosí,potosi-municipio,Potosí,potosi,2026

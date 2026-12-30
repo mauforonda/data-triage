@@ -1,0 +1,4 @@
+office_id,territory_code,territory_name,territory_level,department_name,has_office,area_name,address,phone,email,administrative_staff,technical_staff,operative_staff
+06b06fe9-ec8e-7b21-8000-affc6bd181c5,011002,Huacaya (Autonomía Guaraní Chaqueño de Huacaya),Municipio,Chuquisaca,False,,,,,,,
+06b070ec-34e9-7ec7-8000-8cdea90a47e3,080101,Trinidad,Municipio,Beni,False,,,,,,,
+06b0700c-8ad7-755c-8000-5ca496cf7c38,090401,Santa Rosa,Municipio,Pando,False,,,,,,,

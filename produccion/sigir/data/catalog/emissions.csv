@@ -1,0 +1,152 @@
+territory_code,territory_name,territory_level,indicator,indicator_label,freq,time_period,value,obs_status,ref_population_year,ref_population_source,parts_declared,parts_expected,unit,measure_class
+010101,Sucre,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+010202,Tarvita,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+010501,Monteagudo,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+010702,San Lucas,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+010703,Incahuasi,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,0.0,,,,,,tCO2eq,flow
+010703,Incahuasi,Municipio,gei.waste_transport,Emisiones GEI - Recolección y transporte de residuos,A,2026,0.0,,,,2,2,tCO2eq,flow
+020101,Nuestra Señora de La Paz,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020102,Palca,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020103,Mecapaca,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020104,Achocalla,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020105,El Alto,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020201,Achacachi,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020202,Villa Ancoraimes,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020302,Caquiaviri,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020402,Mocomoco,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020403,Puerto Mayor de Carabuco,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020501,Chuma,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020601,Sorata,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020602,Guanay,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020607,Mapiri,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020701,Apolo,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020801,Viacha,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020806,Jesús de Machaka,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+020902,Sapahaqui,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021001,Inquisivi,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021003,Cajuata,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021004,Colquiri,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021101,Chulumani,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021102,Irupana,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021104,Palos Blancos,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021105,La Asunta,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021201,Pucarani,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021202,Laja,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021203,Batallas,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021301,Sicasica,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021304,Calamarca,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021305,Patacamaya,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021401,Coroico,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021402,Coripata,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021601,Charazani,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+021701,Copacabana,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+022001,Caranavi,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+030101,Cochabamba,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+030201,Aiquile,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+030301,Ayopaya,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+030303,Cocapata,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+030403,Arbieto,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+030701,Capinota,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+030801,Cliza,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+030901,Quillacollo,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+030902,Sipesipe,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,0.0,,,,,,tCO2eq,flow
+030902,Sipesipe,Municipio,gei.waste_transport,Emisiones GEI - Recolección y transporte de residuos,A,2026,0.0,,,,2,2,tCO2eq,flow
+030903,Tiquipaya,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,0.0,,,,,,tCO2eq,flow
+030903,Tiquipaya,Municipio,gei.waste_transport,Emisiones GEI - Recolección y transporte de residuos,A,2026,0.0,,,,2,2,tCO2eq,flow
+030904,Vinto,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,0.0,,,,,,tCO2eq,flow
+030904,Vinto,Municipio,gei.waste_transport,Emisiones GEI - Recolección y transporte de residuos,A,2026,0.0,,,,2,2,tCO2eq,flow
+030905,Colcapirhua,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+031001,Sacaba,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+031002,Colomi,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+031003,Villa Tunari,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+031101,Tapacarí,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+031204,Chimoré,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+031205,Puerto Villarroel,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,0.0,,,,,,tCO2eq,flow
+031205,Puerto Villarroel,Municipio,gei.waste_transport,Emisiones GEI - Recolección y transporte de residuos,A,2026,0.0,,,,2,2,tCO2eq,flow
+031206,Entre Ríos,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+031301,Mizque,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+031401,Punata,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+031601,Tiraque,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+031602,Shinahota,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+040101,Oruro,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+040102,Caracollo,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+040104,Paria,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,0.0,,,,,,tCO2eq,flow
+040104,Paria,Municipio,gei.waste_transport,Emisiones GEI - Recolección y transporte de residuos,A,2026,0.0,,,,2,2,tCO2eq,flow
+040201,Challapata,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+040301,Corque,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+040701,Huanuni,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+040901,Sabaya,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050101,Potosí,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050102,Tinguipaya,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050201,Uncía,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050202,Chayanta,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050203,Llallagua,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050301,Betanzos,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050401,Colquechaca,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050402,Ravelo,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050403,Pocoata,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050405,San Pedro de Macha,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050501,San Pedro,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050601,Cotagaita,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050701,Sacaca,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+050801,Tupiza,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+051101,Puna,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+051201,Uyuni,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+051501,Villazón,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+060101,Tarija,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+060201,Padcaya,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+060202,Bermejo,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+060301,Yacuiba,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+060302,Caraparí,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+060303,Villa Montes,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+060401,Uriondo,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+060501,San Lorenzo,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+060601,Entre Ríos,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070101,Santa Cruz de la Sierra,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070102,Cotoca,Municipio,gei.transport,Emisiones GEI - Transporte,A,2025,,,,,,,tCO2eq,flow
+070102,Cotoca,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070103,Porongo,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070104,La Guardia,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070105,El Torno,Municipio,gei.transport,Emisiones GEI - Transporte,A,2025,,,,,,,tCO2eq,flow
+070105,El Torno,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070201,Warnes,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070301,San Ignacio,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070302,San Miguel,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070402,San Carlos,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070403,Yapacaní,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070501,San José,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070502,Pailón,Municipio,gei.transport,Emisiones GEI - Transporte,A,2025,,,,,,,tCO2eq,flow
+070502,Pailón,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070503,Roboré,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070601,Portachuelo,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070602,Santa Rosa,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070703,Cabezas,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070706,Camiri,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+070801,Vallegrande,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071001,Montero,Municipio,gei.transport,Emisiones GEI - Transporte,A,2025,,,,,,,tCO2eq,flow
+071001,Montero,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071002,General Saavedra,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071003,Mineros,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071005,San Pedro,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071101,Concepción,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,0.0,,,,,,tCO2eq,flow
+071101,Concepción,Municipio,gei.waste_transport,Emisiones GEI - Recolección y transporte de residuos,A,2026,0.0,,,,2,2,tCO2eq,flow
+071103,San Julián,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071106,Cuatro Cañadas,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071201,San Matías,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071301,Comarapa,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071401,Puerto Suárez,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071402,Puerto Quijarro,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071501,Ascención de Guarayos,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+071503,El Puente,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+080101,Trinidad,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+080201,Riberalta,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+080202,Guayaramerín,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+080302,San Borja,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+080401,Santa Ana,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+080501,San Ignacio,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+080602,San Andrés,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow
+090101,Cobija,Municipio,gei.transport,Emisiones GEI - Transporte,A,2026,,,,,,,tCO2eq,flow

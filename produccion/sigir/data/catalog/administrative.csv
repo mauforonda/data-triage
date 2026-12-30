@@ -1,0 +1,10 @@
+territory_code,territory_name,territory_level,indicator,indicator_label,freq,time_period,value,obs_status,ref_population_year,ref_population_source,parts_declared,parts_expected,unit,measure_class
+01,Chuquisaca,Departamento,administrative.hazardous_operators,Operadores autorizados de residuos peligrosos,A,2026,0.0,,,,,,operadores,stock
+02,La Paz,Departamento,administrative.hazardous_operators,Operadores autorizados de residuos peligrosos,A,2026,0.0,,,,,,operadores,stock
+03,Cochabamba,Departamento,administrative.hazardous_operators,Operadores autorizados de residuos peligrosos,A,2026,0.0,,,,,,operadores,stock
+04,Oruro,Departamento,administrative.hazardous_operators,Operadores autorizados de residuos peligrosos,A,2026,0.0,,,,,,operadores,stock
+05,Potosí,Departamento,administrative.hazardous_operators,Operadores autorizados de residuos peligrosos,A,2026,0.0,,,,,,operadores,stock
+06,Tarija,Departamento,administrative.hazardous_operators,Operadores autorizados de residuos peligrosos,A,2026,0.0,,,,,,operadores,stock
+07,Santa Cruz,Departamento,administrative.hazardous_operators,Operadores autorizados de residuos peligrosos,A,2026,0.0,,,,,,operadores,stock
+08,Beni,Departamento,administrative.hazardous_operators,Operadores autorizados de residuos peligrosos,A,2026,0.0,,,,,,operadores,stock
+09,Pando,Departamento,administrative.hazardous_operators,Operadores autorizados de residuos peligrosos,A,2026,0.0,,,,,,operadores,stock

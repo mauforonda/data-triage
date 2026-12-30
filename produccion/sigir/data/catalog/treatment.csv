@@ -1,0 +1,1032 @@
+territory_code,territory_name,territory_level,indicator,indicator_label,freq,time_period,value,obs_status,ref_population_year,ref_population_source,parts_declared,parts_expected,unit,measure_class
+010101,Sucre,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,304.17,,,,,,t,flow
+010101,Sucre,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+010101,Sucre,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+010202,Tarvita,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+010202,Tarvita,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+010202,Tarvita,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+010202,Tarvita,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+010202,Tarvita,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+010202,Tarvita,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+010202,Tarvita,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+010202,Tarvita,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+010501,Monteagudo,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+010501,Monteagudo,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+010501,Monteagudo,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+010501,Monteagudo,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+010501,Monteagudo,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+010702,San Lucas,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+010702,San Lucas,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+010702,San Lucas,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+010702,San Lucas,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+010702,San Lucas,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+010703,Incahuasi,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+010703,Incahuasi,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+010703,Incahuasi,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+010703,Incahuasi,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+010703,Incahuasi,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+010703,Incahuasi,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+010703,Incahuasi,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+010703,Incahuasi,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+020101,Nuestra Señora de La Paz,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,21.0,,,,,,t,flow
+020101,Nuestra Señora de La Paz,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+020101,Nuestra Señora de La Paz,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+020102,Palca,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+020102,Palca,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+020102,Palca,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+020103,Mecapaca,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+020103,Mecapaca,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+020103,Mecapaca,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+020103,Mecapaca,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+020103,Mecapaca,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+020103,Mecapaca,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+020103,Mecapaca,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+020103,Mecapaca,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+020103,Mecapaca,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+020103,Mecapaca,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+020104,Achocalla,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+020104,Achocalla,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+020104,Achocalla,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+020104,Achocalla,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+020104,Achocalla,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+020104,Achocalla,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+020105,El Alto,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+020105,El Alto,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+020105,El Alto,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+020105,El Alto,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+020105,El Alto,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+020105,El Alto,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+020105,El Alto,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+020105,El Alto,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+020105,El Alto,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+020105,El Alto,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+020201,Achacachi,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+020201,Achacachi,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+020201,Achacachi,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+020201,Achacachi,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+020201,Achacachi,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+020201,Achacachi,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+020201,Achacachi,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+020201,Achacachi,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+020202,Villa Ancoraimes,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+020202,Villa Ancoraimes,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+020202,Villa Ancoraimes,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+020202,Villa Ancoraimes,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+020202,Villa Ancoraimes,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+020202,Villa Ancoraimes,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+020202,Villa Ancoraimes,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+020202,Villa Ancoraimes,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+020302,Caquiaviri,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+020302,Caquiaviri,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+020302,Caquiaviri,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+020302,Caquiaviri,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+020302,Caquiaviri,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+020302,Caquiaviri,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+020302,Caquiaviri,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+020302,Caquiaviri,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+020402,Mocomoco,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+020402,Mocomoco,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+020402,Mocomoco,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+020402,Mocomoco,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+020402,Mocomoco,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+020402,Mocomoco,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+020402,Mocomoco,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+020402,Mocomoco,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+020403,Puerto Mayor de Carabuco,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+020403,Puerto Mayor de Carabuco,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+020403,Puerto Mayor de Carabuco,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+020403,Puerto Mayor de Carabuco,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+020403,Puerto Mayor de Carabuco,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+020403,Puerto Mayor de Carabuco,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+020403,Puerto Mayor de Carabuco,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+020403,Puerto Mayor de Carabuco,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+020501,Chuma,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+020501,Chuma,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+020501,Chuma,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+020501,Chuma,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+020501,Chuma,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+020501,Chuma,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+020501,Chuma,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+020501,Chuma,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+020601,Sorata,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+020601,Sorata,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+020601,Sorata,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+020601,Sorata,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+020601,Sorata,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+020601,Sorata,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+020602,Guanay,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,0.2,,,,,,t,flow
+020602,Guanay,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+020602,Guanay,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+020607,Mapiri,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+020607,Mapiri,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+020607,Mapiri,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+020607,Mapiri,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+020607,Mapiri,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+020607,Mapiri,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+020607,Mapiri,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+020607,Mapiri,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+020701,Apolo,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+020701,Apolo,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+020701,Apolo,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+020701,Apolo,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+020701,Apolo,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+020701,Apolo,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+020701,Apolo,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+020701,Apolo,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+020801,Viacha,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+020801,Viacha,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+020801,Viacha,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+020801,Viacha,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+020801,Viacha,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+020806,Jesús de Machaka,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+020806,Jesús de Machaka,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+020806,Jesús de Machaka,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+020806,Jesús de Machaka,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+020806,Jesús de Machaka,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+020806,Jesús de Machaka,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+020806,Jesús de Machaka,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+020806,Jesús de Machaka,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+020806,Jesús de Machaka,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+020806,Jesús de Machaka,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+020902,Sapahaqui,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+020902,Sapahaqui,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+020902,Sapahaqui,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+020902,Sapahaqui,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+020902,Sapahaqui,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+020902,Sapahaqui,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+020902,Sapahaqui,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+020902,Sapahaqui,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+020902,Sapahaqui,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+020902,Sapahaqui,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+021001,Inquisivi,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021001,Inquisivi,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021001,Inquisivi,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021001,Inquisivi,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+021001,Inquisivi,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+021001,Inquisivi,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+021001,Inquisivi,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+021001,Inquisivi,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+021003,Cajuata,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021003,Cajuata,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021003,Cajuata,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021003,Cajuata,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+021003,Cajuata,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+021003,Cajuata,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+021003,Cajuata,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+021003,Cajuata,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+021004,Colquiri,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021004,Colquiri,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021004,Colquiri,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021004,Colquiri,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+021004,Colquiri,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+021004,Colquiri,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+021004,Colquiri,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+021004,Colquiri,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+021101,Chulumani,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+021101,Chulumani,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+021101,Chulumani,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+021101,Chulumani,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+021101,Chulumani,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+021102,Irupana,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+021102,Irupana,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+021102,Irupana,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+021104,Palos Blancos,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021104,Palos Blancos,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021104,Palos Blancos,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021104,Palos Blancos,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+021104,Palos Blancos,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+021104,Palos Blancos,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+021105,La Asunta,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021105,La Asunta,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021105,La Asunta,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021105,La Asunta,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+021105,La Asunta,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+021105,La Asunta,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+021105,La Asunta,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+021105,La Asunta,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+021201,Pucarani,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021201,Pucarani,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021201,Pucarani,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021201,Pucarani,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+021201,Pucarani,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+021201,Pucarani,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+021201,Pucarani,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+021201,Pucarani,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+021202,Laja,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+021202,Laja,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+021202,Laja,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+021202,Laja,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+021202,Laja,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+021203,Batallas,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021203,Batallas,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021203,Batallas,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021203,Batallas,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+021203,Batallas,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+021203,Batallas,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+021301,Sicasica,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021301,Sicasica,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021301,Sicasica,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021301,Sicasica,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+021301,Sicasica,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+021301,Sicasica,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+021301,Sicasica,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+021301,Sicasica,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+021304,Calamarca,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+021304,Calamarca,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+021304,Calamarca,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+021304,Calamarca,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+021304,Calamarca,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+021305,Patacamaya,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021305,Patacamaya,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021305,Patacamaya,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021305,Patacamaya,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+021305,Patacamaya,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+021305,Patacamaya,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+021305,Patacamaya,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+021401,Coroico,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021401,Coroico,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021401,Coroico,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021401,Coroico,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+021401,Coroico,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+021401,Coroico,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+021402,Coripata,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021402,Coripata,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+021402,Coripata,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+021402,Coripata,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+021402,Coripata,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+021402,Coripata,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+021402,Coripata,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+021601,Charazani,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021601,Charazani,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021601,Charazani,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021601,Charazani,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+021601,Charazani,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+021601,Charazani,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+021601,Charazani,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+021601,Charazani,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+021701,Copacabana,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+021701,Copacabana,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+021701,Copacabana,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+021701,Copacabana,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+021701,Copacabana,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+021701,Copacabana,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+022001,Caranavi,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,0.56,,,,,,t,flow
+022001,Caranavi,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+022001,Caranavi,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+030101,Cochabamba,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,730.0,,,,,,t,flow
+030101,Cochabamba,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+030101,Cochabamba,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+030201,Aiquile,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+030201,Aiquile,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+030201,Aiquile,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+030301,Ayopaya,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+030301,Ayopaya,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+030301,Ayopaya,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+030301,Ayopaya,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+030301,Ayopaya,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+030301,Ayopaya,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+030301,Ayopaya,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+030301,Ayopaya,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+030303,Cocapata,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+030303,Cocapata,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+030303,Cocapata,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+030303,Cocapata,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+030303,Cocapata,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+030303,Cocapata,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+030303,Cocapata,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+030303,Cocapata,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+030403,Arbieto,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,3.91,,,,,,t,flow
+030403,Arbieto,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+030403,Arbieto,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+030701,Capinota,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+030701,Capinota,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+030701,Capinota,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+030701,Capinota,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+030701,Capinota,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+030701,Capinota,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+030701,Capinota,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+030701,Capinota,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+030801,Cliza,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+030801,Cliza,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+030801,Cliza,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+030801,Cliza,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+030801,Cliza,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+030901,Quillacollo,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+030901,Quillacollo,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+030901,Quillacollo,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+030901,Quillacollo,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+030901,Quillacollo,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+030901,Quillacollo,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+030901,Quillacollo,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+030901,Quillacollo,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+030901,Quillacollo,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+030901,Quillacollo,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+030902,Sipesipe,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+030902,Sipesipe,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+030902,Sipesipe,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+030902,Sipesipe,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+030902,Sipesipe,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+030902,Sipesipe,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+030902,Sipesipe,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+030902,Sipesipe,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+030902,Sipesipe,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+030902,Sipesipe,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+030903,Tiquipaya,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+030903,Tiquipaya,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+030903,Tiquipaya,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+030903,Tiquipaya,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+030903,Tiquipaya,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+030904,Vinto,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+030904,Vinto,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+030904,Vinto,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+030905,Colcapirhua,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+030905,Colcapirhua,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+030905,Colcapirhua,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+031001,Sacaba,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,21.54,,,,,,t,flow
+031001,Sacaba,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+031001,Sacaba,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+031002,Colomi,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+031002,Colomi,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+031002,Colomi,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+031002,Colomi,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+031002,Colomi,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+031002,Colomi,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+031002,Colomi,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+031002,Colomi,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+031003,Villa Tunari,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,3.2,,,,,,t,flow
+031003,Villa Tunari,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+031003,Villa Tunari,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+031003,Villa Tunari,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+031003,Villa Tunari,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+031003,Villa Tunari,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,40.0,,,,,,%,ratio
+031101,Tapacarí,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+031101,Tapacarí,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+031101,Tapacarí,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+031101,Tapacarí,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+031101,Tapacarí,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+031101,Tapacarí,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+031101,Tapacarí,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+031101,Tapacarí,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+031204,Chimoré,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+031204,Chimoré,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+031204,Chimoré,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+031204,Chimoré,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+031204,Chimoré,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+031204,Chimoré,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+031204,Chimoré,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+031204,Chimoré,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+031204,Chimoré,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+031204,Chimoré,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+031205,Puerto Villarroel,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+031205,Puerto Villarroel,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+031205,Puerto Villarroel,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+031205,Puerto Villarroel,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+031205,Puerto Villarroel,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+031206,Entre Ríos,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+031206,Entre Ríos,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+031206,Entre Ríos,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+031301,Mizque,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+031301,Mizque,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+031301,Mizque,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+031301,Mizque,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+031301,Mizque,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+031301,Mizque,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+031301,Mizque,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+031301,Mizque,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+031301,Mizque,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+031301,Mizque,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+031401,Punata,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+031401,Punata,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+031401,Punata,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+031401,Punata,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+031401,Punata,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+031401,Punata,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+031401,Punata,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+031401,Punata,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+031401,Punata,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+031401,Punata,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+031601,Tiraque,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+031601,Tiraque,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+031601,Tiraque,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+031601,Tiraque,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+031601,Tiraque,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+031601,Tiraque,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+031601,Tiraque,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+031601,Tiraque,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+031602,Shinahota,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+031602,Shinahota,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+031602,Shinahota,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+031602,Shinahota,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+031602,Shinahota,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+031602,Shinahota,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+031602,Shinahota,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+031602,Shinahota,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+040101,Oruro,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+040101,Oruro,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+040101,Oruro,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+040102,Caracollo,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+040102,Caracollo,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+040102,Caracollo,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+040102,Caracollo,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+040102,Caracollo,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+040102,Caracollo,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+040104,Paria,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+040104,Paria,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+040104,Paria,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+040104,Paria,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+040104,Paria,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+040104,Paria,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+040104,Paria,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+040104,Paria,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+040104,Paria,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+040104,Paria,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+040201,Challapata,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+040201,Challapata,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+040201,Challapata,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+040201,Challapata,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+040201,Challapata,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+040201,Challapata,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+040201,Challapata,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+040301,Corque,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+040301,Corque,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+040301,Corque,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+040301,Corque,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+040301,Corque,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+040301,Corque,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+040301,Corque,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+040301,Corque,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+040701,Huanuni,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+040701,Huanuni,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+040701,Huanuni,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+040701,Huanuni,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+040701,Huanuni,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+040701,Huanuni,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+040701,Huanuni,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+040901,Sabaya,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+040901,Sabaya,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+040901,Sabaya,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+040901,Sabaya,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+040901,Sabaya,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+040901,Sabaya,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+040901,Sabaya,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+040901,Sabaya,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+040901,Sabaya,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+040901,Sabaya,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+050101,Potosí,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050101,Potosí,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+050101,Potosí,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050101,Potosí,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+050101,Potosí,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+050102,Tinguipaya,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+050102,Tinguipaya,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+050102,Tinguipaya,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050102,Tinguipaya,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+050102,Tinguipaya,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050102,Tinguipaya,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+050102,Tinguipaya,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+050102,Tinguipaya,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+050102,Tinguipaya,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+050102,Tinguipaya,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+050201,Uncía,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+050201,Uncía,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+050201,Uncía,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+050201,Uncía,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+050201,Uncía,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+050201,Uncía,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+050201,Uncía,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+050201,Uncía,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+050202,Chayanta,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+050202,Chayanta,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+050202,Chayanta,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050202,Chayanta,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+050202,Chayanta,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050202,Chayanta,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+050202,Chayanta,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+050202,Chayanta,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+050202,Chayanta,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+050202,Chayanta,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+050203,Llallagua,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+050203,Llallagua,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+050203,Llallagua,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050203,Llallagua,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+050203,Llallagua,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050203,Llallagua,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+050203,Llallagua,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+050203,Llallagua,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+050203,Llallagua,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+050203,Llallagua,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+050301,Betanzos,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050301,Betanzos,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+050301,Betanzos,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050301,Betanzos,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+050301,Betanzos,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+050401,Colquechaca,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+050401,Colquechaca,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+050401,Colquechaca,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+050401,Colquechaca,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+050401,Colquechaca,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+050401,Colquechaca,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+050401,Colquechaca,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+050401,Colquechaca,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+050402,Ravelo,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+050402,Ravelo,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+050402,Ravelo,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+050402,Ravelo,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+050402,Ravelo,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+050402,Ravelo,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+050402,Ravelo,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+050402,Ravelo,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+050403,Pocoata,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+050403,Pocoata,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+050403,Pocoata,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+050403,Pocoata,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+050403,Pocoata,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+050403,Pocoata,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+050403,Pocoata,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+050403,Pocoata,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+050405,San Pedro de Macha,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050405,San Pedro de Macha,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+050405,San Pedro de Macha,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050405,San Pedro de Macha,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+050405,San Pedro de Macha,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+050405,San Pedro de Macha,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+050405,San Pedro de Macha,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+050405,San Pedro de Macha,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+050501,San Pedro,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+050501,San Pedro,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+050501,San Pedro,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050501,San Pedro,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+050501,San Pedro,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050501,San Pedro,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+050501,San Pedro,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+050501,San Pedro,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+050501,San Pedro,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+050501,San Pedro,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+050601,Cotagaita,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+050601,Cotagaita,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+050601,Cotagaita,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050601,Cotagaita,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+050601,Cotagaita,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+050601,Cotagaita,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+050601,Cotagaita,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+050601,Cotagaita,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+050601,Cotagaita,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+050601,Cotagaita,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+050701,Sacaca,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+050701,Sacaca,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+050701,Sacaca,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+050701,Sacaca,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+050701,Sacaca,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+050701,Sacaca,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+050701,Sacaca,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+050701,Sacaca,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+050801,Tupiza,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+050801,Tupiza,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+050801,Tupiza,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+050801,Tupiza,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+050801,Tupiza,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+050801,Tupiza,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+050801,Tupiza,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+050801,Tupiza,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+051101,Puna,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+051101,Puna,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+051101,Puna,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+051101,Puna,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+051101,Puna,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+051101,Puna,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+051101,Puna,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+051101,Puna,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+051101,Puna,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+051101,Puna,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+051201,Uyuni,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+051201,Uyuni,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+051201,Uyuni,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+051201,Uyuni,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+051201,Uyuni,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+051201,Uyuni,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+051201,Uyuni,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+051201,Uyuni,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+051201,Uyuni,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+051201,Uyuni,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+051501,Villazón,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,7.06,,,,1,2,t,flow
+051501,Villazón,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,4.0,,,,,,t,flow
+051501,Villazón,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+051501,Villazón,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+060101,Tarija,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,46.7,,,,,,m³,flow
+060101,Tarija,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,28.0,,,,1,1,t,flow
+060101,Tarija,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,28.0,,,,,,t,flow
+060101,Tarija,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+060101,Tarija,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+060101,Tarija,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+060101,Tarija,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+060101,Tarija,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,1.2,,,,,,%,ratio
+060201,Padcaya,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+060201,Padcaya,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+060201,Padcaya,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+060201,Padcaya,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+060201,Padcaya,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+060201,Padcaya,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+060201,Padcaya,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+060201,Padcaya,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+060201,Padcaya,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+060201,Padcaya,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+060202,Bermejo,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+060202,Bermejo,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+060202,Bermejo,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+060202,Bermejo,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+060202,Bermejo,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+060301,Yacuiba,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+060301,Yacuiba,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+060301,Yacuiba,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+060301,Yacuiba,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+060301,Yacuiba,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+060301,Yacuiba,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+060301,Yacuiba,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+060301,Yacuiba,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+060301,Yacuiba,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+060301,Yacuiba,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+060302,Caraparí,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+060302,Caraparí,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+060302,Caraparí,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+060302,Caraparí,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+060302,Caraparí,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+060303,Villa Montes,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+060303,Villa Montes,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+060303,Villa Montes,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+060303,Villa Montes,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+060303,Villa Montes,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+060303,Villa Montes,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+060303,Villa Montes,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+060401,Uriondo,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+060401,Uriondo,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+060401,Uriondo,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+060501,San Lorenzo,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+060501,San Lorenzo,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+060501,San Lorenzo,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+060601,Entre Ríos,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+060601,Entre Ríos,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,73.68,,,,,,t,flow
+060601,Entre Ríos,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+060601,Entre Ríos,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+060601,Entre Ríos,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+060601,Entre Ríos,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+060601,Entre Ríos,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+070101,Santa Cruz de la Sierra,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,28.0,,,,,,t,flow
+070101,Santa Cruz de la Sierra,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+070101,Santa Cruz de la Sierra,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+070102,Cotoca,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+070102,Cotoca,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+070102,Cotoca,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+070102,Cotoca,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+070102,Cotoca,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+070102,Cotoca,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+070102,Cotoca,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+070102,Cotoca,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+070103,Porongo,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+070103,Porongo,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+070103,Porongo,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+070103,Porongo,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+070103,Porongo,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+070103,Porongo,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+070103,Porongo,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+070103,Porongo,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+070104,La Guardia,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+070104,La Guardia,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070104,La Guardia,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070104,La Guardia,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+070104,La Guardia,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070104,La Guardia,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070104,La Guardia,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+070104,La Guardia,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+070104,La Guardia,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+070104,La Guardia,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+070105,El Torno,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+070105,El Torno,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+070105,El Torno,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+070105,El Torno,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+070105,El Torno,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+070105,El Torno,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+070105,El Torno,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+070105,El Torno,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+070201,Warnes,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+070201,Warnes,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070201,Warnes,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070201,Warnes,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+070201,Warnes,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070201,Warnes,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070201,Warnes,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+070201,Warnes,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+070201,Warnes,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+070201,Warnes,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+070301,San Ignacio,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,12.0,,,,1,1,t,flow
+070301,San Ignacio,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070301,San Ignacio,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+070301,San Ignacio,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070301,San Ignacio,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,12.0,,,,,,t,flow
+070301,San Ignacio,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,66.7,,,,,,%,ratio
+070301,San Ignacio,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,8.0,,,,,,t,flow
+070301,San Ignacio,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,66.7,,,,,,%,ratio
+070302,San Miguel,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+070302,San Miguel,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+070302,San Miguel,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+070302,San Miguel,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+070302,San Miguel,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+070302,San Miguel,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+070302,San Miguel,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+070302,San Miguel,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+070402,San Carlos,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+070402,San Carlos,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070402,San Carlos,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070402,San Carlos,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+070402,San Carlos,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070402,San Carlos,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070402,San Carlos,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+070402,San Carlos,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+070402,San Carlos,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+070402,San Carlos,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+070403,Yapacaní,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+070403,Yapacaní,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+070403,Yapacaní,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+070501,San José,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+070501,San José,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+070501,San José,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+070501,San José,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+070501,San José,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+070501,San José,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+070501,San José,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+070501,San José,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+070502,Pailón,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+070502,Pailón,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+070502,Pailón,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+070502,Pailón,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+070502,Pailón,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+070502,Pailón,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+070503,Roboré,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+070503,Roboré,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+070503,Roboré,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+070503,Roboré,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+070503,Roboré,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+070503,Roboré,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+070503,Roboré,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+070503,Roboré,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+070601,Portachuelo,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+070601,Portachuelo,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070601,Portachuelo,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070601,Portachuelo,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+070601,Portachuelo,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070601,Portachuelo,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070601,Portachuelo,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+070601,Portachuelo,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+070601,Portachuelo,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+070601,Portachuelo,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+070602,Santa Rosa,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+070602,Santa Rosa,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+070602,Santa Rosa,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+070602,Santa Rosa,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+070602,Santa Rosa,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+070602,Santa Rosa,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+070602,Santa Rosa,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+070602,Santa Rosa,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+070703,Cabezas,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+070703,Cabezas,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+070703,Cabezas,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+070703,Cabezas,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+070703,Cabezas,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+070703,Cabezas,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+070703,Cabezas,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+070703,Cabezas,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+070706,Camiri,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+070706,Camiri,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+070706,Camiri,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+070706,Camiri,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+070706,Camiri,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+070706,Camiri,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+070706,Camiri,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+070801,Vallegrande,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+070801,Vallegrande,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+070801,Vallegrande,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+070801,Vallegrande,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+070801,Vallegrande,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+070801,Vallegrande,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+070801,Vallegrande,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+071001,Montero,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+071001,Montero,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+071001,Montero,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+071001,Montero,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+071001,Montero,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+071001,Montero,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+071001,Montero,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+071002,General Saavedra,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+071002,General Saavedra,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071002,General Saavedra,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071002,General Saavedra,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+071002,General Saavedra,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071002,General Saavedra,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071002,General Saavedra,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+071002,General Saavedra,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+071002,General Saavedra,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+071002,General Saavedra,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+071003,Mineros,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+071003,Mineros,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+071003,Mineros,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+071003,Mineros,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+071003,Mineros,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+071003,Mineros,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+071003,Mineros,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+071005,San Pedro,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+071005,San Pedro,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071005,San Pedro,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071005,San Pedro,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+071005,San Pedro,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071005,San Pedro,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071005,San Pedro,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+071005,San Pedro,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+071005,San Pedro,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+071005,San Pedro,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+071101,Concepción,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+071101,Concepción,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071101,Concepción,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071101,Concepción,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+071101,Concepción,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071101,Concepción,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071101,Concepción,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+071101,Concepción,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+071101,Concepción,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+071101,Concepción,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+071103,San Julián,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+071103,San Julián,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071103,San Julián,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071103,San Julián,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+071103,San Julián,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071103,San Julián,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071103,San Julián,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+071103,San Julián,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+071103,San Julián,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+071103,San Julián,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+071106,Cuatro Cañadas,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+071106,Cuatro Cañadas,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+071106,Cuatro Cañadas,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+071106,Cuatro Cañadas,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+071106,Cuatro Cañadas,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+071106,Cuatro Cañadas,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+071106,Cuatro Cañadas,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+071106,Cuatro Cañadas,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+071201,San Matías,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+071201,San Matías,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+071201,San Matías,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+071201,San Matías,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+071201,San Matías,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+071201,San Matías,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+071201,San Matías,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+071201,San Matías,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+071301,Comarapa,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,,,,,,t,flow
+071301,Comarapa,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,,,,,,t,flow
+071301,Comarapa,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+071401,Puerto Suárez,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+071401,Puerto Suárez,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+071401,Puerto Suárez,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+071401,Puerto Suárez,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+071401,Puerto Suárez,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+071401,Puerto Suárez,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+071401,Puerto Suárez,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+071401,Puerto Suárez,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+071402,Puerto Quijarro,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+071402,Puerto Quijarro,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071402,Puerto Quijarro,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071402,Puerto Quijarro,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+071402,Puerto Quijarro,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071402,Puerto Quijarro,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071402,Puerto Quijarro,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+071402,Puerto Quijarro,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+071402,Puerto Quijarro,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+071402,Puerto Quijarro,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+071501,Ascención de Guarayos,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+071501,Ascención de Guarayos,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071501,Ascención de Guarayos,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071501,Ascención de Guarayos,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+071501,Ascención de Guarayos,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+071501,Ascención de Guarayos,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+071501,Ascención de Guarayos,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+071501,Ascención de Guarayos,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+071501,Ascención de Guarayos,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+071501,Ascención de Guarayos,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+071503,El Puente,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,O,,,,,m³,flow
+071503,El Puente,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,O,,,,,%,ratio
+071503,El Puente,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,O,,,,,t,flow
+071503,El Puente,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,O,,,,,t,flow
+071503,El Puente,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,O,,,,,%,ratio
+071503,El Puente,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,O,,,,,t,flow
+071503,El Puente,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,O,,,,,%,ratio
+071503,El Puente,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,O,,,,,%,ratio
+080101,Trinidad,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+080101,Trinidad,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080101,Trinidad,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080101,Trinidad,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+080101,Trinidad,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080101,Trinidad,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080101,Trinidad,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+080101,Trinidad,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+080101,Trinidad,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+080101,Trinidad,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+080201,Riberalta,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,90.0,,,,2,2,t,flow
+080201,Riberalta,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,30.0,,,,,,t,flow
+080201,Riberalta,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,60.0,,,,,,t,flow
+080201,Riberalta,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,,,,,,t,flow
+080201,Riberalta,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,16.7,,,,,,%,ratio
+080202,Guayaramerín,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+080202,Guayaramerín,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080202,Guayaramerín,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080202,Guayaramerín,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+080202,Guayaramerín,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080202,Guayaramerín,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080202,Guayaramerín,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+080202,Guayaramerín,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+080202,Guayaramerín,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+080202,Guayaramerín,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+080302,San Borja,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+080302,San Borja,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080302,San Borja,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080302,San Borja,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+080302,San Borja,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080302,San Borja,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080302,San Borja,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+080302,San Borja,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+080302,San Borja,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+080302,San Borja,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+080304,Puerto Menor de Rurrenabaque,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+080304,Puerto Menor de Rurrenabaque,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+080304,Puerto Menor de Rurrenabaque,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+080304,Puerto Menor de Rurrenabaque,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+080401,Santa Ana,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+080401,Santa Ana,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080401,Santa Ana,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080401,Santa Ana,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+080401,Santa Ana,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080401,Santa Ana,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080401,Santa Ana,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+080401,Santa Ana,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+080401,Santa Ana,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+080401,Santa Ana,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+080501,San Ignacio,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+080501,San Ignacio,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080501,San Ignacio,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080501,San Ignacio,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+080501,San Ignacio,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080501,San Ignacio,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080501,San Ignacio,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+080501,San Ignacio,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+080501,San Ignacio,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+080501,San Ignacio,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+080602,San Andrés,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+080602,San Andrés,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080602,San Andrés,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080602,San Andrés,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+080602,San Andrés,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+080602,San Andrés,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+080602,San Andrés,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+080602,San Andrés,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+080602,San Andrés,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+080602,San Andrés,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio
+090101,Cobija,Municipio,treatment.disposal_volume_saved,Volumen de relleno sanitario ahorrado,A,2026,,M,,,,,m³,flow
+090101,Cobija,Municipio,treatment.ingested_total,Masa de residuos ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+090101,Cobija,Municipio,treatment.organic_net_mass,Masa neta de residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+090101,Cobija,Municipio,treatment.organic_recovery_rate,Tasa de residuos orgánicos compostados,A,2026,,M,,,,,%,ratio
+090101,Cobija,Municipio,treatment.organic_tons_processed,Residuos orgánicos tratados,A,2026,,M,,,,,t,flow
+090101,Cobija,Municipio,treatment.recyclable_ingested,Reciclables ingresados al aprovechamiento,A,2026,,M,,,,,t,flow
+090101,Cobija,Municipio,treatment.recyclable_recovery_rate,Tasa de reciclaje (residuos inorgánicos),A,2026,,M,,,,,%,ratio
+090101,Cobija,Municipio,treatment.recyclable_utilized,Residuos reciclables aprovechados,A,2026,,M,,,,,t,flow
+090101,Cobija,Municipio,treatment.sorting_efficiency,Eficiencia de la planta de clasificación,A,2026,,M,,,,,%,ratio
+090101,Cobija,Municipio,treatment.valorization_rate,Tasa de valorización global,A,2026,,M,,,,,%,ratio

@@ -1,0 +1,9 @@
+id,code,label,short_label,description,state
+06ae6bcf-d0fc-7d1b-8000-eb29348b4d94,PTDI,Plan Territorial de Desarrollo Integral,PTDI,,ACTIVE
+06ae6bcf-d105-71e0-8000-5740d5855fff,PMGIR,Plan Municipal de Gestión Integral de Residuos,PMGIR,,ACTIVE
+06ae6bcf-d10a-72e2-8000-28965f53dce6,PDGIR,Plan Departamental de Gestión Integral de Residuos,PDGIR,,ACTIVE
+06ae6bcf-d110-7b1f-8000-c175e7332c33,PMOT,Plan Municipal de Ordenamiento Territorial,PMOT,,ACTIVE
+06ae6bcf-d116-7d76-8000-2751bc6275aa,PDOT,Plan Departamental de Ordenamiento Territorial,PDOT,,ACTIVE
+06ae6bcf-d11a-76af-8000-537e4b63ba3f,POA_GIRS,Plan Operativo Anual de Gestión Integral de Residuos Sólidos,POA GIRS,,ACTIVE
+06ae6bcf-d11e-715d-8000-dbe0f945d3c7,CLOSURE_PLAN,Plan de Cierre,Plan de Cierre,,ACTIVE
+06ae6bcf-d121-7a2d-8000-88ddff259092,OTHER,Otro,Otro,,ACTIVE

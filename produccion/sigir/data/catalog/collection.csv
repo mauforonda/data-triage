@@ -1,0 +1,1078 @@
+territory_code,territory_name,territory_level,indicator,indicator_label,freq,time_period,value,obs_status,ref_population_year,ref_population_source,parts_declared,parts_expected,unit,measure_class
+010101,Sucre,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+010101,Sucre,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,430.9,,,,,,t/mes,flow
+010101,Sucre,Municipio,collection.tons_collected,Residuos recolectados,A,2026,5170.83,,,,,,t,flow
+010101,Sucre,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+010101,Sucre,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+010101,Sucre,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+010101,Sucre,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+010202,Tarvita,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+010202,Tarvita,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+010202,Tarvita,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,0.2,,,,,,t/mes,flow
+010202,Tarvita,Municipio,collection.tons_collected,Residuos recolectados,A,2026,2.0,,,,,,t,flow
+010202,Tarvita,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+010202,Tarvita,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+010202,Tarvita,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+010202,Tarvita,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+010501,Monteagudo,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+010501,Monteagudo,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+010501,Monteagudo,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,173.0,,,,,,t/mes,flow
+010501,Monteagudo,Municipio,collection.tons_collected,Residuos recolectados,A,2026,2076.48,,,,,,t,flow
+010501,Monteagudo,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+010501,Monteagudo,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+010501,Monteagudo,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+010501,Monteagudo,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+010702,San Lucas,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+010702,San Lucas,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+010702,San Lucas,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,124.0,,,,,,t/mes,flow
+010702,San Lucas,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1488.0,,,,,,t,flow
+010702,San Lucas,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+010702,San Lucas,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+010702,San Lucas,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+010702,San Lucas,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+010703,Incahuasi,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+010703,Incahuasi,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+010703,Incahuasi,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,9.6,,,,,,t/mes,flow
+010703,Incahuasi,Municipio,collection.tons_collected,Residuos recolectados,A,2026,115.0,,,,,,t,flow
+010703,Incahuasi,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+010703,Incahuasi,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+010703,Incahuasi,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+010703,Incahuasi,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020101,Nuestra Señora de La Paz,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+020101,Nuestra Señora de La Paz,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1695.5,,,,,,t/mes,flow
+020101,Nuestra Señora de La Paz,Municipio,collection.tons_collected,Residuos recolectados,A,2026,20346.35,,,,,,t,flow
+020101,Nuestra Señora de La Paz,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020101,Nuestra Señora de La Paz,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020101,Nuestra Señora de La Paz,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020101,Nuestra Señora de La Paz,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020102,Palca,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020102,Palca,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020102,Palca,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,0.6,,,,,,t/mes,flow
+020102,Palca,Municipio,collection.tons_collected,Residuos recolectados,A,2026,6.98,,,,,,t,flow
+020102,Palca,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020102,Palca,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020102,Palca,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020102,Palca,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020103,Mecapaca,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020103,Mecapaca,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020103,Mecapaca,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,9.3,,,,,,t/mes,flow
+020103,Mecapaca,Municipio,collection.tons_collected,Residuos recolectados,A,2026,112.0,,,,,,t,flow
+020103,Mecapaca,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020103,Mecapaca,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020103,Mecapaca,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020103,Mecapaca,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020104,Achocalla,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020104,Achocalla,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020104,Achocalla,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,450.0,,,,,,t/mes,flow
+020104,Achocalla,Municipio,collection.tons_collected,Residuos recolectados,A,2026,5400.0,,,,,,t,flow
+020104,Achocalla,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020104,Achocalla,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020104,Achocalla,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020104,Achocalla,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020105,El Alto,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,195.9,,,,,,%,ratio
+020105,El Alto,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,43.09,,,,,,t,flow
+020105,El Alto,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1.8,,,,,,t/mes,flow
+020105,El Alto,Municipio,collection.tons_collected,Residuos recolectados,A,2026,22.0,,,,,,t,flow
+020105,El Alto,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020105,El Alto,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020105,El Alto,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020105,El Alto,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020201,Achacachi,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020201,Achacachi,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020201,Achacachi,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,334.6,,,,,,t/mes,flow
+020201,Achacachi,Municipio,collection.tons_collected,Residuos recolectados,A,2026,4015.0,,,,,,t,flow
+020201,Achacachi,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020201,Achacachi,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020201,Achacachi,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020201,Achacachi,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020202,Villa Ancoraimes,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020202,Villa Ancoraimes,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020202,Villa Ancoraimes,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,2.1,,,,,,t/mes,flow
+020202,Villa Ancoraimes,Municipio,collection.tons_collected,Residuos recolectados,A,2026,25.2,,,,,,t,flow
+020202,Villa Ancoraimes,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020202,Villa Ancoraimes,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020202,Villa Ancoraimes,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020202,Villa Ancoraimes,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020302,Caquiaviri,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020302,Caquiaviri,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020302,Caquiaviri,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1.5,,,,,,t/mes,flow
+020302,Caquiaviri,Municipio,collection.tons_collected,Residuos recolectados,A,2026,18.2,,,,,,t,flow
+020302,Caquiaviri,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020302,Caquiaviri,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020302,Caquiaviri,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020302,Caquiaviri,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020402,Mocomoco,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020402,Mocomoco,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020402,Mocomoco,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1.4,,,,,,t/mes,flow
+020402,Mocomoco,Municipio,collection.tons_collected,Residuos recolectados,A,2026,16.7,,,,,,t,flow
+020402,Mocomoco,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020402,Mocomoco,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020402,Mocomoco,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020402,Mocomoco,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020403,Puerto Mayor de Carabuco,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020403,Puerto Mayor de Carabuco,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020403,Puerto Mayor de Carabuco,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,0.0,,,,,,t/mes,flow
+020403,Puerto Mayor de Carabuco,Municipio,collection.tons_collected,Residuos recolectados,A,2026,0.2,,,,,,t,flow
+020403,Puerto Mayor de Carabuco,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020403,Puerto Mayor de Carabuco,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020403,Puerto Mayor de Carabuco,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020403,Puerto Mayor de Carabuco,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020501,Chuma,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020501,Chuma,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020501,Chuma,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1.3,,,,,,t/mes,flow
+020501,Chuma,Municipio,collection.tons_collected,Residuos recolectados,A,2026,15.2,,,,,,t,flow
+020501,Chuma,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020501,Chuma,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020501,Chuma,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020501,Chuma,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020601,Sorata,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020601,Sorata,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020601,Sorata,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,41.4,,,,,,t/mes,flow
+020601,Sorata,Municipio,collection.tons_collected,Residuos recolectados,A,2026,496.4,,,,,,t,flow
+020601,Sorata,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020601,Sorata,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020601,Sorata,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020601,Sorata,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020602,Guanay,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020602,Guanay,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020602,Guanay,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,11.4,,,,,,t/mes,flow
+020602,Guanay,Municipio,collection.tons_collected,Residuos recolectados,A,2026,136.88,,,,,,t,flow
+020602,Guanay,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020602,Guanay,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020602,Guanay,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020602,Guanay,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020607,Mapiri,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020607,Mapiri,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020607,Mapiri,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,3.8,,,,,,t/mes,flow
+020607,Mapiri,Municipio,collection.tons_collected,Residuos recolectados,A,2026,45.32,,,,,,t,flow
+020607,Mapiri,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020607,Mapiri,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020607,Mapiri,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020607,Mapiri,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020701,Apolo,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020701,Apolo,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020701,Apolo,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,13.2,,,,,,t/mes,flow
+020701,Apolo,Municipio,collection.tons_collected,Residuos recolectados,A,2026,158.75,,,,,,t,flow
+020701,Apolo,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020701,Apolo,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020701,Apolo,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020701,Apolo,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020801,Viacha,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+020801,Viacha,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,6.9,,,,,,t/mes,flow
+020801,Viacha,Municipio,collection.tons_collected,Residuos recolectados,A,2026,83.33,,,,,,t,flow
+020801,Viacha,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020801,Viacha,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020801,Viacha,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020801,Viacha,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020806,Jesús de Machaka,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020806,Jesús de Machaka,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020806,Jesús de Machaka,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,0.4,,,,,,t/mes,flow
+020806,Jesús de Machaka,Municipio,collection.tons_collected,Residuos recolectados,A,2026,4.26,,,,,,t,flow
+020806,Jesús de Machaka,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020806,Jesús de Machaka,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020806,Jesús de Machaka,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020806,Jesús de Machaka,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+020902,Sapahaqui,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+020902,Sapahaqui,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+020902,Sapahaqui,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1.9,,,,,,t/mes,flow
+020902,Sapahaqui,Municipio,collection.tons_collected,Residuos recolectados,A,2026,22.8,,,,,,t,flow
+020902,Sapahaqui,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+020902,Sapahaqui,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+020902,Sapahaqui,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+020902,Sapahaqui,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021001,Inquisivi,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021001,Inquisivi,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021001,Inquisivi,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,0.7,,,,,,t/mes,flow
+021001,Inquisivi,Municipio,collection.tons_collected,Residuos recolectados,A,2026,8.16,,,,,,t,flow
+021001,Inquisivi,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021001,Inquisivi,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021001,Inquisivi,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021001,Inquisivi,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021003,Cajuata,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021003,Cajuata,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021003,Cajuata,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,6.5,,,,,,t/mes,flow
+021003,Cajuata,Municipio,collection.tons_collected,Residuos recolectados,A,2026,78.21,,,,,,t,flow
+021003,Cajuata,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021003,Cajuata,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021003,Cajuata,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021003,Cajuata,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021004,Colquiri,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021004,Colquiri,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021004,Colquiri,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,12.7,,,,,,t/mes,flow
+021004,Colquiri,Municipio,collection.tons_collected,Residuos recolectados,A,2026,152.08,,,,,,t,flow
+021004,Colquiri,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021004,Colquiri,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021004,Colquiri,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021004,Colquiri,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021101,Chulumani,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021101,Chulumani,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021101,Chulumani,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,16.0,,,,,,t/mes,flow
+021101,Chulumani,Municipio,collection.tons_collected,Residuos recolectados,A,2026,192.0,,,,,,t,flow
+021101,Chulumani,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021101,Chulumani,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021101,Chulumani,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021101,Chulumani,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021102,Irupana,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+021102,Irupana,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,10.4,,,,,,t/mes,flow
+021102,Irupana,Municipio,collection.tons_collected,Residuos recolectados,A,2026,125.0,,,,,,t,flow
+021102,Irupana,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021102,Irupana,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021102,Irupana,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021102,Irupana,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021104,Palos Blancos,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021104,Palos Blancos,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021104,Palos Blancos,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,8.5,,,,,,t/mes,flow
+021104,Palos Blancos,Municipio,collection.tons_collected,Residuos recolectados,A,2026,102.0,,,,,,t,flow
+021104,Palos Blancos,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021104,Palos Blancos,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021104,Palos Blancos,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021104,Palos Blancos,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021105,La Asunta,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021105,La Asunta,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021105,La Asunta,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,20.8,,,,,,t/mes,flow
+021105,La Asunta,Municipio,collection.tons_collected,Residuos recolectados,A,2026,250.0,,,,,,t,flow
+021105,La Asunta,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021105,La Asunta,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021105,La Asunta,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021105,La Asunta,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021201,Pucarani,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021201,Pucarani,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021201,Pucarani,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,334.6,,,,,,t/mes,flow
+021201,Pucarani,Municipio,collection.tons_collected,Residuos recolectados,A,2026,4015.0,,,,,,t,flow
+021201,Pucarani,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021201,Pucarani,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021201,Pucarani,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021201,Pucarani,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021202,Laja,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021202,Laja,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021202,Laja,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,8.8,,,,,,t/mes,flow
+021202,Laja,Municipio,collection.tons_collected,Residuos recolectados,A,2026,105.4,,,,,,t,flow
+021202,Laja,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021202,Laja,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021202,Laja,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021202,Laja,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021203,Batallas,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+021203,Batallas,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,3.8,,,,,,t/mes,flow
+021203,Batallas,Municipio,collection.tons_collected,Residuos recolectados,A,2026,45.5,,,,,,t,flow
+021203,Batallas,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021203,Batallas,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021203,Batallas,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021203,Batallas,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021301,Sicasica,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021301,Sicasica,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021301,Sicasica,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,340.6,,,,,,t/mes,flow
+021301,Sicasica,Municipio,collection.tons_collected,Residuos recolectados,A,2026,4087.2,,,,,,t,flow
+021301,Sicasica,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021301,Sicasica,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021301,Sicasica,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021301,Sicasica,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021304,Calamarca,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021304,Calamarca,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021304,Calamarca,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,5.3,,,,,,t/mes,flow
+021304,Calamarca,Municipio,collection.tons_collected,Residuos recolectados,A,2026,63.74,,,,,,t,flow
+021304,Calamarca,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021304,Calamarca,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021304,Calamarca,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021304,Calamarca,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021305,Patacamaya,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021305,Patacamaya,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021305,Patacamaya,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,11.1,,,,,,t/mes,flow
+021305,Patacamaya,Municipio,collection.tons_collected,Residuos recolectados,A,2026,133.2,,,,,,t,flow
+021305,Patacamaya,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021305,Patacamaya,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021305,Patacamaya,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021305,Patacamaya,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021401,Coroico,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021401,Coroico,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021401,Coroico,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,107.7,,,,,,t/mes,flow
+021401,Coroico,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1292.0,,,,,,t,flow
+021401,Coroico,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021401,Coroico,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021401,Coroico,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021401,Coroico,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021402,Coripata,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021402,Coripata,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021402,Coripata,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,0.7,,,,,,t/mes,flow
+021402,Coripata,Municipio,collection.tons_collected,Residuos recolectados,A,2026,8.34,,,,,,t,flow
+021402,Coripata,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021402,Coripata,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021402,Coripata,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021402,Coripata,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021601,Charazani,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021601,Charazani,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021601,Charazani,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,9.6,,,,,,t/mes,flow
+021601,Charazani,Municipio,collection.tons_collected,Residuos recolectados,A,2026,115.58,,,,,,t,flow
+021601,Charazani,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021601,Charazani,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021601,Charazani,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021601,Charazani,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+021701,Copacabana,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+021701,Copacabana,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+021701,Copacabana,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,10.2,,,,,,t/mes,flow
+021701,Copacabana,Municipio,collection.tons_collected,Residuos recolectados,A,2026,122.0,,,,,,t,flow
+021701,Copacabana,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+021701,Copacabana,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+021701,Copacabana,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+021701,Copacabana,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+022001,Caranavi,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+022001,Caranavi,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,43.1,,,,,,t/mes,flow
+022001,Caranavi,Municipio,collection.tons_collected,Residuos recolectados,A,2026,517.08,,,,,,t,flow
+022001,Caranavi,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+022001,Caranavi,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+022001,Caranavi,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+022001,Caranavi,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030101,Cochabamba,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+030101,Cochabamba,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+030101,Cochabamba,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1621.7,,,,,,t/mes,flow
+030101,Cochabamba,Municipio,collection.tons_collected,Residuos recolectados,A,2026,19460.58,,,,,,t,flow
+030101,Cochabamba,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030101,Cochabamba,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030101,Cochabamba,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030101,Cochabamba,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030201,Aiquile,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+030201,Aiquile,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+030201,Aiquile,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,211.2,,,,,,t/mes,flow
+030201,Aiquile,Municipio,collection.tons_collected,Residuos recolectados,A,2026,2534.4,,,,,,t,flow
+030201,Aiquile,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030201,Aiquile,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030201,Aiquile,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030201,Aiquile,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030301,Ayopaya,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+030301,Ayopaya,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+030301,Ayopaya,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,3.5,,,,,,t/mes,flow
+030301,Ayopaya,Municipio,collection.tons_collected,Residuos recolectados,A,2026,41.67,,,,,,t,flow
+030301,Ayopaya,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030301,Ayopaya,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030301,Ayopaya,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030301,Ayopaya,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030303,Cocapata,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+030303,Cocapata,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+030303,Cocapata,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,2.0,,,,,,t/mes,flow
+030303,Cocapata,Municipio,collection.tons_collected,Residuos recolectados,A,2026,24.3,,,,,,t,flow
+030303,Cocapata,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030303,Cocapata,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030303,Cocapata,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030303,Cocapata,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030403,Arbieto,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+030403,Arbieto,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,11.9,,,,,,t/mes,flow
+030403,Arbieto,Municipio,collection.tons_collected,Residuos recolectados,A,2026,142.96,,,,,,t,flow
+030403,Arbieto,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030403,Arbieto,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030403,Arbieto,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030403,Arbieto,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030701,Capinota,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+030701,Capinota,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+030701,Capinota,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,11.7,,,,,,t/mes,flow
+030701,Capinota,Municipio,collection.tons_collected,Residuos recolectados,A,2026,140.0,,,,,,t,flow
+030701,Capinota,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030701,Capinota,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030701,Capinota,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030701,Capinota,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030801,Cliza,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,98.4,,,,,,%,ratio
+030801,Cliza,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,260.67,,,,,,t,flow
+030801,Cliza,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,22.1,,,,,,t/mes,flow
+030801,Cliza,Municipio,collection.tons_collected,Residuos recolectados,A,2026,265.04,,,,,,t,flow
+030801,Cliza,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030801,Cliza,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030801,Cliza,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030801,Cliza,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030901,Quillacollo,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+030901,Quillacollo,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+030901,Quillacollo,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,278.8,,,,,,t/mes,flow
+030901,Quillacollo,Municipio,collection.tons_collected,Residuos recolectados,A,2026,3345.83,,,,,,t,flow
+030901,Quillacollo,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030901,Quillacollo,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030901,Quillacollo,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030901,Quillacollo,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030902,Sipesipe,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+030902,Sipesipe,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+030902,Sipesipe,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,408.0,,,,,,t/mes,flow
+030902,Sipesipe,Municipio,collection.tons_collected,Residuos recolectados,A,2026,4896.0,,,,,,t,flow
+030902,Sipesipe,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030902,Sipesipe,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030902,Sipesipe,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030902,Sipesipe,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030903,Tiquipaya,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,22.7,,,,,,%,ratio
+030903,Tiquipaya,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,250.0,,,,,,t,flow
+030903,Tiquipaya,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,91.7,,,,,,t/mes,flow
+030903,Tiquipaya,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1100.0,,,,,,t,flow
+030903,Tiquipaya,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030903,Tiquipaya,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030903,Tiquipaya,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030903,Tiquipaya,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030904,Vinto,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+030904,Vinto,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+030904,Vinto,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,544.4,,,,,,t/mes,flow
+030904,Vinto,Municipio,collection.tons_collected,Residuos recolectados,A,2026,6532.8,,,,,,t,flow
+030904,Vinto,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030904,Vinto,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030904,Vinto,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030904,Vinto,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+030905,Colcapirhua,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+030905,Colcapirhua,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+030905,Colcapirhua,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1257.8,,,,,,t/mes,flow
+030905,Colcapirhua,Municipio,collection.tons_collected,Residuos recolectados,A,2026,15094.08,,,,,,t,flow
+030905,Colcapirhua,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+030905,Colcapirhua,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+030905,Colcapirhua,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+030905,Colcapirhua,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+031001,Sacaba,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+031001,Sacaba,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,192.2,,,,,,t/mes,flow
+031001,Sacaba,Municipio,collection.tons_collected,Residuos recolectados,A,2026,2306.4,,,,,,t,flow
+031001,Sacaba,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+031001,Sacaba,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+031001,Sacaba,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+031001,Sacaba,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+031002,Colomi,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+031002,Colomi,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+031002,Colomi,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,0.4,,,,,,t/mes,flow
+031002,Colomi,Municipio,collection.tons_collected,Residuos recolectados,A,2026,5.16,,,,,,t,flow
+031002,Colomi,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+031002,Colomi,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+031002,Colomi,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+031002,Colomi,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+031003,Villa Tunari,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+031003,Villa Tunari,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,0.7,,,,,,t/mes,flow
+031003,Villa Tunari,Municipio,collection.tons_collected,Residuos recolectados,A,2026,8.0,,,,,,t,flow
+031003,Villa Tunari,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+031003,Villa Tunari,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+031003,Villa Tunari,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+031003,Villa Tunari,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+031101,Tapacarí,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+031101,Tapacarí,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+031101,Tapacarí,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,5.1,,,,,,t/mes,flow
+031101,Tapacarí,Municipio,collection.tons_collected,Residuos recolectados,A,2026,60.83,,,,,,t,flow
+031101,Tapacarí,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+031101,Tapacarí,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+031101,Tapacarí,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+031101,Tapacarí,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+031204,Chimoré,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+031204,Chimoré,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+031204,Chimoré,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,155.2,,,,,,t/mes,flow
+031204,Chimoré,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1862.4,,,,,,t,flow
+031204,Chimoré,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+031204,Chimoré,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+031204,Chimoré,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+031204,Chimoré,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+031205,Puerto Villarroel,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+031205,Puerto Villarroel,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+031205,Puerto Villarroel,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,815.4,,,,,,t/mes,flow
+031205,Puerto Villarroel,Municipio,collection.tons_collected,Residuos recolectados,A,2026,9784.32,,,,,,t,flow
+031205,Puerto Villarroel,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+031205,Puerto Villarroel,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+031205,Puerto Villarroel,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+031205,Puerto Villarroel,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+031206,Entre Ríos,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,0.1,,,,,,%,ratio
+031206,Entre Ríos,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,10.9,,,,,,t,flow
+031206,Entre Ríos,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,683.1,,,,,,t/mes,flow
+031206,Entre Ríos,Municipio,collection.tons_collected,Residuos recolectados,A,2026,8197.8,,,,,,t,flow
+031206,Entre Ríos,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+031206,Entre Ríos,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+031206,Entre Ríos,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+031206,Entre Ríos,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+031301,Mizque,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+031301,Mizque,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+031301,Mizque,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,8.1,,,,,,t/mes,flow
+031301,Mizque,Municipio,collection.tons_collected,Residuos recolectados,A,2026,97.33,,,,,,t,flow
+031301,Mizque,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+031301,Mizque,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+031301,Mizque,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+031301,Mizque,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+031401,Punata,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+031401,Punata,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+031401,Punata,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,583.7,,,,,,t/mes,flow
+031401,Punata,Municipio,collection.tons_collected,Residuos recolectados,A,2026,7004.16,,,,,,t,flow
+031401,Punata,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+031401,Punata,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+031401,Punata,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+031401,Punata,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+031601,Tiraque,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+031601,Tiraque,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+031601,Tiraque,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,5.1,,,,,,t/mes,flow
+031601,Tiraque,Municipio,collection.tons_collected,Residuos recolectados,A,2026,60.83,,,,,,t,flow
+031601,Tiraque,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+031601,Tiraque,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+031601,Tiraque,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+031601,Tiraque,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+031602,Shinahota,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+031602,Shinahota,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+031602,Shinahota,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,16.5,,,,,,t/mes,flow
+031602,Shinahota,Municipio,collection.tons_collected,Residuos recolectados,A,2026,197.7,,,,,,t,flow
+031602,Shinahota,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+031602,Shinahota,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+031602,Shinahota,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+031602,Shinahota,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+040101,Oruro,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,220.6,,,,,,%,ratio
+040101,Oruro,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,13629.5,,,,,,t,flow
+040101,Oruro,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,514.9,,,,,,t/mes,flow
+040101,Oruro,Municipio,collection.tons_collected,Residuos recolectados,A,2026,6178.54,,,,,,t,flow
+040101,Oruro,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+040101,Oruro,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+040101,Oruro,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+040101,Oruro,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+040102,Caracollo,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+040102,Caracollo,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+040102,Caracollo,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,33.3,,,,,,t/mes,flow
+040102,Caracollo,Municipio,collection.tons_collected,Residuos recolectados,A,2026,399.6,,,,,,t,flow
+040102,Caracollo,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+040102,Caracollo,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+040102,Caracollo,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+040102,Caracollo,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+040104,Paria,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+040104,Paria,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+040104,Paria,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,60.0,,,,,,t/mes,flow
+040104,Paria,Municipio,collection.tons_collected,Residuos recolectados,A,2026,720.0,,,,,,t,flow
+040201,Challapata,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+040201,Challapata,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+040201,Challapata,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,22.0,,,,,,t/mes,flow
+040201,Challapata,Municipio,collection.tons_collected,Residuos recolectados,A,2026,264.0,,,,,,t,flow
+040201,Challapata,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+040201,Challapata,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+040201,Challapata,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+040201,Challapata,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+040301,Corque,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+040301,Corque,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+040301,Corque,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1.8,,,,,,t/mes,flow
+040301,Corque,Municipio,collection.tons_collected,Residuos recolectados,A,2026,21.67,,,,,,t,flow
+040301,Corque,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+040301,Corque,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+040301,Corque,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+040301,Corque,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+040701,Huanuni,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+040701,Huanuni,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+040701,Huanuni,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,186.6,,,,,,t/mes,flow
+040701,Huanuni,Municipio,collection.tons_collected,Residuos recolectados,A,2026,2239.2,,,,,,t,flow
+040701,Huanuni,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+040701,Huanuni,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+040701,Huanuni,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+040701,Huanuni,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,3.0,,,,,,t/mes,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,collection.tons_collected,Residuos recolectados,A,2026,36.5,,,,,,t,flow
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+040801,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+040901,Sabaya,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+040901,Sabaya,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,12.0,,,,,,t/mes,flow
+040901,Sabaya,Municipio,collection.tons_collected,Residuos recolectados,A,2026,144.0,,,,,,t,flow
+040901,Sabaya,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+040901,Sabaya,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+040901,Sabaya,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+040901,Sabaya,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050101,Potosí,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+050101,Potosí,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,318.7,,,,,,t/mes,flow
+050101,Potosí,Municipio,collection.tons_collected,Residuos recolectados,A,2026,3824.17,,,,,,t,flow
+050101,Potosí,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050101,Potosí,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050101,Potosí,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050101,Potosí,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050102,Tinguipaya,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+050102,Tinguipaya,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,15.0,,,,,,t/mes,flow
+050102,Tinguipaya,Municipio,collection.tons_collected,Residuos recolectados,A,2026,180.0,,,,,,t,flow
+050102,Tinguipaya,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050102,Tinguipaya,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050102,Tinguipaya,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050102,Tinguipaya,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050201,Uncía,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+050201,Uncía,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+050201,Uncía,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,333.0,,,,,,t/mes,flow
+050201,Uncía,Municipio,collection.tons_collected,Residuos recolectados,A,2026,3996.0,,,,,,t,flow
+050201,Uncía,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050201,Uncía,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050201,Uncía,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050201,Uncía,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050202,Chayanta,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+050202,Chayanta,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,0.1,,,,,,t/mes,flow
+050202,Chayanta,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1.0,,,,,,t,flow
+050202,Chayanta,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050202,Chayanta,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050202,Chayanta,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050202,Chayanta,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050203,Llallagua,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+050203,Llallagua,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,20.0,,,,,,t/mes,flow
+050203,Llallagua,Municipio,collection.tons_collected,Residuos recolectados,A,2026,240.0,,,,,,t,flow
+050203,Llallagua,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050203,Llallagua,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050203,Llallagua,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050203,Llallagua,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050301,Betanzos,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+050301,Betanzos,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,342.0,,,,,,t/mes,flow
+050301,Betanzos,Municipio,collection.tons_collected,Residuos recolectados,A,2026,4104.0,,,,,,t,flow
+050301,Betanzos,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050301,Betanzos,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050301,Betanzos,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050301,Betanzos,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050401,Colquechaca,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+050401,Colquechaca,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+050401,Colquechaca,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,3.6,,,,,,t/mes,flow
+050401,Colquechaca,Municipio,collection.tons_collected,Residuos recolectados,A,2026,42.6,,,,,,t,flow
+050401,Colquechaca,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050401,Colquechaca,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050401,Colquechaca,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050401,Colquechaca,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050402,Ravelo,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+050402,Ravelo,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+050402,Ravelo,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,2.8,,,,,,t/mes,flow
+050402,Ravelo,Municipio,collection.tons_collected,Residuos recolectados,A,2026,34.07,,,,,,t,flow
+050402,Ravelo,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050402,Ravelo,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050402,Ravelo,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050402,Ravelo,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050403,Pocoata,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+050403,Pocoata,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+050403,Pocoata,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1.1,,,,,,t/mes,flow
+050403,Pocoata,Municipio,collection.tons_collected,Residuos recolectados,A,2026,12.78,,,,,,t,flow
+050403,Pocoata,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050403,Pocoata,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050403,Pocoata,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050403,Pocoata,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050405,San Pedro de Macha,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+050405,San Pedro de Macha,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+050405,San Pedro de Macha,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,43.2,,,,,,t/mes,flow
+050405,San Pedro de Macha,Municipio,collection.tons_collected,Residuos recolectados,A,2026,518.4,,,,,,t,flow
+050405,San Pedro de Macha,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050405,San Pedro de Macha,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050405,San Pedro de Macha,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050405,San Pedro de Macha,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050501,San Pedro,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+050501,San Pedro,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1.7,,,,,,t/mes,flow
+050501,San Pedro,Municipio,collection.tons_collected,Residuos recolectados,A,2026,20.0,,,,,,t,flow
+050501,San Pedro,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050501,San Pedro,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050501,San Pedro,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050501,San Pedro,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050601,Cotagaita,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+050601,Cotagaita,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,54.0,,,,,,t/mes,flow
+050601,Cotagaita,Municipio,collection.tons_collected,Residuos recolectados,A,2026,648.0,,,,,,t,flow
+050601,Cotagaita,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050601,Cotagaita,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050601,Cotagaita,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050601,Cotagaita,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050701,Sacaca,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+050701,Sacaca,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+050701,Sacaca,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,400.5,,,,,,t/mes,flow
+050701,Sacaca,Municipio,collection.tons_collected,Residuos recolectados,A,2026,4806.0,,,,,,t,flow
+050701,Sacaca,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050701,Sacaca,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050701,Sacaca,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050701,Sacaca,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+050801,Tupiza,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+050801,Tupiza,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+050801,Tupiza,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,77.0,,,,,,t/mes,flow
+050801,Tupiza,Municipio,collection.tons_collected,Residuos recolectados,A,2026,924.0,,,,,,t,flow
+050801,Tupiza,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+050801,Tupiza,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+050801,Tupiza,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+050801,Tupiza,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+051101,Puna,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+051101,Puna,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,102.0,,,,,,t/mes,flow
+051101,Puna,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1224.0,,,,,,t,flow
+051101,Puna,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+051101,Puna,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+051101,Puna,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+051101,Puna,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+051201,Uyuni,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+051201,Uyuni,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,630.0,,,,,,t/mes,flow
+051201,Uyuni,Municipio,collection.tons_collected,Residuos recolectados,A,2026,7560.0,,,,,,t,flow
+051201,Uyuni,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+051201,Uyuni,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+051201,Uyuni,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+051201,Uyuni,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+051501,Villazón,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,1.1,,,,,,%,ratio
+051501,Villazón,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,6.46,,,,,,t,flow
+051501,Villazón,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,47.3,,,,,,t/mes,flow
+051501,Villazón,Municipio,collection.tons_collected,Residuos recolectados,A,2026,568.05,,,,,,t,flow
+051501,Villazón,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+051501,Villazón,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+051501,Villazón,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+051501,Villazón,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+060101,Tarija,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+060101,Tarija,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,200.0,,,,,,t/mes,flow
+060101,Tarija,Municipio,collection.tons_collected,Residuos recolectados,A,2026,2400.0,,,,,,t,flow
+060101,Tarija,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+060101,Tarija,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+060101,Tarija,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+060101,Tarija,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+060201,Padcaya,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+060201,Padcaya,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,30.0,,,,,,t/mes,flow
+060201,Padcaya,Municipio,collection.tons_collected,Residuos recolectados,A,2026,360.0,,,,,,t,flow
+060201,Padcaya,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+060201,Padcaya,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+060201,Padcaya,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+060201,Padcaya,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+060202,Bermejo,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+060202,Bermejo,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+060202,Bermejo,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,588.8,,,,,,t/mes,flow
+060202,Bermejo,Municipio,collection.tons_collected,Residuos recolectados,A,2026,7065.6,,,,,,t,flow
+060202,Bermejo,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+060202,Bermejo,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+060202,Bermejo,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+060202,Bermejo,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+060301,Yacuiba,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+060301,Yacuiba,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+060301,Yacuiba,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,169.8,,,,,,t/mes,flow
+060301,Yacuiba,Municipio,collection.tons_collected,Residuos recolectados,A,2026,2037.92,,,,,,t,flow
+060301,Yacuiba,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+060301,Yacuiba,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+060301,Yacuiba,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+060301,Yacuiba,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+060302,Caraparí,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+060302,Caraparí,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+060302,Caraparí,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,93.0,,,,,,t/mes,flow
+060302,Caraparí,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1116.36,,,,,,t,flow
+060302,Caraparí,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+060302,Caraparí,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+060302,Caraparí,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+060302,Caraparí,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+060303,Villa Montes,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+060303,Villa Montes,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+060303,Villa Montes,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,156.0,,,,,,t/mes,flow
+060303,Villa Montes,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1872.0,,,,,,t,flow
+060303,Villa Montes,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+060303,Villa Montes,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+060303,Villa Montes,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+060303,Villa Montes,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+060401,Uriondo,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+060401,Uriondo,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+060401,Uriondo,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,57.8,,,,,,t/mes,flow
+060401,Uriondo,Municipio,collection.tons_collected,Residuos recolectados,A,2026,694.08,,,,,,t,flow
+060401,Uriondo,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+060401,Uriondo,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+060401,Uriondo,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+060401,Uriondo,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+060501,San Lorenzo,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+060501,San Lorenzo,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+060501,San Lorenzo,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,126.7,,,,,,t/mes,flow
+060501,San Lorenzo,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1520.64,,,,,,t,flow
+060501,San Lorenzo,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+060501,San Lorenzo,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+060501,San Lorenzo,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+060501,San Lorenzo,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+060601,Entre Ríos,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+060601,Entre Ríos,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+060601,Entre Ríos,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,6.1,,,,,,t/mes,flow
+060601,Entre Ríos,Municipio,collection.tons_collected,Residuos recolectados,A,2026,73.68,,,,,,t,flow
+060601,Entre Ríos,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+060601,Entre Ríos,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+060601,Entre Ríos,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+060601,Entre Ríos,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070101,Santa Cruz de la Sierra,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+070101,Santa Cruz de la Sierra,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,3587.4,,,,,,t/mes,flow
+070101,Santa Cruz de la Sierra,Municipio,collection.tons_collected,Residuos recolectados,A,2026,43048.45,,,,,,t,flow
+070101,Santa Cruz de la Sierra,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070101,Santa Cruz de la Sierra,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070101,Santa Cruz de la Sierra,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070101,Santa Cruz de la Sierra,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070102,Cotoca,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070102,Cotoca,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070102,Cotoca,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,,O,,,,,t/mes,flow
+070102,Cotoca,Municipio,collection.tons_collected,Residuos recolectados,A,2026,,O,,,,,t,flow
+070102,Cotoca,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070102,Cotoca,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070102,Cotoca,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070102,Cotoca,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070103,Porongo,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070103,Porongo,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070103,Porongo,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,45.2,,,,,,t/mes,flow
+070103,Porongo,Municipio,collection.tons_collected,Residuos recolectados,A,2026,542.4,,,,,,t,flow
+070103,Porongo,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070103,Porongo,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070103,Porongo,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070103,Porongo,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070104,La Guardia,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070104,La Guardia,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070104,La Guardia,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,228.1,,,,,,t/mes,flow
+070104,La Guardia,Municipio,collection.tons_collected,Residuos recolectados,A,2026,2737.5,,,,,,t,flow
+070104,La Guardia,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070104,La Guardia,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070104,La Guardia,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070104,La Guardia,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070105,El Torno,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070105,El Torno,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070105,El Torno,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,165.0,,,,,,t/mes,flow
+070105,El Torno,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1980.0,,,,,,t,flow
+070105,El Torno,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070105,El Torno,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070105,El Torno,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070105,El Torno,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070201,Warnes,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070201,Warnes,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070201,Warnes,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1.1,,,,,,t/mes,flow
+070201,Warnes,Municipio,collection.tons_collected,Residuos recolectados,A,2026,13.53,,,,,,t,flow
+070201,Warnes,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070201,Warnes,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070201,Warnes,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070201,Warnes,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070301,San Ignacio,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+070301,San Ignacio,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1.0,,,,,,t/mes,flow
+070301,San Ignacio,Municipio,collection.tons_collected,Residuos recolectados,A,2026,12.0,,,,,,t,flow
+070301,San Ignacio,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070301,San Ignacio,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070301,San Ignacio,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070301,San Ignacio,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070302,San Miguel,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070302,San Miguel,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070302,San Miguel,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,10.2,,,,,,t/mes,flow
+070302,San Miguel,Municipio,collection.tons_collected,Residuos recolectados,A,2026,122.0,,,,,,t,flow
+070302,San Miguel,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070302,San Miguel,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070302,San Miguel,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070302,San Miguel,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070402,San Carlos,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+070402,San Carlos,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,360.0,,,,,,t/mes,flow
+070402,San Carlos,Municipio,collection.tons_collected,Residuos recolectados,A,2026,4320.0,,,,,,t,flow
+070402,San Carlos,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070402,San Carlos,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070402,San Carlos,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070402,San Carlos,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070403,Yapacaní,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070403,Yapacaní,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070403,Yapacaní,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,30.0,,,,,,t/mes,flow
+070403,Yapacaní,Municipio,collection.tons_collected,Residuos recolectados,A,2026,360.0,,,,,,t,flow
+070403,Yapacaní,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070403,Yapacaní,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070403,Yapacaní,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070403,Yapacaní,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070501,San José,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070501,San José,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070501,San José,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,15.2,,,,,,t/mes,flow
+070501,San José,Municipio,collection.tons_collected,Residuos recolectados,A,2026,182.5,,,,,,t,flow
+070501,San José,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070501,San José,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070501,San José,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070501,San José,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070502,Pailón,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070502,Pailón,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070502,Pailón,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,294.0,,,,,,t/mes,flow
+070502,Pailón,Municipio,collection.tons_collected,Residuos recolectados,A,2026,3528.0,,,,,,t,flow
+070502,Pailón,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070502,Pailón,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070502,Pailón,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070502,Pailón,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070503,Roboré,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070503,Roboré,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070503,Roboré,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,15.5,,,,,,t/mes,flow
+070503,Roboré,Municipio,collection.tons_collected,Residuos recolectados,A,2026,186.0,,,,,,t,flow
+070503,Roboré,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070503,Roboré,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070503,Roboré,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070503,Roboré,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070601,Portachuelo,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+070601,Portachuelo,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,6.5,,,,,,t/mes,flow
+070601,Portachuelo,Municipio,collection.tons_collected,Residuos recolectados,A,2026,78.0,,,,,,t,flow
+070601,Portachuelo,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070601,Portachuelo,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070601,Portachuelo,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070601,Portachuelo,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070602,Santa Rosa,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070602,Santa Rosa,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070602,Santa Rosa,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,7.1,,,,,,t/mes,flow
+070602,Santa Rosa,Municipio,collection.tons_collected,Residuos recolectados,A,2026,85.2,,,,,,t,flow
+070602,Santa Rosa,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070602,Santa Rosa,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070602,Santa Rosa,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070602,Santa Rosa,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,264.6,,,,,,t/mes,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,collection.tons_collected,Residuos recolectados,A,2026,3175.0,,,,,,t,flow
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070702,Charagua (Autonomía Guaraní Charagua Iyambae),Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070703,Cabezas,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070703,Cabezas,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070703,Cabezas,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,2.8,,,,,,t/mes,flow
+070703,Cabezas,Municipio,collection.tons_collected,Residuos recolectados,A,2026,33.33,,,,,,t,flow
+070703,Cabezas,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070703,Cabezas,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070703,Cabezas,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070703,Cabezas,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,16.7,,,,,,%,ratio
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,10.0,,,,,,t,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,5.0,,,,,,t/mes,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,collection.tons_collected,Residuos recolectados,A,2026,60.0,,,,,,t,flow
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070705,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070706,Camiri,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070706,Camiri,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070706,Camiri,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,285.9,,,,,,t/mes,flow
+070706,Camiri,Municipio,collection.tons_collected,Residuos recolectados,A,2026,3430.8,,,,,,t,flow
+070706,Camiri,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070706,Camiri,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070706,Camiri,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070706,Camiri,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+070801,Vallegrande,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+070801,Vallegrande,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+070801,Vallegrande,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,75.0,,,,,,t/mes,flow
+070801,Vallegrande,Municipio,collection.tons_collected,Residuos recolectados,A,2026,900.0,,,,,,t,flow
+070801,Vallegrande,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+070801,Vallegrande,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+070801,Vallegrande,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+070801,Vallegrande,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071001,Montero,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+071001,Montero,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+071001,Montero,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,105.0,,,,,,t/mes,flow
+071001,Montero,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1260.0,,,,,,t,flow
+071001,Montero,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071001,Montero,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071001,Montero,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071001,Montero,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071002,General Saavedra,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+071002,General Saavedra,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,5.0,,,,,,t/mes,flow
+071002,General Saavedra,Municipio,collection.tons_collected,Residuos recolectados,A,2026,60.0,,,,,,t,flow
+071002,General Saavedra,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071002,General Saavedra,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071002,General Saavedra,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071002,General Saavedra,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071003,Mineros,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+071003,Mineros,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+071003,Mineros,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,23.5,,,,,,t/mes,flow
+071003,Mineros,Municipio,collection.tons_collected,Residuos recolectados,A,2026,282.0,,,,,,t,flow
+071003,Mineros,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071003,Mineros,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071003,Mineros,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071003,Mineros,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071005,San Pedro,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+071005,San Pedro,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,1.7,,,,,,t/mes,flow
+071005,San Pedro,Municipio,collection.tons_collected,Residuos recolectados,A,2026,20.0,,,,,,t,flow
+071005,San Pedro,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071005,San Pedro,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071005,San Pedro,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071005,San Pedro,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071101,Concepción,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+071101,Concepción,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,12.0,,,,,,t/mes,flow
+071101,Concepción,Municipio,collection.tons_collected,Residuos recolectados,A,2026,144.0,,,,,,t,flow
+071103,San Julián,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+071103,San Julián,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+071103,San Julián,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,150.0,,,,,,t/mes,flow
+071103,San Julián,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1800.0,,,,,,t,flow
+071103,San Julián,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071103,San Julián,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071103,San Julián,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071103,San Julián,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071106,Cuatro Cañadas,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+071106,Cuatro Cañadas,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+071106,Cuatro Cañadas,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,16.6,,,,,,t/mes,flow
+071106,Cuatro Cañadas,Municipio,collection.tons_collected,Residuos recolectados,A,2026,199.2,,,,,,t,flow
+071106,Cuatro Cañadas,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071106,Cuatro Cañadas,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071106,Cuatro Cañadas,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071106,Cuatro Cañadas,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071201,San Matías,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+071201,San Matías,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+071201,San Matías,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,10.6,,,,,,t/mes,flow
+071201,San Matías,Municipio,collection.tons_collected,Residuos recolectados,A,2026,127.7,,,,,,t,flow
+071201,San Matías,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071201,San Matías,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071201,San Matías,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071201,San Matías,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071301,Comarapa,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+071301,Comarapa,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+071301,Comarapa,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,18.0,,,,,,t/mes,flow
+071301,Comarapa,Municipio,collection.tons_collected,Residuos recolectados,A,2026,216.0,,,,,,t,flow
+071301,Comarapa,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071301,Comarapa,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071301,Comarapa,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071301,Comarapa,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071401,Puerto Suárez,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+071401,Puerto Suárez,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+071401,Puerto Suárez,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,33.5,,,,,,t/mes,flow
+071401,Puerto Suárez,Municipio,collection.tons_collected,Residuos recolectados,A,2026,402.0,,,,,,t,flow
+071401,Puerto Suárez,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071401,Puerto Suárez,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071401,Puerto Suárez,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071401,Puerto Suárez,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071402,Puerto Quijarro,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+071402,Puerto Quijarro,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+071402,Puerto Quijarro,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,12.0,,,,,,t/mes,flow
+071402,Puerto Quijarro,Municipio,collection.tons_collected,Residuos recolectados,A,2026,144.0,,,,,,t,flow
+071402,Puerto Quijarro,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071402,Puerto Quijarro,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071402,Puerto Quijarro,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071402,Puerto Quijarro,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071501,Ascención de Guarayos,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+071501,Ascención de Guarayos,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,120.0,,,,,,t/mes,flow
+071501,Ascención de Guarayos,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1440.0,,,,,,t,flow
+071501,Ascención de Guarayos,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071501,Ascención de Guarayos,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071501,Ascención de Guarayos,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071501,Ascención de Guarayos,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+071503,El Puente,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+071503,El Puente,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,4.6,,,,,,t/mes,flow
+071503,El Puente,Municipio,collection.tons_collected,Residuos recolectados,A,2026,54.7,,,,,,t,flow
+071503,El Puente,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+071503,El Puente,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+071503,El Puente,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+071503,El Puente,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+080101,Trinidad,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+080101,Trinidad,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,100.0,,,,,,t/mes,flow
+080101,Trinidad,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1200.0,,,,,,t,flow
+080101,Trinidad,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+080101,Trinidad,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+080101,Trinidad,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+080101,Trinidad,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+080201,Riberalta,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,0.5,,,,,,%,ratio
+080201,Riberalta,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,4.0,,,,,,t,flow
+080201,Riberalta,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,65.0,,,,,,t/mes,flow
+080201,Riberalta,Municipio,collection.tons_collected,Residuos recolectados,A,2026,780.0,,,,,,t,flow
+080201,Riberalta,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+080201,Riberalta,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+080201,Riberalta,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+080201,Riberalta,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+080202,Guayaramerín,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+080202,Guayaramerín,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+080202,Guayaramerín,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,307.2,,,,,,t/mes,flow
+080202,Guayaramerín,Municipio,collection.tons_collected,Residuos recolectados,A,2026,3686.4,,,,,,t,flow
+080202,Guayaramerín,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+080202,Guayaramerín,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+080202,Guayaramerín,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+080202,Guayaramerín,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+080302,San Borja,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+080302,San Borja,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,150.0,,,,,,t/mes,flow
+080302,San Borja,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1800.0,,,,,,t,flow
+080302,San Borja,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+080302,San Borja,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+080302,San Borja,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+080302,San Borja,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+080304,Puerto Menor de Rurrenabaque,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+080304,Puerto Menor de Rurrenabaque,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,307.2,,,,,,t/mes,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,collection.tons_collected,Residuos recolectados,A,2026,3686.4,,,,,,t,flow
+080304,Puerto Menor de Rurrenabaque,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+080304,Puerto Menor de Rurrenabaque,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+080304,Puerto Menor de Rurrenabaque,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+080304,Puerto Menor de Rurrenabaque,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+080401,Santa Ana,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+080401,Santa Ana,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,240.0,,,,,,t/mes,flow
+080401,Santa Ana,Municipio,collection.tons_collected,Residuos recolectados,A,2026,2880.0,,,,,,t,flow
+080401,Santa Ana,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+080401,Santa Ana,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+080401,Santa Ana,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+080401,Santa Ana,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+080501,San Ignacio,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+080501,San Ignacio,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+080501,San Ignacio,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,84.0,,,,,,t/mes,flow
+080501,San Ignacio,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1008.0,,,,,,t,flow
+080501,San Ignacio,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+080501,San Ignacio,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+080501,San Ignacio,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+080501,San Ignacio,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+080602,San Andrés,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,,,,,,t,flow
+080602,San Andrés,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,12.0,,,,,,t/mes,flow
+080602,San Andrés,Municipio,collection.tons_collected,Residuos recolectados,A,2026,144.0,,,,,,t,flow
+080602,San Andrés,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+080602,San Andrés,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+080602,San Andrés,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+080602,San Andrés,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock
+090101,Cobija,Municipio,collection.differentiated_rate,Porcentaje de recolección diferenciada,A,2026,,O,,,,,%,ratio
+090101,Cobija,Municipio,collection.differentiated_tons,Recolección diferenciada (orgánicos y reciclables),A,2026,,O,,,,,t,flow
+090101,Cobija,Municipio,collection.monthly_average_tons,Promedio mensual de residuos recolectados,A,2026,89.4,,,,,,t/mes,flow
+090101,Cobija,Municipio,collection.tons_collected,Residuos recolectados,A,2026,1072.5,,,,,,t,flow
+090101,Cobija,Municipio,transport.operational_capacity,Capacidad volumétrica instalada de recolección,A,2026,,,,,,,m³,stock
+090101,Cobija,Municipio,transport.vehicles_by_type,Vehículos operativos por tipo,A,2026,,,,,,,vehículos,stock
+090101,Cobija,Municipio,transport.vehicles_total,Vehículos operativos de recolección,A,2026,,,,,,,vehículos,stock
+090101,Cobija,Municipio,transport.vehicles_verified,Vehículos operativos verificados en el registro de flota,A,2026,,,,,,,vehículos,stock

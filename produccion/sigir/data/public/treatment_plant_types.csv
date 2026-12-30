@@ -1,0 +1,7 @@
+id,code,label,description,state
+06ae6bcf-40c5-77d4-8000-ad8d80bea4eb,COMPOSTING_PILE,Pila de compostaje,,ACTIVE
+06ae6bcf-40cc-7d97-8000-218b27a80001,VERMICOMPOSTING,Vermicompostaje,,ACTIVE
+06ae6bcf-40d1-7026-8000-f1cc7e6b61d1,BIODIGESTER,Biodigestor,,ACTIVE
+06ae6bcf-40d5-787b-8000-59c9d70009c8,VERMICULTURE,Lombricultura,,ACTIVE
+06ae6bcf-40da-7142-8000-1f3bac0a3324,MIXED,Mixto,,ACTIVE
+06ae6bcf-40df-71e6-8000-42530d8d6154,OTHER,Otro,,ACTIVE
